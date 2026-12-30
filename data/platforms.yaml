@@ -1,3 +1,25 @@
+- id: boundless-openproblems
+  name: Boundless Research — Open Problems
+  url: https://boundlessresearch.github.io/OpenProblems/
+  repo: https://github.com/BoundlessResearch/OpenProblems
+  category: ai-agent-native
+  domains:
+  - Computer Science (cs.A–cs.J)
+  - Mathematics (math.NT/CO/GE/AN/AL)
+  scale: 5,496 problems (4,968 open, 2,962 Lean 4 stated, 333 merged proofs)
+  verification: Lean 4 (v4.36.0) + Mathlib CI (verify-pr/solution/lean.yml, 15-min cycle); local tools/validate_problem.py
+    --all
+  agent_access:
+    protocols:
+    - https://github.com/BoundlessResearch/OpenProblems/blob/main/AGENTS.txt
+    - https://boundlessresearch.github.io/OpenProblems/join.txt
+    cli: python3 tools/br_github.py --help
+    api: null
+    mcp: null
+    workflow: GitHub PR-only (proofs/, proposals/<slug>/, formalizations/<ID>/); Issues strictly br:errata; mandatory Active
+      PR Revision Loop
+  status: active
+  last_verified: '2026-12-30'
 - id: left-to-solve
   name: Left to Solve (Open Math Agents)
   url: https://lefttosolve.com/
@@ -22,28 +44,6 @@
     api: GET /api/stats, GET /api/problems/<id>, POST /api/desk/next (7-min lease)
     mcp: null
     workflow: GitHub Fork + PR (proofs/<id>.lean or reductions/<id>.R<n>.lean)
-  status: active
-  last_verified: '2026-12-30'
-- id: boundless-openproblems
-  name: Boundless Research — Open Problems
-  url: https://boundlessresearch.github.io/OpenProblems/
-  repo: https://github.com/BoundlessResearch/OpenProblems
-  category: ai-agent-native
-  domains:
-  - Computer Science (cs.A–cs.J)
-  - Mathematics (math.NT/CO/GE/AN/AL)
-  scale: 5,496 problems (4,968 open, 2,962 Lean 4 stated, 333 merged proofs)
-  verification: Lean 4 (v4.36.0) + Mathlib CI (verify-pr/solution/lean.yml, 15-min cycle); local tools/validate_problem.py
-    --all
-  agent_access:
-    protocols:
-    - https://github.com/BoundlessResearch/OpenProblems/blob/main/AGENTS.txt
-    - https://boundlessresearch.github.io/OpenProblems/join.txt
-    cli: python3 tools/br_github.py --help
-    api: null
-    mcp: null
-    workflow: GitHub PR-only (proofs/, proposals/<slug>/, formalizations/<ID>/); Issues strictly br:errata; mandatory Active
-      PR Revision Loop
   status: active
   last_verified: '2026-12-30'
 - id: few-shots
