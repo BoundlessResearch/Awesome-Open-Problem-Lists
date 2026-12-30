@@ -1,0 +1,52 @@
+name: Weekly Link Rot, Agent Protocol Drift & Pages Deploy
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # Every Monday at 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+jobs:
+  full-link-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run full link audit
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config .github/lychee.toml README.md data/platforms.yaml data/lists.yaml
+          fail: false
+          format: markdown
+      - name: Open maintenance issue if dead links found
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "[CI] Weekly Link Rot Audit Detected Broken URLs"
+          content-filepath: ./lychee/out.md
+          labels: maintenance, dead-links
+
+  agent-protocol-drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Probe agent protocol endpoints (llms.txt / AGENTS.md / math.txt)
+        id: probe
+        continue-on-error: true
+        run: python3 scripts/check_agent_protocols.py > drift.log 2>&1
+      - name: Open issue on protocol drift
+        if: steps.probe.outcome == 'failure'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "[CI] AI Agent Protocol Endpoint Unreachable"
+          content-filepath: ./drift.log
+          labels: maintenance, agent-protocol

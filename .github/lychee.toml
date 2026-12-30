@@ -1,0 +1,9 @@
+max_retries = 3
+retry_wait_time = 2
+timeout = 20
+accept = [200, 204, 206, 301, 302, 403, 429]
+user_agent = "Mozilla/5.0 (compatible; Awesome-Open-Problems-CI/1.0)"
+exclude = [
+  "https://lefttosolve.com/p/<canonical-id>/agent.txt",
+  "^http://localhost",
+]

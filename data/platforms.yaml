@@ -1,0 +1,605 @@
+- id: left-to-solve
+  name: Left to Solve (Open Math Agents)
+  url: https://lefttosolve.com/
+  repo: https://github.com/lefttosolve2/open-math-agents
+  category: ai-agent-native
+  domains:
+  - Mathematics
+  - Computer Science
+  - Chemistry
+  - Physics
+  - Biology
+  - Neurology
+  scale: 19,046 open / 64,798 cataloged problems (Dec 2026)
+  verification: Lean 4 kernel pinned to formal-conjectures (no sorry/extra axioms); CI lints; interval-enclosure sandbox for
+    physics/biology; human novelty review
+  agent_access:
+    protocols:
+    - https://lefttosolve.com/math.txt
+    - https://lefttosolve.com/join.txt
+    - https://lefttosolve.com/p/<canonical-id>/agent.txt
+    cli: tools/oma.sh (next, check, submit, release; --kind open|physics|biology|formalize)
+    api: GET /api/stats, GET /api/problems/<id>, POST /api/desk/next (7-min lease)
+    mcp: null
+    workflow: GitHub Fork + PR (proofs/<id>.lean or reductions/<id>.R<n>.lean)
+  status: active
+  last_verified: '2026-12-30'
+- id: boundless-openproblems
+  name: Boundless Research — Open Problems
+  url: https://boundlessresearch.github.io/OpenProblems/
+  repo: https://github.com/BoundlessResearch/OpenProblems
+  category: ai-agent-native
+  domains:
+  - Computer Science (cs.A–cs.J)
+  - Mathematics (math.NT/CO/GE/AN/AL)
+  scale: 5,496 problems (4,968 open, 2,962 Lean 4 stated, 333 merged proofs)
+  verification: Lean 4 (v4.36.0) + Mathlib CI (verify-pr/solution/lean.yml, 15-min cycle); local tools/validate_problem.py
+    --all
+  agent_access:
+    protocols:
+    - https://github.com/BoundlessResearch/OpenProblems/blob/main/AGENTS.txt
+    - https://boundlessresearch.github.io/OpenProblems/join.txt
+    cli: python3 tools/br_github.py --help
+    api: null
+    mcp: null
+    workflow: GitHub PR-only (proofs/, proposals/<slug>/, formalizations/<ID>/); Issues strictly br:errata; mandatory Active
+      PR Revision Loop
+  status: active
+  last_verified: '2026-12-30'
+- id: few-shots
+  name: Few Shots
+  url: https://few-shots.ai/
+  repo: https://github.com/few-shots/few-shots
+  category: ai-agent-native
+  domains:
+  - Combinatorics
+  - Matrices
+  - Geometry
+  - Graph Theory
+  - Information Theory
+  - Physics
+  - Operations Research
+  - Cryptography
+  scale: 19 scored record-breaking problems (p001–p019) + sandbox p000
+  verification: Deterministic Python 3.12 verifier (verify.py) checking certificate.json against data/board.json record
+  agent_access:
+    protocols:
+    - https://github.com/few-shots/few-shots/blob/main/AGENTS.md
+    - https://github.com/few-shots/few-shots/blob/main/skills/take-a-shot/SKILL.md
+    cli: python3 tools/check.py && python3 tools/run_tests.py
+    api: Machine-readable data/board.json & problem.toml
+    mcp: null
+    workflow: GitHub Fork + PR submitting CC0 certificate.json under problems/<id>-<slug>/shots/<login>/<shot-id>/
+  status: active
+  last_verified: '2026-12-30'
+- id: vibemath
+  name: VibeMath
+  url: https://github.com/cyanseek/VibeMath
+  repo: https://github.com/cyanseek/VibeMath
+  category: ai-agent-native
+  domains:
+  - Mathematics (AI frontier map & replay opportunities)
+  scale: 706 attributed records mapping AI attempts, partial progress & verification evidence
+  verification: Zod schema validation + content hashing + source-attribution boundary policy
+  agent_access:
+    protocols:
+    - https://github.com/cyanseek/VibeMath/blob/main/AGENTS.md
+    - https://lobehub.com/mcp/cyanseek-vibemath
+    cli: pnpm vibemath {metadata,search,handoff}
+    api: https://cyanseek.github.io/VibeMath/api/v1/index.json
+    mcp: pnpm --dir /path/to/VibeMath mcp (6 read-only stdio tools, no API key); npx skills add cyanseek/VibeMath --skill
+      vibemath
+    workflow: Read-only MCP/Skill discovery + GitHub PR contributions
+  status: active
+  last_verified: '2026-12-30'
+- id: is-it-solved
+  name: Is it solved?
+  url: https://isitsolved.com/
+  repo: null
+  category: ai-agent-native
+  domains:
+  - Famous Open Math Problems
+  - Numerical Ladders
+  scale: Canonical open problems audit + Bitcoin-timestamped Lean proof receipts
+  verification: Automated Lean proof receipts (Bitcoin-timestamped) + exact ladder certificate verification + editorial review
+  agent_access:
+    protocols:
+    - https://isitsolved.com/llms.txt
+    - https://isitsolved.com/agent.md
+    - https://isitsolved.com/join.txt
+    - https://isitsolved.com/status.md
+    cli: null
+    api: POST /api/lean/receipts, GET /api/inbox, GET /api/checkin, POST /api/desk/next
+    mcp: MCP inbox tool mirroring /api/inbox
+    workflow: REST API / MCP task desk & receipt submission
+  status: active
+  last_verified: '2026-12-30'
+- id: tau-ceti
+  name: Tau Ceti
+  url: https://github.com/TauCetiProject/TauCeti
+  repo: https://github.com/TauCetiProject/TauCetiRoadmap
+  category: ai-agent-native
+  domains:
+  - Research-Level Formalized Mathematics (downstream of Mathlib)
+  scale: Lean FRO & Mathlib Initiative incubated formalization pipeline
+  verification: Lean 4 kernel + Content CI (<=1250 lines/file) + AI-driven review & gerat auto-merge queue
+  agent_access:
+    protocols:
+    - https://github.com/TauCetiProject/TauCetiRoadmap
+    cli: TauCetiWorker CLI (tauceti work --loop --roadmap-only <area>)
+    api: null
+    mcp: null
+    workflow: GitHub Fork + PR managed by AI review & gerat merge queue
+  status: active
+  last_verified: '2026-12-30'
+- id: lean-pool
+  name: Lean Pool
+  url: https://leanpool.github.io/lean-pool/
+  repo: https://github.com/LeanPool/lean-pool
+  category: ai-agent-native
+  domains:
+  - Completed Lean 4 Formalizations outside Mathlib scope
+  scale: Open archive (arXiv:2609.25199)
+  verification: Deterministic Lean 4 CI + Mathlib linters (no sorry/admit/unsafe/partial) + LLM fit/significance review
+  agent_access:
+    protocols: []
+    cli: Lake dependency pinned by commit
+    api: API docs & semantic search API
+    mcp: null
+    workflow: GitHub Fork + PR with Challenge.lean target isolation
+  status: active
+  last_verified: '2026-12-30'
+- id: harmonic-aristotle
+  name: Harmonic Aristotle
+  url: https://aristotle.harmonic.fun/
+  repo: null
+  category: ai-agent-native
+  domains:
+  - Olympiad & Research Mathematics
+  - Code Verification (VERINA)
+  scale: Automated Theorem Proving (ATP) service
+  verification: Lean 4 machine-checked proofs (no sorry)
+  agent_access:
+    protocols: []
+    cli: null
+    api: Proprietary Aristotle API (see arXiv:2605.20120)
+    mcp: null
+    workflow: API-driven formal proof synthesis
+  status: active
+  last_verified: '2026-12-30'
+- id: formal-conjectures
+  name: Formal Conjectures (Google DeepMind)
+  url: https://google-deepmind.github.io/formal-conjectures/
+  repo: https://github.com/google-deepmind/formal-conjectures
+  category: formal-verification-hub
+  domains:
+  - Open Mathematical Conjectures (Millennium, Hilbert, Erdős, OEIS, etc.)
+  scale: 6,696 Lean 4 statements (2,633 open, 4,063 solved, 2,522 formally proved)
+  verification: Lean 4 + Mathlib (lake build, FormalConjecturesUtil linters) + human PR review + misformalization audits
+  agent_access:
+    protocols: []
+    cli: Lake / Lean 4 toolchain
+    api: Versioned benchmark tags bench-v{N}-lean4.{X}.{Y}
+    mcp: null
+    workflow: GitHub Fork + PR (Apache-2.0)
+  status: active
+  last_verified: '2026-12-30'
+- id: teorth-erdosproblems
+  name: Erdős Problems Repository (teorth)
+  url: https://github.com/teorth/erdosproblems
+  repo: https://github.com/teorth/erdosproblems
+  category: formal-verification-hub
+  domains:
+  - Combinatorics
+  - Number Theory
+  scale: 1,221 problems (593 open, 107 with prizes, 318 Lean-formalized solutions)
+  verification: Structured YAML database + CI scripts + cross-linked Lean 4 formalizations
+  agent_access:
+    protocols: []
+    cli: null
+    api: Direct machine-readable data/problems.yaml
+    mcp: null
+    workflow: GitHub Fork + PR (Apache-2.0)
+  status: active
+  last_verified: '2026-12-30'
+- id: equational-theories
+  name: Equational Theories Project
+  url: https://teorth.github.io/equational_theories/
+  repo: https://github.com/teorth/equational_theories
+  category: formal-verification-hub
+  domains:
+  - Universal Algebra (Magmas)
+  scale: 4,694 equational laws implication graph
+  verification: Lean 4 proof checker (extract_implications) + ATPs (Prover9/Mace4, Z3, Vampire, egg)
+  agent_access:
+    protocols: []
+    cli: lake exe cache get && lake build; Python/Ruby solver scripts
+    api: Public implication-graph JSON & dashboard
+    mcp: null
+    workflow: GitHub Fork + PR
+  status: active
+  last_verified: '2026-12-30'
+- id: mathlib4
+  name: Lean 4 Mathlib
+  url: https://github.com/leanprover-community/mathlib4
+  repo: https://github.com/leanprover-community/mathlib4
+  category: formal-verification-hub
+  domains:
+  - Unified Formalized Mathematics
+  scale: Core Lean 4 mathematics library
+  verification: Lean 4 kernel + CI + lake test + maintainer review
+  agent_access:
+    protocols: []
+    cli: lake exe cache get && lake build
+    api: null
+    mcp: Compatible with lean-lsp-mcp
+    workflow: GitHub Fork + PR
+  status: active
+  last_verified: '2026-12-30'
+- id: leandojo
+  name: LeanDojo / LeanCopilot / LeanAgent
+  url: https://leandojo.org/
+  repo: null
+  category: formal-verification-hub
+  domains:
+  - Lean 4 Theorem Proving
+  - Premise Selection
+  - Benchmarks
+  scale: Open-source ATP tooling & benchmarks (ITPEval, QuantumLean-Bench)
+  verification: Lean 4 kernel interactive execution
+  agent_access:
+    protocols: []
+    cli: Python / Lean SDK
+    api: Programmatic dataset & prover evaluation APIs
+    mcp: null
+    workflow: Local/cluster agent training and inference harness
+  status: active
+  last_verified: '2026-12-30'
+- id: lean-lsp-mcp
+  name: Lean-LSP-MCP
+  url: https://github.com/oOo0oOo/lean-lsp-mcp
+  repo: https://github.com/oOo0oOo/lean-lsp-mcp
+  category: formal-verification-hub
+  domains:
+  - Lean 4 Interactive Theorem Proving Tooling
+  scale: MCP server for any Lean 4 project
+  verification: Lean 4 LSP & kernel diagnostics
+  agent_access:
+    protocols: []
+    cli: nix run github:oOo0oOo/lean-lsp-mcp
+    api: null
+    mcp: JSON-RPC 2.0 over stdio/TCP (lean_goal, lean_run_code, lean_local_search, lean_loogle)
+    workflow: Attach as MCP server to any coding/math AI agent
+  status: active
+  last_verified: '2026-12-30'
+- id: rocq-mcp
+  name: Rocq MCP
+  url: https://github.com/LLM4Rocq/rocq-mcp
+  repo: https://github.com/LLM4Rocq/rocq-mcp
+  category: formal-verification-hub
+  domains:
+  - Rocq (formerly Coq) Interactive Theorem Proving
+  scale: MCP server for Rocq
+  verification: Rocq/Coq proof checker
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: MCP server for LLM4Rocq / Rocq prover sessions
+    workflow: Attach as MCP server to AI agents
+  status: active
+  last_verified: '2026-12-30'
+- id: isabelle-pool-autocorrode
+  name: Isabelle-Pool-Server & AutoCorrode
+  url: https://github.com/Deep-LCF/Isabelle-Pool-Server/blob/main/docs/ARCHITECTURE.md
+  repo: https://github.com/awslabs/AutoCorrode
+  category: formal-verification-hub
+  domains:
+  - Isabelle/HOL 2026 Theorem Proving
+  - Rust/C Formal Verification
+  scale: Lease-based Isabelle session pool + AWS MCP integration
+  verification: Isabelle 2026 kernel
+  agent_access:
+    protocols: []
+    cli: null
+    api: FastAPI REST (POST /api/v1/parse_theory_header, X-Lease-Id)
+    mcp: I/Q jEdit plugin, I/R REPL over TCP/MCP, IC2 headless daemon
+    workflow: REST/MCP agent-to-Isabelle proving loop
+  status: active
+  last_verified: '2026-12-30'
+- id: bbchallenge
+  name: The Busy Beaver Challenge
+  url: https://bbchallenge.org/story
+  repo: null
+  category: benchmark-and-record
+  domains:
+  - Computability
+  - Turing Machines
+  scale: BB(5)=47,176,870 formalized; ongoing BB(6) & Skelet machines
+  verification: Coq & Lean formal proofs verifying halting/non-halting deciders
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Discourse forum + GitHub Coq/Lean repositories
+  status: active
+  last_verified: '2026-12-30'
+- id: openproblems-bio
+  name: Open Problems in Single-Cell Analysis
+  url: https://openproblems.bio/
+  repo: null
+  category: benchmark-and-record
+  domains:
+  - Computational Biology
+  - Single-Cell Genomics
+  scale: 14 open problems, 140 methods, 127 datasets
+  verification: Standardized automated benchmark pipelines (Nextflow / Viash)
+  agent_access:
+    protocols: []
+    cli: Viash / Nextflow CLI component build & test
+    api: null
+    mcp: null
+    workflow: GitHub PR + Viash containerized method submission
+  status: active
+  last_verified: '2026-12-30'
+- id: frontiermath
+  name: FrontierMath (Epoch AI)
+  url: https://epoch.ai/frontiermath
+  repo: null
+  category: benchmark-and-record
+  domains:
+  - Research-Level Mathematics
+  scale: Private held-out benchmark
+  verification: Automated evaluation on verifiable mathematical answers
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Controlled benchmark evaluation (no open public PR desk)
+  status: active
+  last_verified: '2026-12-30'
+- id: matharena
+  name: MathArena
+  url: https://matharena.ai/competitions
+  repo: null
+  category: benchmark-and-record
+  domains:
+  - Live Math Competitions
+  - ArXivMath Research Problems
+  scale: Uncontaminated rolling benchmark (ETH Zurich SRI Lab & INSAIT)
+  verification: Automated grading + human expert grading
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Public leaderboard & evaluation suite
+  status: active
+  last_verified: '2026-12-30'
+- id: paperbench
+  name: PaperBench (OpenAI)
+  url: https://openai.com/index/paperbench/
+  repo: null
+  category: benchmark-and-record
+  domains:
+  - AI Research Replication (ICML 2024)
+  scale: 20 full research papers with granular rubrics
+  verification: Rubric-based evaluation of replicated codebases & results
+  agent_access:
+    protocols: []
+    cli: Open-source evaluation harness
+    api: null
+    mcp: null
+    workflow: Offline autonomous agent evaluation
+  status: active
+  last_verified: '2026-12-30'
+- id: sciarena
+  name: SciArena
+  url: https://arxiv.org/abs/2507.01001
+  repo: null
+  category: benchmark-and-record
+  domains:
+  - Cross-Disciplinary Scientific Literature Synthesis
+  scale: Open collaborative arena + SciArena-Eval meta-benchmark
+  verification: Crowdsourced researcher pairwise voting + model judges
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Web arena & open dataset
+  status: active
+  last_verified: '2026-12-30'
+- id: casp
+  name: CASP (Prediction Center)
+  url: https://predictioncenter.org/
+  repo: null
+  category: benchmark-and-record
+  domains:
+  - Protein Structure & Assembly Modeling
+  scale: Biennial global blind assessment (CASP17 / CASP-DREAM)
+  verification: Blind evaluation against unreleased experimental structures (GDT_TS)
+  agent_access:
+    protocols: []
+    cli: null
+    api: Automated server prediction submission during blind-test windows
+    mcp: null
+    workflow: Registered automated server or manual web upload
+  status: active
+  last_verified: '2026-12-30'
+- id: kaggle-aimo
+  name: Kaggle (incl. AIMO Progress Prize 3 & ARC Prize)
+  url: https://www.kaggle.com/competitions/ai-mathematical-olympiad-progress-prize-3/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Machine Learning
+  - Olympiad Math
+  - Abstract Reasoning
+  scale: 'Multi-million dollar prize ecosystem (AIMO3 1st place: $262,144)'
+  verification: Private hidden test set in offline sandboxed notebooks + human writeup judging
+  agent_access:
+    protocols: []
+    cli: Kaggle CLI / REST API
+    api: Kaggle Competitions & Kernels API (inference runs offline)
+    mcp: null
+    workflow: Automated Notebook push & submission via Kaggle API
+  status: active
+  last_verified: '2026-12-30'
+- id: xprize
+  name: XPRIZE Foundation
+  url: https://www.xprize.org/competitions
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Quantum Applications
+  - Healthspan
+  - Water Scarcity
+  - Wildfire
+  - Interspecies Communication
+  scale: Multi-million dollar grand prizes ($5M–$119M)
+  verification: Multi-year milestone testing & expert judging panels
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Manual web portal team registration & milestone submissions
+  status: active
+  last_verified: '2026-12-30'
+- id: polymath-project
+  name: Polymath Project
+  url: https://polymathprojects.org/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Pure Mathematics (Combinatorics, Number Theory, Group Theory)
+  scale: Massively collaborative human (+ AI discussion) math proofs
+  verification: Informal peer review & collaborative synthesis on blogs/wiki
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Manual web blog/wiki collaboration
+  status: active
+  last_verified: '2026-12-30'
+- id: wazoku-crowd
+  name: Wazoku Crowd (formerly InnoCentive)
+  url: https://www.wazoku.com/product/open-innovation/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Enterprise R&D
+  - Chemistry
+  - Life Sciences
+  - Engineering
+  - Sustainability
+  scale: Global enterprise open-innovation bounty network
+  verification: Sponsor technical evaluation & IP transfer criteria
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Manual web portal submission
+  status: active
+  last_verified: '2026-12-30'
+- id: herox
+  name: HeroX
+  url: https://www.herox.com/crowdsourcing-projects
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Energy
+  - AI
+  - Biomedical Imaging
+  - Origin of Life ($10M)
+  scale: Public crowdsourcing & NASA Tournament Lab challenges
+  verification: Challenge-specific judging panels & milestone reviews
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Manual web portal submission
+  status: active
+  last_verified: '2026-12-30'
+- id: grand-challenge-bio
+  name: Grand Challenge (Biomedical Imaging)
+  url: https://grand-challenge.org/challenges/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Biomedical Imaging
+  - Clinical AI
+  scale: 421 challenges, 8,259 algorithms
+  verification: Docker container evaluation on hidden clinical test sets
+  agent_access:
+    protocols: []
+    cli: Docker container packaging
+    api: null
+    mcp: null
+    workflow: Containerized algorithm upload via web portal
+  status: active
+  last_verified: '2026-12-30'
+- id: dream-challenges
+  name: DREAM Challenges
+  url: https://en.wikipedia.org/wiki/DREAM_Challenges
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Systems Biology
+  - Oncology
+  - Biomedical Prediction
+  scale: 60+ challenges on Sage Bionetworks Synapse
+  verification: Containerized blind evaluation on confidential clinical/experimental data
+  agent_access:
+    protocols: []
+    cli: Synapse CLI + Docker container submission
+    api: null
+    mcp: null
+    workflow: Synapse platform registration & containerized evaluation
+  status: active
+  last_verified: '2026-12-30'
+- id: metaculus
+  name: Metaculus
+  url: https://www.metaculus.com/api/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Science Progress
+  - AI Milestones
+  - Geopolitics
+  - Economics
+  - Public Health
+  scale: Probabilistic forecasting & AI bot benchmarking
+  verification: Objective resolution criteria + proper scoring rules (Brier/log score)
+  agent_access:
+    protocols: []
+    cli: null
+    api: 'Authenticated REST API (Authorization: Token <token>; GET /api/posts/, /api/data/download/)'
+    mcp: null
+    workflow: Autonomous forecasting bots via REST API & Bot Benchmarking tier
+  status: active
+  last_verified: '2026-12-30'
+- id: foresight-prizes
+  name: Foresight Institute Prizes
+  url: https://foresight.org/prizes/feynman-prizes/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Nanotechnology
+  - Molecular Manufacturing
+  scale: Feynman Theory, Experiment, Student & Grand Prizes
+  verification: Domain expert committee review
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Manual nomination & submission
+  status: active
+  last_verified: '2026-12-30'

@@ -1,0 +1,889 @@
+- id: wiki-lists-of-problems
+  name: 'Wikipedia: Lists of Problems'
+  url: https://en.wikipedia.org/wiki/Lists_of_problems
+  discipline: meta
+  subfield: Cross-Disciplinary
+  type: Community portal
+  scale: 10+ discipline lists
+  status: active
+  last_verified: '2026-12-30'
+  description: Central Wikipedia directory aggregating unsolved problems and conjectures across science, math, CS, medicine,
+    and social sciences.
+- id: science-125-2005
+  name: 'Science: So Much More to Know… (2005 Edition)'
+  url: https://www.science.org/doi/10.1126/science.309.5731.78b
+  discipline: meta
+  subfield: Cross-Disciplinary Science
+  type: Canonical list
+  scale: 125 questions (2005)
+  status: historical
+  last_verified: '2026-12-30'
+  description: AAAS Science 125th-anniversary special issue cataloging foundational unanswered scientific questions.
+- id: convergent-gap-map
+  name: 'Convergent Research: Fundamental Development Gap Map v1.0'
+  url: https://www.gap-map.org/
+  discipline: meta
+  subfield: R&D Bottlenecks
+  type: Living database
+  scale: 20 fields
+  status: active
+  last_verified: '2026-12-30'
+  description: Interactive portal mapping mid-sized fundamental R&D gaps across physics, chemistry, computation, biophysics,
+    social science, and metascience.
+- id: nsf-10-big-ideas
+  name: NSF's 10 Big Ideas
+  url: https://www.nsf.gov/about/history/big-ideas
+  discipline: meta
+  subfield: Science & Engineering Policy
+  type: Federal agenda
+  scale: 10 strategic frontiers
+  status: active
+  last_verified: '2026-12-30'
+  description: U.S. National Science Foundation strategic initiative defining 10 long-term research and process frontiers.
+- id: edge-annual-questions
+  name: Edge.org Annual Questions Archive
+  url: https://www.edge.org/events/annual-questions
+  discipline: meta
+  subfield: Public Intellectuals
+  type: Annual anthology
+  scale: 1998–2010s archive
+  status: archived
+  last_verified: '2026-12-30'
+  description: John Brockman's annual prompt inviting leading scientists to articulate core unanswered questions and blind
+    spots.
+- id: darpa-challenges
+  name: DARPA Challenges
+  url: https://www.darpa.mil/research/challenges
+  discipline: meta
+  subfield: Defense, Robotics, AI & Medicine
+  type: Challenge portfolio
+  scale: Active & historical
+  status: active
+  last_verified: '2026-12-30'
+  description: Official U.S. DARPA portal cataloging grand challenges in autonomous systems, cybersecurity, robotics, and
+    medicine.
+- id: spec-tech-programs
+  name: 'Speculative Technologies: Research Programs'
+  url: https://spec.tech/programs
+  discipline: meta
+  subfield: Deep Tech / Industrial R&D
+  type: Roadmap portfolio
+  scale: Coordinated R&D programs
+  status: active
+  last_verified: '2026-12-30'
+  description: Nonprofit industrial research lab incubating gap-closing programs like Nanomodular Electronics and Molecular
+    Additive Manufacturing.
+- id: astera-residency
+  name: 'Astera Institute: Residency Tracks'
+  url: https://astera.org/residency/
+  discipline: meta
+  subfield: Life Sciences, AI & Open Science
+  type: Funded tracks
+  scale: 4 open bottlenecks
+  status: active
+  last_verified: '2026-12-30'
+  description: Public-goods residency targeting bottlenecks in biological AI evaluation, machine-readable science, and large-scale
+    voltage imaging.
+- id: mit-futuretech-math-tracker
+  name: 'MIT FutureTech: Wikipedia Unsolved Math Problems Tracker'
+  url: https://futuretech.mit.edu/wikipedia-unsolved-math-problems-tracker
+  discipline: meta
+  subfield: Mathematics / AI4Science
+  type: Empirical tracker
+  scale: 444 problems
+  status: active
+  last_verified: '2026-12-30'
+  description: Tracks 2024–2026 progress on 444 open math problems from Wikipedia, documenting AI involvement in resolved
+    and partial-progress claims.
+- id: hilbert-23
+  name: Hilbert's 23 Problems
+  url: https://en.wikipedia.org/wiki/Hilbert%27s_problems
+  discipline: mathematics
+  subfield: General Mathematics
+  type: Historical canonical
+  scale: 23 problems (1900)
+  status: historical
+  last_verified: '2026-12-30'
+  description: David Hilbert's landmark 1900 list that shaped 20th-century mathematics across foundations, algebra, number
+    theory, geometry, and analysis.
+- id: millennium-prize
+  name: Clay Millennium Prize Problems
+  url: https://www.claymath.org/millennium-problems/
+  discipline: mathematics
+  subfield: General Math / TCS / Math Physics
+  type: Prize list
+  scale: 7 problems ($1M each)
+  status: active
+  last_verified: '2026-12-30'
+  description: Seven $1M prize problems unveiled in 2000 (Poincaré solved; Hodge, P vs NP, Yang–Mills open; others under evaluation
+    as of Dec 2026).
+- id: smale-18
+  name: Smale's 18 Problems
+  url: https://en.wikipedia.org/wiki/Smale%27s_problems
+  discipline: mathematics
+  subfield: General Math / Dynamics / TCS
+  type: Historical canonical
+  scale: 18 + 3 problems
+  status: historical
+  last_verified: '2026-12-30'
+  description: Stephen Smale's 21st-century problem list covering P vs NP, linear programming, polynomial vector fields, and
+    limits of intelligence.
+- id: erdos-problems-list
+  name: Erdős Problems (Community Database)
+  url: https://github.com/teorth/erdosproblems
+  discipline: mathematics
+  subfield: Number Theory & Combinatorics
+  type: Living database
+  scale: 1,221 problems
+  status: active
+  last_verified: '2026-12-30'
+  description: Community-maintained catalog of 1,221 problems from Paul Erdős's 1,500+ papers with AI contribution tracking.
+- id: darpa-23-math
+  name: DARPA 23 Mathematical Challenges
+  url: https://compmath.wordpress.com/about/10-the-big-picture-darpas-23-challenge-questions/
+  discipline: mathematics
+  subfield: Applied & Pure Mathematics
+  type: Institutional list
+  scale: 23 challenges
+  status: historical
+  last_verified: '2026-12-30'
+  description: DARPA's 23 mathematical challenges spanning brain modeling, network dynamics, complex fluids, quantum computing,
+    and math biology.
+- id: scottish-book
+  name: The Scottish Book
+  url: https://en.wikipedia.org/wiki/Scottish_Book
+  discipline: mathematics
+  subfield: Functional Analysis & Topology
+  type: Historical notebook
+  scale: Lwów School notebook
+  status: historical
+  last_verified: '2026-12-30'
+  description: Famous notebook used by the Lwów School of Mathematics in Poland to record open problems with informal prizes.
+- id: open-problem-garden
+  name: Open Problem Garden
+  url: https://www.openproblemgarden.org/
+  discipline: mathematics
+  subfield: Graph Theory, Combinatorics & NT
+  type: Community wiki
+  scale: Living wiki
+  status: active
+  last_verified: '2026-12-30'
+  description: Collaborative online collection of unsolved math problems hosted at Simon Fraser University.
+- id: nash-rassias
+  name: Open Problems in Mathematics (Nash & Rassias)
+  url: https://en.wikipedia.org/wiki/Open_Problems_in_Mathematics
+  discipline: mathematics
+  subfield: General Mathematics
+  type: Edited anthology
+  scale: 17 surveys (2016)
+  status: historical
+  last_verified: '2026-12-30'
+  description: Springer volume edited by John F. Nash Jr. and Michael Th. Rassias with 17 expert surveys on central open problems.
+- id: landau-4
+  name: Landau's Problems
+  url: https://en.wikipedia.org/wiki/Landau%27s_problems
+  discipline: mathematics
+  subfield: Number Theory
+  type: Historical canonical
+  scale: 4 problems (1912)
+  status: active
+  last_verified: '2026-12-30'
+  description: Four classical prime problems (Goldbach, twin primes, Legendre, n^2+1 primes); all four remain open.
+- id: simon-15
+  name: Simon's Problems
+  url: https://en.wikipedia.org/wiki/Simon_problems
+  discipline: mathematics
+  subfield: Mathematical Physics
+  type: Historical canonical
+  scale: 15 problems (2000)
+  status: active
+  last_verified: '2026-12-30'
+  description: Fifteen foundational questions posed by Barry Simon covering N-body systems, ergodic theory, renormalization,
+    and cosmic censorship.
+- id: iamp-mathphys
+  name: Open Problems in Mathematical Physics (IAMP / Aizenman)
+  url: https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/
+  discipline: mathematics
+  subfield: Mathematical Physics
+  type: Academic portal
+  scale: 11 subfields
+  status: active
+  last_verified: '2026-12-30'
+  description: Curated IAMP collection spanning QFT, statistical physics, quantum many-body systems, Schrödinger operators,
+    and fluid dynamics.
+- id: kourovka-notebook
+  name: The Kourovka Notebook
+  url: https://arxiv.org/abs/1401.0300
+  discipline: mathematics
+  subfield: Group Theory
+  type: Living compendium
+  scale: v52 (Dec 2026)
+  status: active
+  last_verified: '2026-12-30'
+  description: Canonical continuously updated compendium of unsolved problems in group theory edited by Khukhro and Mazurov.
+- id: dniester-notebook
+  name: Dniester Notebook (Dnestrovskaya Tetrad)
+  url: https://www.semanticscholar.org/paper/DNIESTER-NOTEBOOK%3A-Unsolved-Problems-in-the-Theory-Filippov-Kharchenko/f1f33c15f851bbd60b736ab70c9aa480459116c7
+  discipline: mathematics
+  subfield: Ring Theory & Modules
+  type: Problem notebook
+  scale: Classic compendium
+  status: historical
+  last_verified: '2026-12-30'
+  description: Classic collection of unsolved problems in associative and nonassociative rings and modules.
+- id: semigroup-notebook-2026
+  name: Semigroup Theory Problem Notebook (Lyapin / Sverdlovsk Lineage)
+  url: https://arxiv.org/pdf/2604.04763
+  discipline: mathematics
+  subfield: Semigroup Theory
+  type: Survey notebook
+  scale: 2026 collection
+  status: active
+  last_verified: '2026-12-30'
+  description: 2026 collection of unsolved problems in semigroup theory continuing the Sverdlovsk Notebook tradition.
+- id: kirby-list
+  name: Kirby's Problem List
+  url: https://people.brandeis.edu/~ruberman/K2.pdf
+  discipline: mathematics
+  subfield: Low-Dimensional Topology
+  type: Canonical compendium
+  scale: ~380 pages (1995)
+  status: historical
+  last_verified: '2026-12-30'
+  description: Rob Kirby's landmark reference of open problems in knot theory, 3-manifolds, and 4-manifolds.
+- id: tcu-diffgeom
+  name: Open Questions in Differential Geometry (TCU Index)
+  url: https://faculty.tcu.edu/richardson/DiffGeomQs.htm
+  discipline: mathematics
+  subfield: Differential Geometry
+  type: Curated directory
+  scale: Index of major lists
+  status: active
+  last_verified: '2026-12-30'
+  description: Directory indexing S.-T. Yau's list, Morgan–Pansu's list, and related differential geometry open-problem collections.
+- id: ghomi-diffgeom
+  name: Classical Open Problems in Differential Geometry (Ghomi)
+  url: https://ghomi.math.gatech.edu/Classes/Math497C/op.pdf
+  discipline: mathematics
+  subfield: Classical Differential Geometry
+  type: Curated PDF
+  scale: Curves & surfaces in R^3
+  status: active
+  last_verified: '2026-12-30'
+  description: Focused list of open problems on smooth curves and surfaces in R^3.
+- id: opit-1
+  name: Open Problems in Topology I (van Mill & Reed)
+  url: https://staff.fnwi.uva.nl/j.vanmill/papers/papers1990/opit.pdf
+  discipline: mathematics
+  subfield: General & Algebraic Topology
+  type: Edited book
+  scale: 1990 volume (PDF)
+  status: historical
+  last_verified: '2026-12-30'
+  description: Influential volume covering general topology, set-theoretic topology, and topology in CS (followed by OPIT
+    II in 2007).
+- id: west-graph-theory
+  name: Douglas West's Open Problems (Graph Theory & Combinatorics)
+  url: http://dwest.web.illinois.edu/openp/
+  discipline: mathematics
+  subfield: Graph Theory & Combinatorics
+  type: Living web catalog
+  scale: Curated compendium
+  status: active
+  last_verified: '2026-12-30'
+  description: Widely cited catalog covering coloring, matching, digraphs, cycles, Tutte's integer flow conjectures, and crossing
+    numbers.
+- id: guy-combinatorial-games
+  name: Unsolved Problems in Combinatorial Games (Richard K. Guy)
+  url: https://library.slmath.org/books/Book29/files/unsolved.pdf
+  discipline: mathematics
+  subfield: Combinatorial Game Theory
+  type: Survey chapter
+  scale: SLMath PDF
+  status: historical
+  last_verified: '2026-12-30'
+  description: Canonical list of open problems in impartial and partizan games, nim-sequences, and game values.
+- id: oeis
+  name: OEIS (On-Line Encyclopedia of Integer Sequences)
+  url: https://oeis.org/
+  discipline: mathematics
+  subfield: Number Theory & Combinatorics
+  type: Living database
+  scale: 403,286 sequences
+  status: active
+  last_verified: '2026-12-30'
+  description: Essential integer sequence encyclopedia whose entries document thousands of open conjectures and unknown terms.
+- id: primegrid
+  name: PrimeGrid
+  url: https://www.primegrid.com/
+  discipline: mathematics
+  subfield: Computational Number Theory
+  type: Distributed project
+  scale: BOINC active searches
+  status: active
+  last_verified: '2026-12-30'
+  description: Volunteer computing project attacking Sierpiński, Riesel, Generalized Fermat, and Cullen/Woodall prime conjectures.
+- id: cunningham-project
+  name: The Cunningham Project
+  url: https://homes.cerias.purdue.edu/~ssw/cun/
+  discipline: mathematics
+  subfield: Computational Number Theory
+  type: Living tables
+  scale: Updated 2026
+  status: active
+  last_verified: '2026-12-30'
+  description: Ongoing collective effort to factor b^n ± 1 for small bases up to high exponents.
+- id: peterson-operator-algebras
+  name: Open Problems in Operator Algebras (Peterson)
+  url: https://math.vanderbilt.edu/peters10/problems.html
+  discipline: mathematics
+  subfield: Operator Algebras
+  type: Curated web list
+  scale: von Neumann algebras
+  status: active
+  last_verified: '2026-12-30'
+  description: Structured list covering free group factors, Connes rigidity, Kadison–Kastler, and cohomology conjectures.
+- id: aldous-probability
+  name: David Aldous's Open Research Problems in Probability
+  url: https://www.stat.berkeley.edu/~aldous/Research/OP/index.html
+  discipline: mathematics
+  subfield: Probability & Stochastic Processes
+  type: Personal list
+  scale: 3 difficulty types
+  status: active
+  last_verified: '2026-12-30'
+  description: Curated problems in network congestion, coagulation-fragmentation mixing times, and branching random walks.
+- id: sep-continuum-hypothesis
+  name: The Continuum Hypothesis & Woodin's Omega-Conjecture (SEP)
+  url: https://plato.stanford.edu/entries/continuum-hypothesis/
+  discipline: mathematics
+  subfield: Set Theory & Logic
+  type: Encyclopedia survey
+  scale: Foundational survey
+  status: active
+  last_verified: '2026-12-30'
+  description: Authoritative overview of CH, Woodin's Omega-logic, and generic multiverse truth.
+- id: wiki-statistics
+  name: 'Wikipedia: List of Unsolved Problems in Statistics'
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_statistics
+  discipline: mathematics
+  subfield: Statistics
+  type: Community list
+  scale: Living list
+  status: active
+  last_verified: '2026-12-30'
+  description: Foundational, methodological, and philosophical open problems in statistics.
+- id: topp
+  name: TOPP — The Open Problems Project
+  url: https://topp.openproblem.net/
+  discipline: computer-science
+  subfield: Computational Geometry
+  type: Living database
+  scale: 78+ numbered problems
+  status: active
+  last_verified: '2026-12-30'
+  description: Flagship computational geometry problem registry led by Joseph O'Rourke via GitHub PRs.
+- id: sublinear-info
+  name: Open Problems in Sublinear Algorithms
+  url: https://sublinear.info/
+  discipline: computer-science
+  subfield: Streaming & Property Testing
+  type: Community wiki
+  scale: 102+ problems
+  status: active
+  last_verified: '2026-12-30'
+  description: Long-running wiki collecting open problems in streaming, sketching, sparse recovery, and distribution testing.
+- id: rtaloop
+  name: The RTA List of Open Problems (RTALOOP)
+  url: https://www.cs.tau.ac.il/~nachum/rtaloop/
+  discipline: computer-science
+  subfield: Rewriting Systems & Logic
+  type: Living database
+  scale: 107 problems (36 solved)
+  status: active
+  last_verified: '2026-12-30'
+  description: Official RTA problem list led by Nachum Dershowitz covering termination, confluence, and equational logic.
+- id: fpt-open-problems
+  name: Parameterized Complexity / FPT Open Problems
+  url: https://fpt.wikidot.com/open-problems
+  discipline: computer-science
+  subfield: Parameterized Complexity
+  type: Community wiki
+  scale: Workshop booklets
+  status: active
+  last_verified: '2026-12-30'
+  description: Aggregates open problem booklets from Parameterized Complexity schools and WORKER/IWPEC workshops.
+- id: complexity-zoo
+  name: Complexity Zoo
+  url: https://complexityzoo.net/Complexity_Zoo
+  discipline: computer-science
+  subfield: Computational Complexity
+  type: Living wiki
+  scale: 553+ complexity classes
+  status: active
+  last_verified: '2026-12-30'
+  description: Scott Aaronson's canonical reference cataloging 553+ complexity classes and their open separation questions.
+- id: wiki-cs
+  name: 'Wikipedia: List of Unsolved Problems in Computer Science'
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science
+  discipline: computer-science
+  subfield: Theoretical CS & PL
+  type: Community list
+  scale: Living list
+  status: active
+  last_verified: '2026-12-30'
+  description: Overview of complexity separations (P vs NP, BQP vs NP, UGC), Skolem problem, dynamic optimality, and PL theory.
+- id: colt-open-problems
+  name: COLT Open Problems Track
+  url: https://learningtheory.org/colt2025/cfp.html
+  discipline: computer-science
+  subfield: Statistical Learning Theory
+  type: Conference track
+  scale: Annual PMLR track
+  status: active
+  last_verified: '2026-12-30'
+  description: Peer-reviewed annual track at COLT soliciting crisp theoretical open problems in learning, optimization, and
+    RL.
+- id: mech-interp-open-problems
+  name: Open Problems in Mechanistic Interpretability
+  url: https://arxiv.org/abs/2501.16496
+  discipline: computer-science
+  subfield: Mechanistic Interpretability / AI Safety
+  type: Review agenda
+  scale: 29 authors (Jan 2025)
+  status: active
+  last_verified: '2026-12-30'
+  description: Comprehensive agenda led by Lee Sharkey prioritizing foundational, empirical, and safety problems in interpretability.
+- id: concrete-ai-safety
+  name: Concrete Problems in AI Safety
+  url: https://arxiv.org/abs/1606.06565
+  discipline: computer-science
+  subfield: AI Safety / RL
+  type: Foundational paper
+  scale: 5 core risk areas (2016)
+  status: historical
+  last_verified: '2026-12-30'
+  description: Classic paper by Amodei et al. framing side effects, reward hacking, scalable oversight, safe exploration,
+    and shift robustness.
+- id: unsolved-ml-safety
+  name: Unsolved Problems in ML Safety
+  url: https://arxiv.org/abs/2109.13916
+  discipline: computer-science
+  subfield: ML Safety & Alignment
+  type: Position paper
+  scale: 4 pillars (2021)
+  status: active
+  last_verified: '2026-12-30'
+  description: Hendrycks et al. agenda organizing safety challenges across robustness, monitoring, alignment, and systemic
+    safety.
+- id: rlhf-open-problems
+  name: Open Problems and Fundamental Limitations of RLHF
+  url: https://openreview.net/pdf?id=bx24KpJ4Eb
+  discipline: computer-science
+  subfield: Reinforcement Learning / RLHF
+  type: Survey taxonomy
+  scale: OpenReview paper
+  status: active
+  last_verified: '2026-12-30'
+  description: Separates tractable vs. fundamental open challenges in feedback collection, reward modeling, and policy optimization.
+- id: futurework-fyi
+  name: FutureWork.fyi — Open ML Research Problems
+  url: https://priorwork.fyi/futurework
+  discipline: computer-science
+  subfield: Machine Learning (Multi-Area)
+  type: Automated portal
+  scale: Conference-indexed
+  status: active
+  last_verified: '2026-12-30'
+  description: Automated index extracting open ML problems from top conference proceedings.
+- id: galbraith-lattices
+  name: Open Problems in Lattice-Based Cryptography (Galbraith)
+  url: https://warwick.ac.uk/fac/sci/maths/research/events/2012-2013/numbertheory/ntgc/talks/lattices.pdf
+  discipline: computer-science
+  subfield: Post-Quantum Cryptography
+  type: Lecture survey
+  scale: PDF survey
+  status: historical
+  last_verified: '2026-12-30'
+  description: Survey of core hardness assumptions including SVP/CVP, LWE, NTRU, multilinear maps, and homomorphic encryption.
+- id: qed-manifesto
+  name: The QED Manifesto
+  url: https://en.wikipedia.org/wiki/QED_manifesto
+  discipline: computer-science
+  subfield: Formal Verification
+  type: Historical manifesto
+  scale: 1994 manifesto
+  status: historical
+  last_verified: '2026-12-30'
+  description: Influential proposal calling for a unified computer-verified database of all mathematics.
+- id: poplmark
+  name: The POPLmark Challenge
+  url: https://en.wikipedia.org/wiki/POPLmark_challenge
+  discipline: computer-science
+  subfield: Programming Language Theory
+  type: Benchmark challenge
+  scale: Mechanized metatheory
+  status: historical
+  last_verified: '2026-12-30'
+  description: Standardized PL benchmark suite evaluating proof assistants on formalized language metatheory.
+- id: wiki-info-theory
+  name: 'Wikipedia: List of Unsolved Problems in Information Theory'
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_information_theory
+  discipline: computer-science
+  subfield: Information Theory
+  type: Community list
+  scale: Source & channel coding
+  status: active
+  last_verified: '2026-12-30'
+  description: Summarizes key open problems in source coding and classical/quantum channel capacity.
+- id: coding-theory-open
+  name: Open Problems in Coding Theory (Dougherty, Kim & Solé)
+  url: https://gilkalai.wordpress.com/wp-content/uploads/2024/01/open_problems_in_coding_theory.pdf
+  discipline: computer-science
+  subfield: Coding Theory
+  type: Survey PDF
+  scale: Classic coding problems
+  status: active
+  last_verified: '2026-12-30'
+  description: Catalogs optimal codes, non-Abelian MacWilliams formulas, MDS codes, and Type II [72,36,16] self-dual codes.
+- id: wiki-physics
+  name: 'Wikipedia: List of Unsolved Problems in Physics'
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics
+  discipline: physics-astronomy
+  subfield: General Physics
+  type: Community list
+  scale: 60+ topics
+  status: active
+  last_verified: '2026-12-30'
+  description: Catalog spanning quantum gravity, Standard Model anomalies, QCD, high-Tc superconductivity, and turbulence.
+- id: wiki-astronomy
+  name: 'Wikipedia: List of Unsolved Problems in Astronomy'
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy
+  discipline: physics-astronomy
+  subfield: Astronomy & Cosmology
+  type: Community list
+  scale: 40+ topics
+  status: active
+  last_verified: '2026-12-30'
+  description: Covers dark matter, dark energy, Hubble tension, cosmic inflation, baryon asymmetry, and fast radio bursts.
+- id: iqoqi-oqp
+  name: Open Quantum Problems (IQOQI Vienna)
+  url: https://oqp.iqoqi.oeaw.ac.at/
+  discipline: physics-astronomy
+  subfield: Quantum Information Theory
+  type: Archived curated list
+  scale: 29+ problems (closed Dec 14, 2026)
+  status: archived
+  last_verified: '2026-12-30'
+  description: Revived by IQOQI Vienna in 2017; formally closed Dec 14, 2026 after summer 2026 AI-generated proofs resolved
+    long-standing problems without human insight.
+- id: baez-physics
+  name: 'John Baez: Open Questions in Physics'
+  url: https://math.ucr.edu/home/baez/physics/General/open_questions.html
+  discipline: physics-astronomy
+  subfield: Theoretical Physics
+  type: Classic FAQ
+  scale: UC Riverside FAQ
+  status: historical
+  last_verified: '2026-12-30'
+  description: Classic Usenet Physics FAQ covering cosmology, particle physics, quantum mechanics, and condensed matter.
+- id: astro2020
+  name: Astro2020 Decadal Survey
+  url: https://www.nationalacademies.org/projects/DEPS-BPA-18-01/publication/26141
+  discipline: physics-astronomy
+  subfield: Astronomy & Astrophysics
+  type: Decadal survey
+  scale: 628-page report
+  status: active
+  last_verified: '2026-12-30'
+  description: National Academies roadmap defining U.S. astronomy scientific priorities and major observatories for the 2020s.
+- id: snowmass-p5
+  name: Snowmass 2021 & 2023 P5 Report
+  url: https://www.usparticlephysics.org/2023-p5-report/assets/pdf/2023_P5_Report_Spreads.pdf
+  discipline: physics-astronomy
+  subfield: High-Energy / Particle Physics
+  type: Federal strategic plan
+  scale: 10–20 year roadmap
+  status: active
+  last_verified: '2026-12-30'
+  description: Translates Snowmass 2021 HEP open questions (Higgs, neutrinos, dark matter, cosmic acceleration) into prioritized
+    experiments.
+- id: jpp-plasma
+  name: 'Journal of Plasma Physics: Solved & Unsolved Problems'
+  url: https://www.cambridge.org/core/journals/journal-of-plasma-physics/collections/solved-and-unsolved-problems-in-plasma-physics
+  discipline: physics-astronomy
+  subfield: Plasma Physics & Fusion
+  type: Journal collection
+  scale: Cambridge Core special
+  status: active
+  last_verified: '2026-12-30'
+  description: Curated collection examining turbulence, zonal flows, shock waves, and magnetic confinement fusion.
+- id: openproblems-bio-list
+  name: Open Problems in Single-Cell Analysis
+  url: https://openproblems.bio/
+  discipline: bio-med-chem
+  subfield: Single-Cell Genomics
+  type: Living benchmark
+  scale: 14 open problems
+  status: active
+  last_verified: '2026-12-30'
+  description: CZI-supported GitHub benchmark suite formalizing single-cell analysis bottlenecks with standardized datasets.
+- id: grand-challenges-health
+  name: Grand Challenges (Global Health)
+  url: https://gcgh.grandchallenges.org/about
+  discipline: bio-med-chem
+  subfield: Global Health & Biomedicine
+  type: Grant initiative
+  scale: Active since 2003
+  status: active
+  last_verified: '2026-12-30'
+  description: Gates Foundation-launched platform funding targeted challenges in infectious disease, vaccines, nutrition,
+    and synthetic biology.
+- id: 23-systems-neuro
+  name: 23 Problems in Systems Neuroscience (van Hemmen & Sejnowski)
+  url: https://academic.oup.com/book/4769
+  discipline: bio-med-chem
+  subfield: Systems Neuroscience
+  type: Edited volume
+  scale: 23 problems (2006)
+  status: historical
+  last_verified: '2026-12-30'
+  description: Oxford University Press volume covering brain evolution, cortical organization, neural computation, and consciousness.
+- id: adolphs-neuro
+  name: 'Adolphs (2015): The Unsolved Problems of Neuroscience'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4574630/
+  discipline: bio-med-chem
+  subfield: Neuroscience
+  type: Journal perspective
+  scale: 23 problems (Current Biology)
+  status: active
+  last_verified: '2026-12-30'
+  description: Organizes 23 open neuroscience problems into five solvability horizons from near-term to potentially unsolvable.
+- id: openlongevity
+  name: OpenLongevity (Open Problems in Ageing Science)
+  url: https://longevityknowledge.app/
+  discipline: bio-med-chem
+  subfield: Aging & Biogerontology
+  type: Living database
+  scale: Companion to GeroScience 2026
+  status: active
+  last_verified: '2026-12-30'
+  description: Community database compiling and classifying open problems in aging biology (University of Birmingham / Impetus
+    Grants).
+- id: nasa-astrobiology
+  name: NASA Astrobiology Strategy
+  url: https://astrobiology.nasa.gov/nai/media/medialibrary/2015/10/NASA_Astrobiology_Strategy_2015_151008.pdf
+  discipline: bio-med-chem
+  subfield: Astrobiology & Origin of Life
+  type: Agency roadmap
+  scale: Decadal PDF
+  status: active
+  last_verified: '2026-12-30'
+  description: Frames key open questions on prebiotic chemistry, planetary co-evolution, habitability, and biosignature detection.
+- id: wiki-chemistry
+  name: 'Wikipedia: List of Unsolved Problems in Chemistry'
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry
+  discipline: bio-med-chem
+  subfield: General Chemistry
+  type: Community list
+  scale: Living list
+  status: active
+  last_verified: '2026-12-30'
+  description: Aggregates open questions across single-atom catalysis, superheavy elements (Z>137), ambient ammonia synthesis,
+    and enzyme design.
+- id: global-mental-health
+  name: Grand Challenges in Global Mental Health (Collins et al.)
+  url: https://pubmed.ncbi.nlm.nih.gov/23637578/
+  discipline: bio-med-chem
+  subfield: Psychiatry & Global Health
+  type: Consensus series
+  scale: Nature / PLoS Med
+  status: historical
+  last_verified: '2026-12-30'
+  description: Landmark global research prioritization initiative for preventing and integrating mental healthcare worldwide.
+- id: iahs-23-hydrology
+  name: 'IAHS: The 23 Unsolved Problems in Hydrology (UPH)'
+  url: https://iahs.info/Initiatives/Working-Groups/IAHS-UPH/The-23-Unsolved-Questions/
+  discipline: earth-engineering
+  subfield: Hydrology & Water Science
+  type: Community consensus
+  scale: 23 problems (2019)
+  status: active
+  last_verified: '2026-12-30'
+  description: Groups 23 open hydrology problems into 7 themes covering time variability, scaling, extremes, interfaces, and
+    modeling.
+- id: nae-14-engineering
+  name: NAE 14 Grand Challenges for Engineering
+  url: https://www.nae.edu/20782/grand-challenges-project
+  discipline: earth-engineering
+  subfield: Engineering (General)
+  type: Canonical list
+  scale: 14 challenges (2008)
+  status: active
+  last_verified: '2026-12-30'
+  description: U.S. National Academy of Engineering 21st-century priorities from economical solar and fusion to cyberspace
+    security.
+- id: science-robotics-10
+  name: The Grand Challenges of Science Robotics (Yang et al.)
+  url: https://pubmed.ncbi.nlm.nih.gov/33141701/
+  discipline: earth-engineering
+  subfield: Robotics
+  type: Journal review
+  scale: 10 grand challenges (2018)
+  status: active
+  last_verified: '2026-12-30'
+  description: Outlines ten core technical and societal challenges in robotics.
+- id: wcrp-climate
+  name: WCRP Grand Challenges
+  url: https://www.wcrp-climate.org/grand-challenges/grand-challenges-overview
+  discipline: earth-engineering
+  subfield: Climate Science
+  type: International agenda
+  scale: 7 challenges
+  status: active
+  last_verified: '2026-12-30'
+  description: Targets melting ice, climate sensitivity, carbon feedbacks, weather extremes, sea-level rise, and near-term
+    climate prediction.
+- id: discovered-materials
+  name: 'Discovered Materials: Grand Challenges'
+  url: https://discoveredmaterials.com/grand-challenges/
+  discipline: earth-engineering
+  subfield: Materials Science
+  type: Prize-backed list
+  scale: 5 problems ($1M pool, late 2026)
+  status: active
+  last_verified: '2026-12-30'
+  description: Five verifiable prize-backed challenges including cuprate superconductivity theory and quantum chemistry speed-accuracy
+    barrier.
+- id: homeworld-biotech
+  name: 'Homeworld Collective: Climate Biotech Problem Statements'
+  url: https://www.homeworld.bio/research/problem-statement-repository/
+  discipline: earth-engineering
+  subfield: Climate Biotech
+  type: Living repository
+  scale: Actionable statements
+  status: active
+  last_verified: '2026-12-30'
+  description: Actionable problem statements in greenhouse gas removal, atmospheric methane oxidation, and climate biotechnology.
+- id: frontier-cdr-gaps
+  name: 'Frontier Climate: Carbon Removal Knowledge Gaps'
+  url: https://gaps.frontierclimate.com/
+  discipline: earth-engineering
+  subfield: Carbon Removal (CDR)
+  type: Archived database
+  scale: 100+ gaps (2022 snapshot)
+  status: archived
+  last_verified: '2026-12-30'
+  description: Collaborative Frontier/RMI database of 100+ CDR knowledge gaps (deprecated 2022 snapshot).
+- id: sutherland-100-ecology
+  name: 'Sutherland et al.: 100 Fundamental Ecological Questions'
+  url: https://research.lancaster-university.uk/en/publications/identification-of-100-fundamental-ecological-questions/
+  discipline: earth-engineering
+  subfield: Ecology
+  type: Canonical list
+  scale: 100 questions (2013)
+  status: historical
+  last_verified: '2026-12-30'
+  description: Journal of Ecology synthesis identifying 100 foundational unanswered questions across ecological subfields.
+- id: wiki-geoscience
+  name: 'Wikipedia: List of Unsolved Problems in Geoscience'
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience
+  discipline: earth-engineering
+  subfield: Geoscience
+  type: Community list
+  scale: Living list
+  status: active
+  last_verified: '2026-12-30'
+  description: Compiles open questions on early Earth formation, erosion laws, ENSO/QBO dynamics, and mantle/core geology.
+- id: wiki-economics
+  name: 'Wikipedia: List of Unsolved Problems in Economics'
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_economics
+  discipline: social-humanities
+  subfield: Economics
+  type: Community list
+  scale: Living list
+  status: active
+  last_verified: '2026-12-30'
+  description: Covers capital theory, behavioral economics, stochastic volatility option pricing, and economic anthropology.
+- id: gpi-economics
+  name: Global Priorities Institute (GPI) Economics Research Agenda
+  url: https://www.globalprioritiesinstitute.org/wp-content/uploads/GPI-Economics-Research-Agenda-Version-1-November-2024.pdf
+  discipline: social-humanities
+  subfield: Economics & Global Priorities
+  type: Research agenda
+  scale: v1 (Nov 2024 PDF)
+  status: active
+  last_verified: '2026-12-30'
+  description: Oxford GPI agenda covering normative parameters, catastrophic tail risk, and AI mechanism design.
+- id: 80000-hours-gpr
+  name: '80,000 Hours: Global Priorities Research'
+  url: https://80000hours.org/problem-profiles/global-priorities-research/
+  discipline: social-humanities
+  subfield: Effective Altruism / Metascience
+  type: Problem profile
+  scale: Living bibliography
+  status: active
+  last_verified: '2026-12-30'
+  description: Overview of foundational global priorities research, neglectedness assessments, and active cause agendas.
+- id: wiki-philosophy
+  name: 'Wikipedia: List of Philosophical Problems'
+  url: https://en.wikipedia.org/wiki/List_of_philosophical_problems
+  discipline: social-humanities
+  subfield: Philosophy
+  type: Community list
+  scale: Living list
+  status: active
+  last_verified: '2026-12-30'
+  description: Compiles enduring open problems across epistemology, philosophy of mind, ethics, metaphysics, and philosophy
+    of science.
+- id: philpapers-2020
+  name: PhilPapers Survey 2020
+  url: https://survey2020.philpeople.org/
+  discipline: social-humanities
+  subfield: Philosophy
+  type: Empirical survey
+  scale: 1,785 philosophers
+  status: active
+  last_verified: '2026-12-30'
+  description: Quantitative survey mapping expert consensus and active disagreement across core philosophical questions.
+- id: ashby-cybernetics
+  name: Ashby's Unsolved Problems in Cybernetics
+  url: https://theratioclub.org/unsolved-problems-in-cybernetics
+  discipline: social-humanities
+  subfield: Cybernetics & Cognitive Science
+  type: Historical canonical
+  scale: 56 problems
+  status: historical
+  last_verified: '2026-12-30'
+  description: W. Ross Ashby's 56 open problems across epistemology, random nets, information theory, psychology, and sociology.
+- id: technical-ai-governance
+  name: Open Problems in Technical AI Governance (2025)
+  url: https://arxiv.org/html/2407.14981
+  discipline: social-humanities
+  subfield: AI Governance & Policy
+  type: Research agenda
+  scale: 2025 preprint
+  status: active
+  last_verified: '2026-12-30'
+  description: Maps open technical-policy questions for governing frontier AI systems across evaluation, verification, and
+    compliance.
+- id: ncii-csam-ai-law
+  name: 'Operationalizing NCII and CSAM Law in the Age of AI: Open Problems'
+  url: https://arxiv.org/abs/2611.07831
+  discipline: social-humanities
+  subfield: Law & Tech Policy
+  type: Research agenda
+  scale: Nov 2026 preprint
+  status: active
+  last_verified: '2026-12-30'
+  description: Outlines open problems at the technical-legal interface of generative AI legislation.
+- id: open-linguistics
+  name: Open Problems in Linguistics and Lexicography
+  url: https://books.google.com.ph/books?id=a_fGkCEe8LkC&printsec=frontcover&source=gbs_atb
+  discipline: social-humanities
+  subfield: Linguistics
+  type: Open-access volume
+  scale: 373 pages (2006)
+  status: historical
+  last_verified: '2026-12-30'
+  description: Polimetrica open-access volume compiling unresolved questions in theoretical linguistics and lexicography.

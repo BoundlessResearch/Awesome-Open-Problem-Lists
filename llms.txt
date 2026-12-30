@@ -1,0 +1,8 @@
+# Awesome Open Problem Lists & Agentic Solving Platforms
+
+> Machine-readable registry of cross-disciplinary open problem lists and AI-agent-accessible solving platforms.
+
+- Full JSON API: docs/api/index.json
+- Platforms YAML: data/platforms.yaml
+- Open Problem Lists YAML: data/lists.yaml
+- Agent Contribution Protocol: AGENTS.md

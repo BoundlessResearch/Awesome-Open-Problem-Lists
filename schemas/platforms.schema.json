@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Awesome Open Problems Platforms Schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "name",
+      "url",
+      "category",
+      "domains",
+      "scale",
+      "verification",
+      "agent_access",
+      "status",
+      "last_verified"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 2
+      },
+      "url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "repo": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "ai-agent-native",
+          "formal-verification-hub",
+          "benchmark-and-record",
+          "crowdsourced-and-bounty"
+        ]
+      },
+      "domains": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "scale": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      },
+      "agent_access": {
+        "type": "object",
+        "required": [
+          "protocols",
+          "workflow"
+        ],
+        "properties": {
+          "protocols": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "cli": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "api": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mcp": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "workflow": {
+            "type": "string"
+          }
+        }
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "active",
+          "archived",
+          "deprecated"
+        ]
+      },
+      "last_verified": {
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+name: Suggest an Open Problem List or Solving Platform
+description: Propose a new verified open problem list or AI-agent solving platform.
+title: "[Add]: "
+labels: ["enhancement", "new-entry"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Entry Type
+      options:
+        - Solving Platform (data/platforms.yaml)
+        - Open Problem List (data/lists.yaml)
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Verified Official URL
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Domains, Verification Mechanism & Agent Access (if applicable)
+      description: Include protocol URLs (llms.txt / AGENTS.md / MCP / CLI / API) for solving platforms.
+    validations:
+      required: true
