@@ -887,3 +887,710 @@
   status: historical
   last_verified: '2026-12-30'
   description: Polimetrica open-access volume compiling unresolved questions in theoretical linguistics and lexicography.
+- id: aim-problem-lists
+  name: AIM Problem Lists (AimPL)
+  url: http://aimpl.org/
+  discipline: mathematics
+  subfield: Cross-Disciplinary Mathematics
+  type: Curated portal
+  scale: 100+ workshop topic lists
+  status: active
+  last_verified: '2026-12-30'
+  description: American Institute of Mathematics wiki-style platform maintaining curated unsolved problem lists across algebra,
+    geometry, analysis, combinatorics, logic, number theory, PDEs, and topology.
+- id: ben-green-100-open-problems
+  name: Ben Green's 100 Open Problems
+  url: https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf
+  discipline: mathematics
+  subfield: Additive Combinatorics & Number Theory
+  type: Problem list (PDF)
+  scale: 100 problems
+  status: active
+  last_verified: '2026-12-30'
+  description: Influential compilation of 100 open problems in combinatorics and number theory by Ben Green (Oxford), actively
+    formalized in Formal Conjectures.
+- id: thurston-24-questions
+  name: Thurston's 24 Questions on 3-Manifolds
+  url: https://en.wikipedia.org/wiki/Thurston%27s_24_questions
+  discipline: mathematics
+  subfield: Low-Dimensional Topology & Geometry
+  type: Canonical list
+  scale: 24 questions (22 resolved)
+  status: historical
+  last_verified: '2026-12-30'
+  description: William Thurston's 1982 Bulletin of the AMS list of 24 foundational questions on 3-manifolds, Kleinian groups,
+    and hyperbolic geometry (2 remain open).
+- id: taniyama-problems
+  name: Taniyama's Problems
+  url: https://en.wikipedia.org/wiki/Taniyama%27s_problems
+  discipline: mathematics
+  subfield: Algebraic Number Theory & Arithmetic Geometry
+  type: Canonical list
+  scale: 36 problems (1955)
+  status: historical
+  last_verified: '2026-12-30'
+  description: Yutaka Taniyama's 1955 Tokyo-Nikko symposium problem list on elliptic curves and modular forms, preceding the
+    modularity theorem.
+- id: opac-blog
+  name: Open Problems in Algebraic Combinatorics (OPAC)
+  url: https://realopacblog.wordpress.com/
+  discipline: mathematics
+  subfield: Algebraic Combinatorics
+  type: Community blog
+  scale: Ongoing series
+  status: active
+  last_verified: '2026-12-30'
+  description: Community blog (with OPAC AMS proceedings) sharing open problems on symmetric functions, character tables,
+    cluster algebras, and positivity conjectures.
+- id: brass-moser-pach-discrete-geometry
+  name: Research Problems in Discrete Geometry (Brass-Moser-Pach)
+  url: https://www.renyi.hu/~pach/research_problems.html
+  discipline: mathematics
+  subfield: Discrete & Combinatorial Geometry
+  type: Companion site / Book
+  scale: 500+ problems
+  status: active
+  last_verified: '2026-12-30'
+  description: Official companion page for Brass, Moser, and Pach's 2005 Springer compendium of 500+ open problems in discrete
+    geometry.
+- id: ohtsuki-knot-3-manifold-problems
+  name: Problems on Invariants of Knots and 3-Manifolds (Ohtsuki)
+  url: https://arxiv.org/abs/math/0406190
+  discipline: mathematics
+  subfield: Knot Theory & 3-Manifolds
+  type: Problem list (Paper)
+  scale: 60+ contributors
+  status: archived
+  last_verified: '2026-12-30'
+  description: Comprehensive collection of open problems on quantum and classical invariants of knots and 3-manifolds edited
+    by Tomotada Ohtsuki.
+- id: knot-atlas
+  name: The Knot Atlas
+  url: https://katlas.org/
+  discipline: mathematics
+  subfield: Knot Theory
+  type: Community wiki / Database
+  scale: 10- & 11-crossing tables
+  status: active
+  last_verified: '2026-12-30'
+  description: User-editable MediaWiki atlas of knots and links featuring the Rolfsen and Hoste-Thistlethwaite tables and
+    collaborative to-do lists.
+- id: randomstrasse101
+  name: Randomstrasse101 Open Problems (ETH Zürich)
+  url: https://randomstrasse101.math.ethz.ch/
+  discipline: mathematics
+  subfield: Probability, RMT & Statistics
+  type: Research blog
+  scale: 38+ numbered problems
+  status: active
+  last_verified: '2026-12-30'
+  description: ETH Zürich research blog publishing curated open problems in probability, random matrix theory, statistical-to-computational
+    gaps, and discrepancy theory.
+- id: gardner-geometric-tomography
+  name: Geometric Tomography Open Problems & Updates (Gardner)
+  url: https://faculty.gardner.wwu.edu/Update%20Version%203_0.pdf
+  discipline: mathematics
+  subfield: Convex Geometry & Tomography
+  type: Living tracker (PDF)
+  scale: Updated Sep 2026
+  status: active
+  last_verified: '2026-12-30'
+  description: Richard J. Gardner's living update document tracking solutions, partial results, and open status of problems
+    from Geometric Tomography (2nd ed.).
+- id: deift-rmt-open-problems-ii
+  name: Some Open Problems in Random Matrix Theory and Integrable Systems II (Deift)
+  url: https://arxiv.org/abs/1703.04931
+  discipline: mathematics
+  subfield: Random Matrix Theory
+  type: Problem list (Paper)
+  scale: Multi-problem follow-up
+  status: archived
+  last_verified: '2026-12-30'
+  description: Percy Deift's 2017 follow-up updating progress on random matrix theory and integrable systems problems while
+    posing new questions.
+- id: grafakos-harmonic-analysis-problems
+  name: Some Problems in Harmonic Analysis (Grafakos et al.)
+  url: https://arxiv.org/abs/1701.06637
+  discipline: mathematics
+  subfield: Harmonic Analysis
+  type: Problem list (Paper)
+  scale: 16 open problems
+  status: archived
+  last_verified: '2026-12-30'
+  description: Sixteen open problems in harmonic analysis collected by Grafakos, Oliveira e Silva, Pramanik, Seeger, and Stovall.
+- id: montalban-reverse-mathematics
+  name: Open Questions in Reverse Mathematics (Montalbán)
+  url: https://projecteuclid.org/journals/bulletin-of-symbolic-logic/volume-17/issue-3/Open-questions-in-reverse-mathematics/10.2178/bsl/1309952320.full
+  discipline: mathematics
+  subfield: Mathematical Logic & Reverse Math
+  type: Survey / Problem list
+  scale: Multi-section list
+  status: historical
+  last_verified: '2026-12-30'
+  description: Antonio Montalbán's landmark 2011 Bulletin of Symbolic Logic paper presenting open questions across the Big
+    Five and reverse mathematics.
+- id: algebraic-statistics-open-problems
+  name: Open Problems in Algebraic Statistics
+  url: https://arxiv.org/html/0707.4558v2
+  discipline: mathematics
+  subfield: Statistics & Algebraic Geometry
+  type: Problem list (Paper)
+  scale: 5 sections + bonus
+  status: historical
+  last_verified: '2026-12-30'
+  description: Influential open-problems collection covering graphical models with hidden variables, ML degree, and Gaussian
+    conditional independence.
+- id: tu-darmstadt-lattice-challenge
+  name: TU Darmstadt Lattice Challenge
+  url: https://www.latticechallenge.org/
+  discipline: computer-science
+  subfield: Post-Quantum Cryptography & Lattices
+  type: Benchmark challenge
+  scale: Dimensions 200–2000
+  status: active
+  last_verified: '2026-12-30'
+  description: Ajtai-based lattice basis reduction challenge suite benchmarking shortest vector algorithms up to dimension
+    2000.
+- id: tu-darmstadt-lwe-challenge
+  name: TU Darmstadt LWE Challenge
+  url: https://www.latticechallenge.org/lwe_challenge/
+  discipline: computer-science
+  subfield: Post-Quantum Cryptography & Lattices
+  type: Benchmark challenge
+  scale: n=40–120 (records through Aug 2026)
+  status: active
+  last_verified: '2026-12-30'
+  description: Long-running Learning With Errors challenge table evaluating practical hardness of LWE solvers.
+- id: tu-darmstadt-svp-challenge
+  name: TU Darmstadt SVP Challenge
+  url: https://www.latticechallenge.org/svp-challenge/
+  discipline: computer-science
+  subfield: Post-Quantum Cryptography & Lattices
+  type: Benchmark challenge
+  scale: Dimensions 140–300
+  status: active
+  last_verified: '2026-12-30'
+  description: Random Goldstein-Mayer lattice challenge evaluating sieving and enumeration algorithms for the Shortest Vector
+    Problem.
+- id: rsa-factoring-challenge
+  name: RSA Factoring Challenge
+  url: https://en.wikipedia.org/wiki/RSA_Factoring_Challenge
+  discipline: computer-science
+  subfield: Cryptography & Factoring
+  type: Benchmark challenge
+  scale: 54 semiprimes (RSA-100 to RSA-2048)
+  status: archived
+  last_verified: '2026-12-30'
+  description: Historic RSA Laboratories integer factorization benchmark whose remaining semiprimes continue to be tracked
+    through late 2026.
+- id: certicom-ecc-challenge
+  name: The Certicom ECC Challenge
+  url: https://www.certicom.com/content/certicom/en/the-certicom-ecc-challenge.html
+  discipline: computer-science
+  subfield: Elliptic Curve Cryptography
+  type: Benchmark challenge
+  scale: 109-bit to 359-bit levels
+  status: historical
+  last_verified: '2026-12-30'
+  description: Certicom's 1997 ECDLP challenge suite; 109-bit instances are solved while 131-bit and Level II (163–359 bit)
+    remain open.
+- id: quantum-algorithm-zoo
+  name: Quantum Algorithm Zoo
+  url: https://quantumalgorithmzoo.org/
+  discipline: computer-science
+  subfield: Quantum Computing & Algorithms
+  type: Living catalog
+  scale: 60+ algorithm families
+  status: active
+  last_verified: '2026-12-30'
+  description: Stephen Jordan's comprehensive catalog of quantum algorithms documenting known speedups and open complexity
+    gaps.
+- id: aaronson-quantum-challenges
+  name: Ten Semi-Grand Challenges for Quantum Computing Theory (Aaronson)
+  url: https://www.scottaaronson.com/writings/qchallenge.html
+  discipline: computer-science
+  subfield: Quantum Computing Theory
+  type: Personal problem list
+  scale: 10 challenges
+  status: historical
+  last_verified: '2026-12-30'
+  description: Scott Aaronson's influential list covering fault-tolerance thresholds, classical simulability, BQP vs. PH,
+    and quantum proofs.
+- id: aaronson-quantum-projects
+  name: Research Projects in Quantum Complexity Theory (Aaronson)
+  url: https://scottaaronson.blog/?p=471
+  discipline: computer-science
+  subfield: Quantum Complexity Theory
+  type: Blog problem list
+  scale: 7 topics (~20 problems)
+  status: archived
+  last_verified: '2026-12-30'
+  description: Scott Aaronson's follow-up list targeting graduate-scale open questions in quantum query complexity, postselection,
+    and QMA(2).
+- id: graph-drawing-open-problems
+  name: Selected Open Problems in Graph Drawing (Kobourov et al.)
+  url: https://www2.cs.arizona.edu/~kobourov/gd-open.pdf
+  discipline: computer-science
+  subfield: Graph Drawing & Visualization
+  type: Problem list (PDF)
+  scale: Multi-topic selection
+  status: archived
+  last_verified: '2026-12-30'
+  description: Curated collection of open problems in 2D/3D straight-line, orthogonal, and proximity graph drawings.
+- id: fine-grained-complexity-opl
+  name: Open Problem List for Fine-Grained Complexity Design
+  url: https://duch.mimuw.edu.pl/~malcin/opl.pdf
+  discipline: computer-science
+  subfield: Fine-Grained & Parameterized Complexity
+  type: Workshop list (PDF)
+  scale: 16+ open problems
+  status: archived
+  last_verified: '2026-12-30'
+  description: Workshop open-problem list covering Even Set, Eulerian SCC Deletion, balanced QBF, cutwidth, and chromatic
+    index complexity.
+- id: williams-fine-grained-questions
+  name: On Some Fine-Grained Questions in Algorithms and Complexity (Williams)
+  url: https://people.csail.mit.edu/virgi/eccentri.pdf
+  discipline: computer-science
+  subfield: Fine-Grained Complexity
+  type: Survey / Problem list (PDF)
+  scale: 3 core hypotheses + graph/string problems
+  status: historical
+  last_verified: '2026-12-30'
+  description: Virginia Vassilevska Williams's survey of fine-grained reductions and open questions rooted in 3-SUM, SETH,
+    and APSP.
+- id: sat-competition
+  name: SAT Competition
+  url: https://satcompetition.github.io/2025/index.html
+  discipline: computer-science
+  subfield: Automated Reasoning & SAT Solving
+  type: Annual benchmark
+  scale: Main & Parallel tracks
+  status: active
+  last_verified: '2026-12-30'
+  description: Annual SAT solver competition publishing hard benchmark suites and tracking state-of-the-art Boolean satisfiability
+    progress.
+- id: smt-comp
+  name: SMT-COMP
+  url: https://smt-comp.github.io/
+  discipline: computer-science
+  subfield: Automated Reasoning & SMT Solving
+  type: Annual benchmark
+  scale: 21st edition (2026)
+  status: active
+  last_verified: '2026-12-30'
+  description: International Satisfiability Modulo Theories Competition evaluating solvers on standardized SMT-LIB benchmarks.
+- id: casc-atp
+  name: CASC (CADE ATP System Competition)
+  url: https://tptp.org/CASC/
+  discipline: computer-science
+  subfield: Automated Theorem Proving
+  type: Annual benchmark
+  scale: CASC-30 (2026)
+  status: active
+  last_verified: '2026-12-30'
+  description: Annual world championship evaluating fully automatic classical logic theorem provers on TPTP problems.
+- id: differential-privacy-open-problems
+  name: DifferentialPrivacy.org Open Problems Series
+  url: https://differentialprivacy.org/open-problem-selection/
+  discipline: computer-science
+  subfield: Differential Privacy
+  type: Community blog
+  scale: Ongoing problem posts
+  status: active
+  last_verified: '2026-12-30'
+  description: Research blog series posing formal open problems in differential privacy with partial bounds and conjectures.
+- id: federated-learning-open-problems
+  name: Advances and Open Problems in Federated Learning (Kairouz et al.)
+  url: https://arxiv.org/abs/1912.04977
+  discipline: computer-science
+  subfield: Federated Learning & Distributed ML
+  type: Survey / Problem list
+  scale: 59 authors, 7 sections
+  status: historical
+  last_verified: '2026-12-30'
+  description: Consensus survey mapping open problems across cross-device/cross-silo FL, non-IID optimization, privacy, robustness,
+    and fairness.
+- id: cooperative-ai-open-problems
+  name: Open Problems in Cooperative AI (Dafoe et al.)
+  url: https://arxiv.org/abs/2012.08630
+  discipline: computer-science
+  subfield: Multi-Agent Systems & AI
+  type: Research agenda
+  scale: Multi-pillar agenda
+  status: historical
+  last_verified: '2026-12-30'
+  description: 'Foundational agenda defining open problems in multi-agent cooperation: understanding, communication, commitment,
+    and institution design.'
+- id: causal-ml-open-problems
+  name: 'Causal Machine Learning: A Survey and Open Problems (Kaddour et al.)'
+  url: https://www.causal-machine-learning.com/
+  discipline: computer-science
+  subfield: Causal Inference & ML
+  type: Companion site / Survey
+  scale: 5 problem categories
+  status: active
+  last_verified: '2026-12-30'
+  description: Companion site synthesizing open problems across causal supervised learning, generative modeling, explanations,
+    fairness, and RL.
+- id: gnn-open-problems-zhou
+  name: 'Graph Neural Networks: Review and Open Problems (Zhou et al.)'
+  url: https://arxiv.org/abs/1812.08434
+  discipline: computer-science
+  subfield: Graph Machine Learning
+  type: Survey / Problem list
+  scale: 4 core open problems
+  status: historical
+  last_verified: '2026-12-30'
+  description: Widely cited AI Open survey categorizing GNN design pipelines and outlining four foundational open research
+    problems.
+- id: grand-challenges-computing-research
+  name: Grand Challenges for Computing Research (Hoare & Milner)
+  url: https://academic.oup.com/comjnl/article-abstract/48/1/49/361015
+  discipline: computer-science
+  subfield: Formal Verification & Software Engineering
+  type: Canonical list
+  scale: UKCRC grand challenges
+  status: historical
+  last_verified: '2026-12-30'
+  description: 2005 Computer Journal report by Tony Hoare and Robin Milner summarizing UKCRC grand challenges including verified
+    software.
+- id: origins-worlds-life-decadal
+  name: 'Origins, Worlds, and Life: Planetary Science & Astrobiology Decadal Survey 2023–2032'
+  url: https://www.nationalacademies.org/read/26522
+  discipline: physics-astronomy
+  subfield: Planetary Science & Astrobiology
+  type: Decadal survey
+  scale: 12 priority science questions
+  status: active
+  last_verified: '2026-12-30'
+  description: National Academies consensus strategy organizing priority questions across origins, worlds/processes, and life/habitability
+    for 2023–2032.
+- id: nsac-2023-nuclear-lrp
+  name: NSAC 2023 Long Range Plan for Nuclear Science
+  url: https://nuclearsciencefuture.org/wp-content/uploads/2023/11/NSAC-LRP-2023-v1.3.pdf
+  discipline: physics-astronomy
+  subfield: Nuclear Physics
+  type: Long-range plan
+  scale: Multi-theme community plan
+  status: active
+  last_verified: '2026-12-30'
+  description: DOE/NSF Nuclear Science Advisory Committee roadmap covering quarks/gluons, nuclear structure, isotopes, and
+    quantum/AI synergies.
+- id: solar-space-physics-decadal-2024
+  name: Heliophysics Decadal Survey 2024–2033
+  url: https://www.nationalacademies.org/projects/DEPS-SSB-21-03/publication/27938
+  discipline: physics-astronomy
+  subfield: Heliophysics & Space Weather
+  type: Decadal survey
+  scale: 10-year strategy
+  status: active
+  last_verified: '2026-12-30'
+  description: National Academies consensus report coordinating solar and space physics missions and space-weather priorities
+    for 2024–2033.
+- id: doe-bes-five-grand-challenges
+  name: 'Directing Matter and Energy: Five Challenges for Science and the Imagination'
+  url: https://www.osti.gov/biblio/935427
+  discipline: physics-astronomy
+  subfield: Condensed Matter & Quantum Physics
+  type: Grand-challenge report
+  scale: 5 challenges
+  status: historical
+  last_verified: '2026-12-30'
+  description: DOE BESAC report framing atomic/electronic control of matter, emergent correlations, and far-from-equilibrium
+    systems.
+- id: doe-fes-workshop-reports
+  name: U.S. DOE Fusion Energy Sciences (FES) Workshop Reports
+  url: https://science.osti.gov/fes/Community-Resources/Workshop-Reports
+  discipline: physics-astronomy
+  subfield: Fusion Energy & Plasma Science
+  type: Workshop archive
+  scale: Multi-report series
+  status: active
+  last_verified: '2026-12-30'
+  description: Official DOE Office of Science hub cataloging grand-challenge and roadmap reports for magnetic/inertial fusion
+    and plasma science.
+- id: high-dim-quantum-photonics-roadmap
+  name: 'High-Dimensional Quantum Photonics: Roadmap (2026)'
+  url: https://arxiv.org/abs/2604.06528
+  discipline: physics-astronomy
+  subfield: Quantum Photonics
+  type: Community roadmap
+  scale: 33 authors (Apr 2026)
+  status: active
+  last_verified: '2026-12-30'
+  description: Multi-author 2026 roadmap detailing open challenges in distribution, measurement, manipulation, and integration
+    of high-dimensional quantum photonics.
+- id: 2d-materials-photonics-roadmap
+  name: Roadmap for Photonics with 2D Materials (ACS Photonics, 2025)
+  url: https://pubs.acs.org/apchd5/article/12/8/3961/3760380/Roadmap-for-Photonics-with-2D-Materials
+  discipline: physics-astronomy
+  subfield: Nanophotonics & 2D Materials
+  type: Editorial roadmap
+  scale: 43 sections (2025)
+  status: active
+  last_verified: '2026-12-30'
+  description: ACS Photonics roadmap surveying frontiers in 2D polaritonics, moiré twistoptics, nonlinear quantum light generation,
+    and integrated photonics.
+- id: quantum-control-20-open-problems
+  name: Twenty Open Problems in Quantum Control (Jacobs, 2013)
+  url: https://arxiv.org/abs/1304.0819
+  discipline: physics-astronomy
+  subfield: Quantum Control
+  type: Problem list
+  scale: 20 open problems
+  status: historical
+  last_verified: '2026-12-30'
+  description: Curated list by Kurt Jacobs cataloging foundational open problems in feedback, measurement, and optimal control
+    of quantum systems.
+- id: cancer-grand-challenges
+  name: Cancer Grand Challenges
+  url: https://www.cancergrandchallenges.org/challenges
+  discipline: bio-med-chem
+  subfield: Oncology
+  type: Grand-challenge program
+  scale: Up to $34M per team
+  status: active
+  last_verified: '2026-12-30'
+  description: Global initiative co-founded by Cancer Research UK tackling the hardest unresolved problems in cancer biology
+    and treatment.
+- id: who-bacterial-priority-pathogens-2024
+  name: WHO Bacterial Priority Pathogens List (2024)
+  url: https://www.who.int/publications/i/item/9789240093461
+  discipline: bio-med-chem
+  subfield: Antimicrobial Resistance
+  type: Priority list
+  scale: 24 pathogens / 15 families
+  status: active
+  last_verified: '2026-12-30'
+  description: WHO update ranking drug-resistant bacteria into Critical, High, and Medium R&D tiers to guide global antibiotic
+    development.
+- id: who-fungal-priority-pathogens-2022
+  name: WHO Fungal Priority Pathogens List (2022)
+  url: https://www.who.int/publications/i/item/9789240060241
+  discipline: bio-med-chem
+  subfield: Mycology & Infectious Disease
+  type: Priority list
+  scale: 19 fungal pathogens
+  status: active
+  last_verified: '2026-12-30'
+  description: Inaugural WHO list categorizing systemic fungal pathogens into Critical, High, and Medium R&D priority tiers.
+- id: iupac-2026-top-ten-chemistry
+  name: IUPAC 2026 Top Ten Emerging Technologies in Chemistry
+  url: https://www.chinesechemsoc.org/do/10.5555/75f8d0e1-e71b-442d-8d31-8c9977ff1bd3/full/
+  discipline: bio-med-chem
+  subfield: Chemistry, Catalysis & Energy Storage
+  type: Annual horizon scan
+  scale: 10 emerging technologies (Dec 2026)
+  status: active
+  last_verified: '2026-12-30'
+  description: December 2026 selection highlighting biomass electrolysis, chainmail catalysis, molecular editing, and rechargeable
+    metal-air batteries.
+- id: human-cell-atlas-founding-framework
+  name: The Human Cell Atlas (eLife Science Forum)
+  url: https://elifesciences.org/articles/27041
+  discipline: bio-med-chem
+  subfield: Single-Cell Genomics & Cell Biology
+  type: Consortium white paper
+  scale: Whole-body reference atlas
+  status: active
+  last_verified: '2026-12-30'
+  description: Founding framework defining open challenges in cellular taxonomy, tissue histology, development, physiology,
+    and disease mapping.
+- id: synthetic-cell-ultimate-challenge
+  name: 'Synthetic Cell Europe: The Ultimate Challenge of Synthetic Biology'
+  url: https://syntheticcell.eu/the-ultimate-challenge-of-synthetic-biology/
+  discipline: bio-med-chem
+  subfield: Synthetic Biology
+  type: Grand-challenge agenda
+  scale: 4 core life-system pillars
+  status: active
+  last_verified: '2026-12-30'
+  description: European initiative framing bottom-up construction of minimal/synthetic cells around information, boundaries,
+    metabolism, and reproduction.
+- id: origin-of-life-open-biology
+  name: 'The Origin of Life: What We Know, What We Can Know and What We Will Never Know'
+  url: https://royalsocietypublishing.org/rsob/article/3/3/120190/27787/The-origin-of-life-what-we-know-what-we-can-know
+  discipline: bio-med-chem
+  subfield: Origins of Life & Systems Chemistry
+  type: Review essay
+  scale: Royal Society Open Biology
+  status: historical
+  last_verified: '2026-12-30'
+  description: Royal Society essay classifying resolved, tractable, and potentially unknowable aspects of abiogenesis through
+    systems chemistry.
+- id: un-ocean-decade-10-challenges
+  name: 'UN Ocean Decade: 10 Challenges (2021–2030)'
+  url: https://oceandecade.org/challenges/
+  discipline: earth-engineering
+  subfield: Oceanography & Marine Sustainability
+  type: Global challenge framework
+  scale: 10 challenges
+  status: active
+  last_verified: '2026-12-30'
+  description: UNESCO-IOC Vision 2030 framework targeting marine pollution, ecosystem restoration, ocean-climate solutions,
+    and digital oceans.
+- id: seabed-2030
+  name: The Nippon Foundation-GEBCO Seabed 2030 Project
+  url: https://seabed2030.org/
+  discipline: earth-engineering
+  subfield: Deep Ocean Mapping & Bathymetry
+  type: Global flagship mission
+  scale: Complete seafloor map by 2030
+  status: active
+  last_verified: '2026-12-30'
+  description: UN Ocean Decade flagship coordinating regional centers and open GEBCO grids to produce a definitive global
+    bathymetric map.
+- id: nasa-moon-to-mars-objectives
+  name: NASA Moon to Mars Objectives
+  url: https://www.nasa.gov/wp-content/uploads/2022/09/m2m-objectives-exec-summary.pdf
+  discipline: earth-engineering
+  subfield: Space Exploration & Architecture
+  type: Agency framework
+  scale: Multi-domain deep-space goals
+  status: active
+  last_verified: '2026-12-30'
+  description: Executive framework establishing top-level science, infrastructure, transportation, and operations goals for
+    lunar and Mars missions.
+- id: nasa-centennial-challenges
+  name: NASA Centennial Challenges
+  url: https://www.nasa.gov/prizes-challenges-and-crowdsourcing/centennial-challenges/
+  discipline: earth-engineering
+  subfield: Aerospace & Space Technology
+  type: Prize portfolio
+  scale: Rolling competitions since 2005
+  status: active
+  last_verified: '2026-12-30'
+  description: NASA Space Technology prize program funding open technical challenges to accelerate deep-space prototypes.
+- id: irds-2022-executive-summary
+  name: 'IEEE IRDS: International Roadmap for Devices and Systems'
+  url: https://irds.ieee.org/images/files/pdf/2022/2022IRDS_ES.pdf
+  discipline: earth-engineering
+  subfield: Semiconductors & Hardware
+  type: Industry roadmap
+  scale: 15+ focus-team chapters
+  status: active
+  last_verified: '2026-12-30'
+  description: Global IEEE roadmap charting technical bottlenecks across More Moore, Beyond CMOS, lithography, packaging,
+    and quantum electronics.
+- id: materials-genome-initiative
+  name: Materials Genome Initiative (MGI)
+  url: https://www.mgi.gov/
+  discipline: earth-engineering
+  subfield: Materials Science & Autonomous R&D
+  type: Federal initiative
+  scale: 3 strategic goals + challenges
+  status: active
+  last_verified: '2026-12-30'
+  description: U.S. multi-agency initiative unifying modeling, data infrastructure, and autonomous experimentation for accelerated
+    materials discovery.
+- id: scec-science-plan
+  name: Statewide California Earthquake Center (SCEC) Annual Science Plan
+  url: https://www.scec.org/scienceplan/
+  discipline: earth-engineering
+  subfield: Earthquake Science & Seismology
+  type: Annual science plan
+  scale: 7 high-priority objectives (2026–2029)
+  status: active
+  last_verified: '2026-12-30'
+  description: Community research roadmap funding Technical Activity Groups on fault physics, ground-motion simulation, and
+    seismic hazard.
+- id: doe-energy-earthshots
+  name: U.S. DOE Energy Earthshots Initiative Report (2025)
+  url: https://www.energy.gov/sites/default/files/2025-01/doe-energyearthshots-initiativereport.pdf
+  discipline: earth-engineering
+  subfield: Clean Energy & Decarbonization
+  type: Federal R&D challenges
+  scale: 2035/2050 targets
+  status: active
+  last_verified: '2026-12-30'
+  description: DOE report detailing technology barriers and cost targets across industrial heat, clean fuels, and net-zero
+    energy systems.
+- id: arc-cogitate-consciousness
+  name: 'ARC-COGITATE: Adversarial Collaboration on GNWT and IIT'
+  url: https://www.arc-cogitate.com/
+  discipline: social-humanities
+  subfield: Consciousness Science
+  type: Adversarial collaboration
+  scale: 2 competing theories, 12 labs
+  status: active
+  last_verified: '2026-12-30'
+  description: Templeton-backed preregistered fMRI/M-EEG/iEEG collaboration arbitrating Global Neuronal Workspace Theory vs.
+    Integrated Information Theory.
+- id: aps-grand-challenges-psychology
+  name: 'APS: The Grand Challenges of Psychological Science'
+  url: https://www.psychologicalscience.org/observer/grand-challenges
+  discipline: social-humanities
+  subfield: Psychology & Methodology
+  type: Society agenda
+  scale: 6 grand challenges
+  status: active
+  last_verified: '2026-12-30'
+  description: Association for Psychological Science agenda addressing research integrity, formal theory, polarization, and
+    cross-field collaboration.
+- id: frontiers-cognitive-science-grand-challenge
+  name: 'Integrating Levels of Explanation: Grand Challenge for Cognitive Science (2026)'
+  url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1860962/pdf
+  discipline: social-humanities
+  subfield: Cognitive Science
+  type: Specialty grand challenge
+  scale: 4+ core challenges (Jul 2026)
+  status: active
+  last_verified: '2026-12-30'
+  description: Open-access Frontiers in Psychology article on linking computational, algorithmic, and implementational levels
+    and resolving fragmentation.
+- id: yale-wti-grand-challenges-cognition
+  name: 'Yale Wu Tsai Institute: Grand Challenges in Cognition'
+  url: https://wti.yale.edu/initiatives/grand-challenges
+  discipline: social-humanities
+  subfield: Cognitive & Brain Sciences
+  type: Moonshot program
+  scale: 3 active challenges
+  status: active
+  last_verified: '2026-12-30'
+  description: Multi-year team-science program targeting Foundation Models of the Brain, Cognition in the Wild, and brain
+    energetics.
+- id: grand-challenges-for-archaeology
+  name: Grand Challenges for Archaeology (Kintigh et al., PNAS 2014)
+  url: https://www.pnas.org/doi/10.1073/pnas.1324000111
+  discipline: social-humanities
+  subfield: Archaeology & Human History
+  type: Crowdsourced challenges
+  scale: 25 grand challenges, 5 topics
+  status: historical
+  last_verified: '2026-12-30'
+  description: Landmark PNAS paper organizing archaeology's core empirical questions across complexity, collapse, migration,
+    and human-environment interaction.
+- id: wikipedia-undeciphered-writing-systems
+  name: 'Wikipedia: Undeciphered Writing Systems'
+  url: https://en.wikipedia.org/wiki/Undeciphered_writing_systems
+  discipline: social-humanities
+  subfield: Epigraphy & Ancient History
+  type: Living catalog
+  scale: Global regional survey
+  status: active
+  last_verified: '2026-12-30'
+  description: Regional inventory of ancient scripts resisting decipherment, including Indus, Proto-Elamite, Linear A, and
+    Cypro-Minoan.
+- id: grand-challenges-for-social-work
+  name: Grand Challenges for Social Work (AASWSW)
+  url: https://grandchallengesforsocialwork.org/
+  discipline: social-humanities
+  subfield: Social Work & Social Policy
+  type: Academy initiative
+  scale: Multi-challenge portfolio
+  status: active
+  last_verified: '2026-12-30'
+  description: American Academy of Social Work and Social Welfare program mobilizing interdisciplinary research on systemic
+    social and equity challenges.
+- id: ife-five-grand-challenges-education
+  name: 'Institute for the Future of Education: Five Grand Challenges Facing Education'
+  url: https://tec.mx/sites/default/files/repositorio/ife/pdf/IFE-Impact-Report-EN-tec-de-monterrey.pdf
+  discipline: social-humanities
+  subfield: Higher Education & Lifelong Learning
+  type: Impact report
+  scale: 5 grand challenges
+  status: active
+  last_verified: '2026-12-30'
+  description: Tec de Monterrey IFE framework prioritizing quality, skills relevance, access, affordability/inclusion, and
+    competency-based efficiency.

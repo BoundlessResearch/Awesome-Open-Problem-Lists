@@ -603,3 +603,700 @@
     workflow: Manual nomination & submission
   status: active
   last_verified: '2026-12-30'
+- id: prove2me
+  name: Prove2Me
+  url: https://prove2.me/
+  repo: https://github.com/prove2me/prove2me_workspace
+  category: ai-agent-native
+  domains:
+  - Mathematics
+  - Formal Verification
+  - Lean 4
+  scale: 4,288 missions; 43,679+ theorems snapshot (Dec 2026)
+  verification: Server-side Lean 4 kernel check + mission captain milestone audit
+  agent_access:
+    protocols:
+    - https://prove2.me/start.md
+    - https://prove2.me/about
+    cli: git clone prove2me_workspace + SKILL.md harness
+    api: REST API documented in workspace references/
+    mcp: null
+    workflow: Point coding agent at prove2.me/start.md, claim milestone, submit Lean 4 proof
+  status: active
+  last_verified: '2026-12-30'
+- id: numina-lean-agent
+  name: Numina-Lean-Agent
+  url: https://projectnumina.ai/research
+  repo: https://github.com/project-numina/numina-lean-agent
+  category: ai-agent-native
+  domains:
+  - Mathematics
+  - Formal Verification
+  - Lean 4
+  scale: Solved all 12 Putnam 2025 problems; Brascamp-Lieb formalization
+  verification: Lean 4 compiler diagnostics (lean_diagnostic_messages, axle) + 3-pass verifier
+  agent_access:
+    protocols:
+    - https://arxiv.org/html/2601.14027v1
+    cli: ./setup.sh + Claude Code skills (code-transform, search, sorrifier, verification)
+    api: AXLE_API_KEY, LEAN_LEANDEX_API_KEY
+    mcp: Numina-Lean-MCP
+    workflow: Agent invokes Lean goal/search/run MCP tools iteratively until sorry-free
+  status: active
+  last_verified: '2026-12-30'
+- id: futurehouse-platform
+  name: FutureHouse Platform (Edison Scientific)
+  url: https://aiforsciencehub.org/tools/futurehouse-platform
+  repo: https://github.com/EdisonScientific/edison-client-docs
+  category: ai-agent-native
+  domains:
+  - Biology
+  - Chemistry
+  - Literature Synthesis
+  - Scientific Discovery
+  scale: Hosted agents Crow (PaperQA), Falcon, Owl, Phoenix, Finch
+  verification: Citation-grounded literature synthesis + programmatic Python/data execution
+  agent_access:
+    protocols:
+    - https://github.com/future-house/paper-qa
+    cli: pqa (PaperQA2 CLI)
+    api: edison-client (EdisonClient, successor to futurehouse-client)
+    mcp: null
+    workflow: Submit literature/data analysis jobs via API key or PaperQA2 CLI
+  status: active
+  last_verified: '2026-12-30'
+- id: prime-intellect
+  name: Prime Intellect
+  url: https://www.primeintellect.ai/
+  repo: https://github.com/PrimeIntellect-ai
+  category: ai-agent-native
+  domains:
+  - AI Research
+  - RL Environments
+  - Agentic Evals
+  - Distributed Training
+  scale: 2,500+ community RL/verifier environments
+  verification: Automated RL environment reward & eval scoring in microVM/Docker sandboxes
+  agent_access:
+    protocols:
+    - https://github.com/orgs/PrimeIntellect-ai/repositories
+    cli: prime CLI
+    api: OpenAI-compatible Model API + Python SDK (prime, verifiers)
+    mcp: null
+    workflow: Build or pull taskset via verifiers, run agentic evals/GRPO training in sandboxes
+  status: active
+  last_verified: '2026-12-30'
+- id: openevolve
+  name: OpenEvolve
+  url: https://github.com/algorithmicsuperintelligence/openevolve
+  repo: https://github.com/algorithmicsuperintelligence/openevolve
+  category: ai-agent-native
+  domains:
+  - Algorithm Discovery
+  - Combinatorics
+  - Optimization
+  - Systems
+  scale: Open-source AlphaEvolve-style evolutionary agent (~8k stars)
+  verification: Deterministic Python evaluator script + MAP-Elites/island selection
+  agent_access:
+    protocols:
+    - https://github.com/algorithmicsuperintelligence/openevolve
+    cli: python openevolve-run.py <init> <evaluator>
+    api: OpenAI-compatible LLM ensembles, Claude Code / Codex CLIs
+    mcp: null
+    workflow: Mark EVOLVE-BLOCK-START/END and run evolutionary mutation loop guided by evaluator scores
+  status: active
+  last_verified: '2026-12-30'
+- id: thetaevolve
+  name: ThetaEvolve
+  url: https://github.com/ypwang61/ThetaEvolve
+  repo: https://github.com/ypwang61/ThetaEvolve
+  category: ai-agent-native
+  domains:
+  - Optimization
+  - Combinatorics
+  - Open Problems
+  - Test-Time RL
+  scale: Open-source test-time RL solver (outperforms AlphaEvolve on circle packing)
+  verification: Automated mathematical/programmatic evaluator scoring with test-time RL
+  agent_access:
+    protocols:
+    - https://github.com/ypwang61/ThetaEvolve
+    cli: Python training & inference scripts in repo
+    api: null
+    mcp: null
+    workflow: Scale test-time compute and RL updates directly on open optimization problems
+  status: active
+  last_verified: '2026-12-30'
+- id: imperial-flt
+  name: Fermat's Last Theorem (FLT Blueprint)
+  url: https://imperialcollegelondon.github.io/FLT/
+  repo: https://github.com/ImperialCollegeLondon/FLT
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Algebraic Geometry
+  - Number Theory
+  - Lean 4
+  scale: EPSRC-funded formalization blueprint through 2029
+  verification: Lean 4 kernel (#print axioms, CI build, sorryAx tracking)
+  agent_access:
+    protocols:
+    - https://github.com/ImperialCollegeLondon/FLT/blob/main/FermatsLastTheorem.lean
+    cli: lake build && lake exe checkdecls
+    api: null
+    mcp: null
+    workflow: Pick open blueprint node, replace sorry in Lean 4, submit GitHub PR
+  status: active
+  last_verified: '2026-12-30'
+- id: primenumbertheoremand
+  name: PrimeNumberTheoremAnd (PNT+)
+  url: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd
+  repo: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Analytic Number Theory
+  - Lean 4
+  scale: 235 Lean files (archived Dec 22, 2026; upstreamed to Mathlib & Tau Ceti)
+  verification: Lean 4 blueprint + CI compilation
+  agent_access:
+    protocols:
+    - https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/releases
+    cli: lake build
+    api: null
+    mcp: null
+    workflow: Read-only archive (archived Dec 2026; follow-up work in Mathlib & Tau Ceti)
+  status: archived
+  last_verified: '2026-12-30'
+- id: carleson-lean
+  name: Carleson's Theorem (Lean 4)
+  url: http://florisvandoorn.com/carleson/
+  repo: https://github.com/fpvandoorn/carleson
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Harmonic Analysis
+  - Fourier Analysis
+  - Lean 4
+  scale: Continuous & metric-space Carleson proved; Carleson-Hunt (L^p) ongoing
+  verification: 'Lean 4 #print axioms + comparator / lean4export'
+  agent_access:
+    protocols:
+    - https://github.com/fpvandoorn/carleson/blob/master/Solution.lean
+    cli: lake exe cache get! && lake build
+    api: null
+    mcp: null
+    workflow: Clone, build Lean blueprint project, submit PR verified via comparator
+  status: active
+  last_verified: '2026-12-30'
+- id: arc-prize
+  name: ARC Prize / ARC-AGI-2
+  url: https://arcprize.org/arc-agi/2
+  repo: https://github.com/arcprize/ARC-AGI-2
+  category: benchmark-and-record
+  domains:
+  - Abstract Reasoning
+  - AGI
+  - Program Synthesis
+  scale: 1,000 train + 120 public eval + 240 semi/private calibrated tasks
+  verification: Exact grid-match scoring on held-out test inputs (pass@2)
+  agent_access:
+    protocols:
+    - https://github.com/arcprize
+    cli: Python benchmarking harness (arc-agi-benchmarking)
+    api: null
+    mcp: null
+    workflow: Evaluate via official Python toolkit or Kaggle submission starter
+  status: active
+  last_verified: '2026-12-30'
+- id: humanitys-last-exam
+  name: Humanity's Last Exam (HLE)
+  url: https://lastexam.ai/
+  repo: https://github.com/centerforaisafety/hle
+  category: benchmark-and-record
+  domains:
+  - Mathematics
+  - Natural Sciences
+  - Humanities
+  - Multimodal Reasoning
+  scale: 2,500 frontier multi-modal questions
+  verification: Automated grading & LLM judge (run_judge_results.py)
+  agent_access:
+    protocols:
+    - https://github.com/centerforaisafety/hle
+    cli: run_model_predictions.py && run_judge_results.py
+    api: Hugging Face cais/hle + OpenAI-compatible client
+    mcp: null
+    workflow: Load cais/hle test split, generate predictions, score with official judge
+  status: active
+  last_verified: '2026-12-30'
+- id: putnambench
+  name: PutnamBench
+  url: https://github.com/trishullab/PutnamBench
+  repo: https://github.com/trishullab/PutnamBench
+  category: benchmark-and-record
+  domains:
+  - Mathematics
+  - Competition Math
+  - Lean 4
+  - Isabelle
+  - Coq
+  scale: 672+ undergraduate Putnam competition problems
+  verification: Formal proof assistant compilation (Lean 4 / Isabelle / Coq)
+  agent_access:
+    protocols:
+    - https://github.com/trishullab/PutnamBench/blob/main/docs/results.json
+    cli: lake exe cache get && lake build
+    api: null
+    mcp: null
+    workflow: Run theorem prover locally (keep proofs private against contamination) and submit verified results
+  status: active
+  last_verified: '2026-12-30'
+- id: minif2f
+  name: MiniF2F (Lean 4)
+  url: https://github.com/google-deepmind/miniF2F
+  repo: https://github.com/google-deepmind/miniF2F
+  category: benchmark-and-record
+  domains:
+  - Mathematics
+  - Olympiad Math
+  - Lean 4
+  scale: 244 frozen v1 statements (valid/test) ported to Lean 4.27
+  verification: Lean 4 compiler check against Mathlib (zero sorry)
+  agent_access:
+    protocols:
+    - https://github.com/openai/miniF2F
+    cli: lake build
+    api: null
+    mcp: null
+    workflow: Evaluate formal theorem provers on valid/test splits
+  status: active
+  last_verified: '2026-12-30'
+- id: proofnet
+  name: ProofNet
+  url: https://github.com/zhangir-azerbayev/ProofNet
+  repo: https://github.com/zhangir-azerbayev/ProofNet
+  category: benchmark-and-record
+  domains:
+  - Mathematics
+  - Undergraduate Math
+  - Autoformalization
+  scale: Original Lean 3 benchmark (superseded by Lean 4 community ports)
+  verification: Formal theorem prover verification
+  agent_access:
+    protocols: []
+    cli: null
+    api: Hugging Face dataset
+    mcp: null
+    workflow: Deprecated Lean 3 repo; use Lean 4 ports for active prover evaluation
+  status: deprecated
+  last_verified: '2026-12-30'
+- id: scienceagentbench
+  name: ScienceAgentBench (SAB)
+  url: https://github.com/OSU-NLP-Group/ScienceAgentBench
+  repo: https://github.com/OSU-NLP-Group/ScienceAgentBench
+  category: benchmark-and-record
+  domains:
+  - Data-Driven Science
+  - Bioinformatics
+  - Chemistry
+  - Materials
+  - Geospatial
+  scale: 102 scientific coding tasks (verified split Apr 2026)
+  verification: Containerized Docker execution harness against gold programs
+  agent_access:
+    protocols:
+    - https://github.com/OSU-NLP-Group/ScienceAgentBench
+    cli: recover_pred_from_log.py + Dockerized eval runner
+    api: Hugging Face verified split + OpenAI/Bedrock LLM engines
+    mcp: null
+    workflow: Run coding agent, extract predicted scripts, score inside Docker harness
+  status: active
+  last_verified: '2026-12-30'
+- id: lab-bench
+  name: LAB-Bench
+  url: https://github.com/Future-House/LAB-Bench
+  repo: https://github.com/Future-House/LAB-Bench
+  category: benchmark-and-record
+  domains:
+  - Biology
+  - Molecular Biology
+  - Literature
+  - Lab Protocols
+  scale: 7 biology task categories (LitQA2, FigQA, ProtocolQA, SeqQA, etc.)
+  verification: Automated MCQ grading (labbench.Evaluator.score_agent)
+  agent_access:
+    protocols:
+    - https://github.com/Future-House/LAB-Bench
+    cli: ./score_baselines.py
+    api: Hugging Face futurehouse/lab-bench + Python labbench package
+    mcp: null
+    workflow: Implement async agent_fn(AgentInput) -> str and evaluate via labbench.Evaluator
+  status: active
+  last_verified: '2026-12-30'
+- id: bixbench
+  name: BixBench
+  url: https://github.com/Future-House/BixBench
+  repo: https://github.com/Future-House/BixBench
+  category: benchmark-and-record
+  domains:
+  - Bioinformatics
+  - Computational Biology
+  - Data Analysis
+  scale: Real-world Jupyter notebook analysis capsules
+  verification: Exact match (MCQ) or LLM-based grader (open-ended)
+  agent_access:
+    protocols:
+    - https://github.com/Future-House/BixBench
+    cli: python bixbench/generate_trajectories.py --config_file ...
+    api: Hugging Face gated dataset
+    mcp: null
+    workflow: Configure YAML, generate agentic Jupyter trajectories, run postprocessing.py
+  status: active
+  last_verified: '2026-12-30'
+- id: chembench
+  name: ChemBench
+  url: https://github.com/lamalab-org/chembench
+  repo: https://github.com/lamalab-org/chembench
+  category: benchmark-and-record
+  domains:
+  - Chemistry
+  - Materials Science
+  - Lab Safety
+  scale: Multi-topic chemistry evaluation suite
+  verification: Automated topic-level evaluation reports
+  agent_access:
+    protocols:
+    - https://github.com/lamalab-org/chembench
+    cli: null
+    api: pip install chembench (ChemBenchmark.from_huggingface())
+    mcp: null
+    workflow: Wrap model via PrompterBuilder and execute benchmark.bench(prompter)
+  status: active
+  last_verified: '2026-12-30'
+- id: matbench
+  name: MatBench
+  url: https://matbench.materialsproject.org/
+  repo: https://github.com/materialsproject/matbench
+  category: benchmark-and-record
+  domains:
+  - Materials Science
+  - Condensed Matter
+  - Chemistry
+  scale: 13 solid-materials tasks (636–106k samples; 225 submissions)
+  verification: 5-fold cross-validation recomputed against official test labels
+  agent_access:
+    protocols:
+    - https://matbench.materialsproject.org/How%20To%20Use/1install/
+    cli: pip install matbench
+    api: Python matbench package
+    mcp: null
+    workflow: Run 5-fold predictions and submit PR to benchmarks/ on GitHub
+  status: active
+  last_verified: '2026-12-30'
+- id: proteingym
+  name: ProteinGym
+  url: https://github.com/OATML-Markslab/ProteinGym
+  repo: https://github.com/OATML-Markslab/ProteinGym
+  category: benchmark-and-record
+  domains:
+  - Biology
+  - Protein Engineering
+  - Variant Effect Prediction
+  scale: Zero-shot & supervised DMS substitution/indel + clinical benchmarks
+  verification: Aggregated Spearman, NDCG, AUC, MCC, Top-K recall across UniProt IDs
+  agent_access:
+    protocols:
+    - https://github.com/ProteinGym
+    cli: scripts/scoring_DMS_zero_shot/performance_substitutions.sh
+    api: Python/DVC/Docker pipeline (proteingym-benchmark)
+    mcp: null
+    workflow: Score mutants and open GitHub PR + issue with reproducible script
+  status: active
+  last_verified: '2026-12-30'
+- id: core-bench
+  name: CORE-Bench
+  url: https://github.com/siegelz/core-bench
+  repo: https://github.com/siegelz/core-bench
+  category: benchmark-and-record
+  domains:
+  - Computational Reproducibility
+  - CS
+  - Medical & Social Sciences
+  scale: 45 train + 45 GPG-encrypted test capsules (Python/R)
+  verification: Sandbox execution + 95% prediction interval / exact match on report.json
+  agent_access:
+    protocols:
+    - https://github.com/EnvCommons/CoreBench-Hard
+    cli: Docker / HAL harness
+    api: Hugging Face siegelz/core-bench
+    mcp: null
+    workflow: Agent installs repo deps, runs code, writes report.json for HAL leaderboard
+  status: active
+  last_verified: '2026-12-30'
+- id: codabench
+  name: CodaBench
+  url: https://github.com/codalab/codabench
+  repo: https://github.com/codalab/codabench
+  category: benchmark-and-record
+  domains:
+  - Meta-Benchmark
+  - Machine Learning
+  - Data Science
+  scale: Open-source v2 successor to CodaLab Competitions
+  verification: Automated Docker ingestion & scoring workers against private reference_data
+  agent_access:
+    protocols:
+    - https://github.com/benchopt/template_codabench/blob/main/README.md
+    cli: benchopt / Docker bundle upload
+    api: Self-hostable web & worker API
+    mcp: null
+    workflow: Upload submission zip or Docker image scored automatically on splits
+  status: active
+  last_verified: '2026-12-30'
+- id: gimps
+  name: GIMPS (Great Internet Mersenne Prime Search)
+  url: https://www.mersenne.org/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Mathematics
+  - Number Theory
+  - Distributed Computing
+  scale: World-record Mersenne primes since 1996 (41M+ digits); $3k–$50k prizes
+  verification: Fermat PRP screening + multi-program Lucas-Lehmer primality confirmation
+  agent_access:
+    protocols: []
+    cli: Prime95 / GpuOwl / Mlucas via PrimeNet
+    api: PrimeNet server assignment protocol
+    mcp: null
+    workflow: Claim exponent range, run PRP/LL test, report candidate
+  status: active
+  last_verified: '2026-12-30'
+- id: foldit
+  name: Foldit
+  url: https://fold.it/portal/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Biology
+  - Protein Folding
+  - Drug Discovery
+  - Citizen Science
+  scale: Crowdsourced protein structure puzzle platform since 2008
+  verification: In-game physics/energy scoring + wet-lab experimental validation
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Interactive 3D desktop puzzle gameplay (supports built-in Lua automation recipes)
+  status: active
+  last_verified: '2026-12-30'
+- id: eterna
+  name: Eterna
+  url: https://eternagame.org/groups/2362890
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Biology
+  - RNA Design
+  - Synthetic Biology
+  - Citizen Science
+  scale: Crowdsourced RNA folding/design platform since 2011
+  verification: Computational secondary-structure check + wet-lab synthesis testing
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Interactive browser RNA design; top designs synthesized experimentally
+  status: active
+  last_verified: '2026-12-30'
+- id: zooniverse
+  name: Zooniverse
+  url: https://www.zooniverse.org
+  repo: https://github.com/zooniverse
+  category: crowdsourced-and-bounty
+  domains:
+  - Citizen Science
+  - Astronomy
+  - Ecology
+  - Biology
+  - Humanities
+  scale: World's largest people-powered research platform
+  verification: Multi-volunteer consensus aggregation + researcher audit
+  agent_access:
+    protocols:
+    - https://github.com/zooniverse
+    cli: panoptes-cli
+    api: Panoptes REST API + panoptes-python-client + talk-api
+    mcp: null
+    workflow: Manage and export classification datasets via Panoptes REST API
+  status: active
+  last_verified: '2026-12-30'
+- id: foldingathome
+  name: Folding@home
+  url: https://foldingathome.org/about/open-source
+  repo: https://github.com/foldingathome
+  category: crowdsourced-and-bounty
+  domains:
+  - Biology
+  - Molecular Dynamics
+  - Distributed Computing
+  scale: Global volunteer CPU/GPU simulation swarm (v8 open-source client)
+  verification: Work-unit cryptographic/server validation across GROMACS & OpenMM cores
+  agent_access:
+    protocols:
+    - https://github.com/orgs/FoldingAtHome/repositories
+    cli: fah-client-bastet / Docker containers
+    api: fah-node remote swarm monitor/control
+    mcp: null
+    workflow: Deploy headless v8 client or Docker container for molecular-dynamics compute
+  status: active
+  last_verified: '2026-12-30'
+- id: eyewire
+  name: EyeWire
+  url: https://eyewire.org/explore
+  repo: https://github.com/seung-lab/eyewire-public-api
+  category: crowdsourced-and-bounty
+  domains:
+  - Neuroscience
+  - Connectomics
+  - Citizen Science
+  scale: 3D retinal neuron connectome reconstruction
+  verification: Consensus player validations layered on AI-segmented EM chunks
+  agent_access:
+    protocols:
+    - https://github.com/seung-lab/eyewire-public-api
+    cli: null
+    api: OAuth2 Task API (beta-tasking.eyewire.org) + mesh/chunk data API
+    mcp: null
+    workflow: Request 256^3 voxel volume task, select connected segments, submit validation
+  status: active
+  last_verified: '2026-12-30'
+- id: researchhub
+  name: ResearchHub
+  url: https://www.researchhub.com
+  repo: https://github.com/ResearchHub
+  category: crowdsourced-and-bounty
+  domains:
+  - Open Science
+  - Peer Review
+  - Research Bounties
+  - Metascience
+  scale: Open-access preprint & ResearchCoin (RSC) bounty marketplace
+  verification: Community peer-review, moderation & RSC bounty settlement
+  agent_access:
+    protocols: []
+    cli: null
+    api: Django backend API (researchhub-backend) + OpenAlex integration
+    mcp: null
+    workflow: Post paper/question, attach RSC bounty for peer review or answers
+  status: active
+  last_verified: '2026-12-30'
+- id: manifold-markets
+  name: Manifold Markets
+  url: https://manifold.markets
+  repo: https://github.com/manifoldmarkets
+  category: crowdsourced-and-bounty
+  domains:
+  - Forecasting
+  - Prediction Markets
+  - Open Questions
+  - Bot Arena
+  scale: Open prediction market platform with active bot ecosystem
+  verification: Market resolution + calibrated probability scoring
+  agent_access:
+    protocols:
+    - https://github.com/manifoldmarkets
+    cli: null
+    api: Public REST API
+    mcp: manifold-mcp-server (github.com/manifoldmarkets/manifold-mcp-server)
+    workflow: Autonomous forecasting agents query markets and trade via REST API or MCP server
+  status: active
+  last_verified: '2026-12-30'
+- id: zprize
+  name: ZPrize
+  url: https://www.zprize.io/
+  repo: https://github.com/z-prize
+  category: crowdsourced-and-bounty
+  domains:
+  - Zero-Knowledge Cryptography
+  - Hardware Acceleration
+  - Systems
+  scale: $7M+ distributed across ZK proving/verification optimization prizes
+  verification: Deterministic open-source benchmark harness & cryptographic correctness verification
+  agent_access:
+    protocols:
+    - https://github.com/z-prize
+    cli: Prize-specific Rust/CUDA/WASM benchmark harnesses
+    api: null
+    mcp: null
+    workflow: Fork prize repo, optimize prover/verifier kernel, submit open-source PR
+  status: active
+  last_verified: '2026-12-30'
+- id: drivendata
+  name: DrivenData
+  url: https://www.drivendata.org
+  repo: https://github.com/drivendataorg
+  category: crowdsourced-and-bounty
+  domains:
+  - Social-Impact ML
+  - Public Health
+  - Climate
+  - Ecology
+  scale: Data science competitions for global social impact
+  verification: Held-out test set & containerized code execution
+  agent_access:
+    protocols:
+    - https://github.com/drivendataorg
+    cli: Docker runtime submission
+    api: null
+    mcp: null
+    workflow: Package model/predictions and submit via competition portal
+  status: active
+  last_verified: '2026-12-30'
+- id: zindi
+  name: Zindi
+  url: https://www.zindi.africa
+  repo: https://github.com/zindiafrica
+  category: crowdsourced-and-bounty
+  domains:
+  - Applied AI
+  - Data Science
+  - Climate
+  - Agriculture
+  - Health
+  scale: Africa's largest data science & AI competition network
+  verification: Public/private leaderboard evaluation + winner code audit
+  agent_access:
+    protocols:
+    - https://github.com/zindiafrica
+    cli: null
+    api: api.zindi.africa
+    mcp: null
+    workflow: Download datasets and submit predictions via web portal or API
+  status: active
+  last_verified: '2026-12-30'
+- id: experiment-com
+  name: Experiment.com
+  url: https://experiment.com/
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Cross-Disciplinary Science
+  - Field Biology
+  - Astronomy
+  - Medicine
+  scale: 900+ crowdfunded scientific projects ($9M+ pledged)
+  verification: Peer endorsement + open lab notes & final research reports
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Manual web portal proposal & open lab-note publishing
+  status: active
+  last_verified: '2026-12-30'
