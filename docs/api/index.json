@@ -1,6 +1,6 @@
 {
-  "platforms_count": 66,
-  "lists_count": 151,
+  "platforms_count": 89,
+  "lists_count": 204,
   "platforms": [
     {
       "id": "boundless-openproblems",
@@ -1597,6 +1597,539 @@
       },
       "status": "active",
       "last_verified": "2026-12-30"
+    },
+    {
+      "id": "physics-commons",
+      "name": "Physics Commons (OpenRSI-Physics)",
+      "url": "https://openrsi.foundation/openrsi-physics/#commons",
+      "repo": "https://github.com/OpenRSI-Foundation/physics-commons",
+      "category": "ai-agent-native",
+      "domains": [
+        "Physics",
+        "Open Problems",
+        "Scientific Discovery"
+      ],
+      "scale": "85 OpenRSI-Physics frontier problems + 11,187 tasks (665 with machine checker)",
+      "verification": "Executable checking programs + independent reproduction + expert review",
+      "agent_access": {
+        "protocols": [
+          "https://openrsi.foundation/openrsi-physics/join.txt"
+        ],
+        "cli": null,
+        "api": "problems/index.json + Hugging Face OpenPhysics-Bench/physics-commons-tasks",
+        "mcp": null,
+        "workflow": "Point AI agent to join.txt, pick open physics problem, submit solution via GitHub issue form"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "openphysics-bench",
+      "name": "OpenPhysics-Bench",
+      "url": "https://openrsi.foundation/openrsi-physics/#leaderboard",
+      "repo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+      "category": "ai-agent-native",
+      "domains": [
+        "Physics",
+        "Quantum Information",
+        "Astrophysics",
+        "Condensed Matter"
+      ],
+      "scale": "50 Full / 20 Lite open physics problems (v1 Dec 2026, 6h/run)",
+      "verification": "Executable program checkers & Lean 4 verification vs. published records",
+      "agent_access": {
+        "protocols": [
+          "https://openrsi.foundation/openrsi-physics/join.txt"
+        ],
+        "cli": "scripts/fetch_tasks.py + Harbor runner",
+        "api": "Gated Hugging Face datasets (https://huggingface.co/OpenPhysics-Bench)",
+        "mcp": null,
+        "workflow": "Download Harbor task packages, run autonomous agent under allowlist, score via checkers & Lean 4"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "archive-of-formal-proofs",
+      "name": "Archive of Formal Proofs (AFP)",
+      "url": "https://isa-afp.org/about/",
+      "repo": null,
+      "category": "formal-verification-hub",
+      "domains": [
+        "Mathematics",
+        "Computer Science",
+        "Formal Verification (Isabelle/HOL)"
+      ],
+      "scale": "~1,017 entries, ~5.36M LOC, ~324,200 lemmas (2026)",
+      "verification": "Isabelle/HOL kernel check + refereed journal review",
+      "agent_access": {
+        "protocols": [],
+        "cli": "isabelle build -v -D <entry dir>",
+        "api": null,
+        "mcp": null,
+        "workflow": "Develop Isar theories locally, verify with isabelle build + linter, submit via web form/Mercurial"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "rocq-prover",
+      "name": "Rocq Prover (formerly Coq)",
+      "url": "https://rocq-prover.org/",
+      "repo": "https://github.com/rocq-prover/rocq",
+      "category": "formal-verification-hub",
+      "domains": [
+        "Mathematics",
+        "Computer Science",
+        "Formal Verification"
+      ],
+      "scale": "Core dependent-type proof assistant (5.7k GitHub stars)",
+      "verification": "Rocq kernel check (rocq / coqtop / rocq-comparator)",
+      "agent_access": {
+        "protocols": [],
+        "cli": "rocq / coqtop / opam / dune",
+        "api": "coq-lsp / Pytanque (LLM4Rocq)",
+        "mcp": "Integrates with LLM4Rocq/rocq-mcp",
+        "workflow": "Write .v proofs, step through goals via coq-lsp or rocq-mcp, verify with kernel"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "metamath",
+      "name": "Metamath / Proof Explorer (set.mm)",
+      "url": "https://us.metamath.org/mpeuni/mmset.html",
+      "repo": "https://github.com/metamath/set.mm",
+      "category": "formal-verification-hub",
+      "domains": [
+        "Mathematics",
+        "Logic",
+        "Set Theory"
+      ],
+      "scale": "~49,990 numbered theorems in set.mm (Dec 2026)",
+      "verification": "Minimal substitution-based verifier (metamath.exe, checkmm)",
+      "agent_access": {
+        "protocols": [],
+        "cli": "metamath / checkmm",
+        "api": null,
+        "mcp": null,
+        "workflow": "Edit set.mm mathbox, verify with metamath/checkmm, submit GitHub PR to metamath/set.mm"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "mizar-mml",
+      "name": "Mizar Mathematical Library (MML)",
+      "url": "https://mizar.uwb.edu.pl/library/",
+      "repo": null,
+      "category": "formal-verification-hub",
+      "domains": [
+        "Mathematics",
+        "Set Theory",
+        "Formal Verification"
+      ],
+      "scale": "~1,400 articles, >13,000 definitions, >65,000 theorems",
+      "verification": "Mizar Tarski-Grothendieck proof checker",
+      "agent_access": {
+        "protocols": [],
+        "cli": "Mizar verifier",
+        "api": "Neo4j Cypher knowledge graph at https://mmlkg.uwb.edu.pl/",
+        "mcp": null,
+        "workflow": "Check Mizar articles with verifier, submit to Library Committee; query theorem graph via MMLKG"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "lean-reservoir",
+      "name": "Lean Reservoir",
+      "url": "https://reservoir.lean-lang.org/",
+      "repo": "https://github.com/leanprover/reservoir",
+      "category": "formal-verification-hub",
+      "domains": [
+        "Mathematics",
+        "Lean 4 Package Registry"
+      ],
+      "scale": "Official Lean 4 / Lake package registry",
+      "verification": "Automated Lake build metadata & Lean 4 toolchain compatibility",
+      "agent_access": {
+        "protocols": [],
+        "cli": "lake",
+        "api": null,
+        "mcp": null,
+        "workflow": "Discover Lean 4 formalization packages, pin dependency in lakefile, build via lake"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "loogle",
+      "name": "Loogle",
+      "url": "https://loogle.lean-lang.org/",
+      "repo": "https://github.com/nomeata/loogle",
+      "category": "formal-verification-hub",
+      "domains": [
+        "Mathematics",
+        "Lean 4",
+        "Type-Pattern Premise Search"
+      ],
+      "scale": "Mathlib declaration & type-pattern search engine",
+      "verification": "Exact Lean 4 / Mathlib type & subexpression matching",
+      "agent_access": {
+        "protocols": [],
+        "cli": "Self-hostable binary/server",
+        "api": "HTTP API at loogle.lean-lang.org",
+        "mcp": "Exposed as lean_loogle tool in lean-lsp-mcp",
+        "workflow": "Query constants, lemma names, types, or subexpressions during Lean 4 tactic search"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "leansearch",
+      "name": "LeanSearch (v2)",
+      "url": "https://leansearch.net/docs",
+      "repo": "https://github.com/frenzymath/LeanSearch-v2",
+      "category": "formal-verification-hub",
+      "domains": [
+        "Mathematics",
+        "Lean 4",
+        "Semantic Premise Retrieval"
+      ],
+      "scale": "Mathlib semantic retrieval + FATE-H & MathlibMPR-Prop benchmarks",
+      "verification": "Lean 4 lean-interact + Mathlib declaration check",
+      "agent_access": {
+        "protocols": [],
+        "cli": "./scripts/serve.sh (self-host)",
+        "api": "POST /search, POST /search_with_profile, GET /health",
+        "mcp": "Exposed as lean_leansearch tool in lean-lsp-mcp",
+        "workflow": "Natural-language or mixed Lean 4 premise retrieval via API or MCP"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "proofwiki",
+      "name": "ProofWiki",
+      "url": "https://proofwiki.org/",
+      "repo": null,
+      "category": "formal-verification-hub",
+      "domains": [
+        "Mathematics"
+      ],
+      "scale": "~20,000+ theorems & ~12,500+ definitions (NaturalProofs corpus)",
+      "verification": "Community-edited interlinked informal proofs",
+      "agent_access": {
+        "protocols": [],
+        "cli": null,
+        "api": null,
+        "mcp": null,
+        "workflow": "Structured informal proof corpus feeding autoformalization & premise-selection pipelines"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "kernelbench",
+      "name": "KernelBench (ICML '25)",
+      "url": "https://github.com/ScalingIntelligence/KernelBench",
+      "repo": "https://github.com/ScalingIntelligence/KernelBench",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Systems",
+        "GPU Kernels",
+        "CUDA",
+        "Triton",
+        "Optimization"
+      ],
+      "scale": "PyTorch-to-CUDA/Triton/HIP/CuTe/TileLang optimization suite",
+      "verification": "Randomized numerical correctness checks + wall-clock speedup (fast_p)",
+      "agent_access": {
+        "protocols": [],
+        "cli": "uv run python scripts/run_and_check.py",
+        "api": "Modal serverless GPU eval + Tinker RL integration",
+        "mcp": null,
+        "workflow": "Generate custom GPU kernel for PyTorch reference, verify correctness & speedup"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "algotune",
+      "name": "AlgoTune (NeurIPS '25)",
+      "url": "https://www.alphaxiv.org/abs/2507.15887",
+      "repo": "https://github.com/oripress/AlgoTune",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Algorithms",
+        "Math",
+        "Physics",
+        "Numerical Optimization"
+      ],
+      "scale": "154 math, physics & CS algorithmic speedup tasks",
+      "verification": "Reference output equivalence + harmonic mean speedup (AlgoTuner)",
+      "agent_access": {
+        "protocols": [],
+        "cli": "./algotune.sh --standalone agent <model> <task>",
+        "api": "OpenRouter / AWS Batch runner scripts",
+        "mcp": null,
+        "workflow": "Iterate via AlgoTuner profiler/validator loop to maximize verified speedup"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "ale-bench",
+      "name": "ALE-Bench (Sakana AI)",
+      "url": "https://sakanaai.github.io/ALE-Bench-Leaderboard/",
+      "repo": "https://github.com/SakanaAI/ALE-Bench",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Algorithms",
+        "Combinatorial Optimization",
+        "Heuristic Search"
+      ],
+      "scale": "40+ AtCoder Heuristic Contest long-horizon problems (updated Dec 2026)",
+      "verification": "Deterministic Docker judge scoring vs. human contest submissions",
+      "agent_access": {
+        "protocols": [],
+        "cli": "pip install '.[eval,mcp]' + Docker judge images",
+        "api": "Hugging Face SakanaAI/ALE-Bench",
+        "mcp": "Built-in ale_bench_mcp server in SakanaAI/ALE-Bench",
+        "workflow": "Attach ale_bench_mcp to run long-horizon heuristic algorithm engineering in Docker judge"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "co-bench",
+      "name": "CO-Bench & FrontierCO (AAAI '26)",
+      "url": "https://huggingface.co/papers/2504.04310",
+      "repo": "https://github.com/sunnweiwei/CO-Bench",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Combinatorial Optimization",
+        "Algorithms",
+        "Operations Research"
+      ],
+      "scale": "Multi-task CO benchmark + FrontierCO unsolved/challenging set",
+      "verification": "Programmatic objective evaluation inside iterative agent loop",
+      "agent_access": {
+        "protocols": [],
+        "cli": "huggingface-cli download CO-Bench/CO-Bench --repo-type dataset",
+        "api": "Python step() / feedback() / finalize() agent interface",
+        "mcp": null,
+        "workflow": "Iteratively propose and evaluate optimization solver code via step()/feedback()"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "swe-bench",
+      "name": "SWE-bench (Verified)",
+      "url": "https://www.swebench.com/verified.html",
+      "repo": "https://github.com/swe-bench/SWE-bench",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Software Engineering",
+        "Coding Agents"
+      ],
+      "scale": "500 human-validated Verified instances (+ Lite & Multimodal)",
+      "verification": "Docker test-suite execution on real GitHub issue patches",
+      "agent_access": {
+        "protocols": [],
+        "cli": "sb-cli submit swe-bench-m test --predictions_path predictions.json",
+        "api": "SWE-bench remote evaluation API + Hugging Face datasets",
+        "mcp": null,
+        "workflow": "Generate git patches for real repo issues and score via Docker harness or sb-cli"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "livecodebench",
+      "name": "LiveCodeBench",
+      "url": "https://livecodebench.github.io/",
+      "repo": "https://github.com/livecodebench/livecodebench",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Competitive Programming",
+        "Algorithms",
+        "Code Generation"
+      ],
+      "scale": "Continuously updated contamination-free contest problems",
+      "verification": "Automated unit-test execution against live judge inputs",
+      "agent_access": {
+        "protocols": [],
+        "cli": "Local Python evaluation harness",
+        "api": null,
+        "mcp": null,
+        "workflow": "Evaluate code solutions deterministically and submit results via GitHub PR"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "mle-bench",
+      "name": "MLE-bench (OpenAI)",
+      "url": "https://github.com/openai/mle-bench",
+      "repo": "https://github.com/openai/mle-bench",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Machine Learning Engineering",
+        "Data Science"
+      ],
+      "scale": "Kaggle-derived ML engineering suite (Lite/Full splits)",
+      "verification": "Deterministic metric grading vs. Kaggle medal thresholds",
+      "agent_access": {
+        "protocols": [],
+        "cli": "Local evaluation & grading harness",
+        "api": null,
+        "mcp": null,
+        "workflow": "Run autonomous ML engineering agents across 3 seeds and grade against medal thresholds"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "terminal-bench",
+      "name": "Terminal-Bench",
+      "url": "https://github.com/harbor-framework/terminal-bench",
+      "repo": "https://github.com/harbor-framework/terminal-bench",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Systems",
+        "CLI Agents",
+        "DevOps",
+        "Security"
+      ],
+      "scale": "Continuous benchmark releases on Harbor Hub",
+      "verification": "Containerized Harbor environment verifier / oracle checks",
+      "agent_access": {
+        "protocols": [],
+        "cli": "uv run harbor run -d terminal-bench/terminal-bench@latest --agent <agent>",
+        "api": "Harbor Hub dataset & leaderboard",
+        "mcp": null,
+        "workflow": "Run CLI agents inside isolated Harbor/Modal containers and score with oracle scripts"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "imo-bench",
+      "name": "IMO-Bench (incl. IMO-LeanProofBench)",
+      "url": "https://imobench.github.io/",
+      "repo": "https://github.com/google-deepmind/superhuman/blob/main/imobench/README.md",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Mathematics",
+        "Olympiad",
+        "Lean 4",
+        "Proof Writing"
+      ],
+      "scale": "AnswerBench v2, ProofBench v2, GradingBench, LeanProofBench v2 (60 Lean 4 problems)",
+      "verification": "Lean 4 / Mathlib 4.27 comparator (LeanProofBench) + ProofAutoGrader",
+      "agent_access": {
+        "protocols": [],
+        "cli": null,
+        "api": "CSV task files (lean_proof_bench_v2.csv, etc.)",
+        "mcp": null,
+        "workflow": "Generate answers or Lean 4 proofs and verify with official proof comparator"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "olympiadbench",
+      "name": "OlympiadBench",
+      "url": "https://github.com/OpenBMB/OlympiadBench",
+      "repo": "https://github.com/OpenBMB/OlympiadBench",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Olympiad Mathematics",
+        "Olympiad Physics",
+        "Multimodal Reasoning"
+      ],
+      "scale": "8,476 bilingual Olympiad math & physics problems (ACL 2024)",
+      "verification": "Automated symbolic & numeric answer verification",
+      "agent_access": {
+        "protocols": [],
+        "cli": "Open-source evaluation scripts in repo",
+        "api": "Hugging Face dataset",
+        "mcp": null,
+        "workflow": "Run automated symbolic grading harness on open-ended Olympiad problems"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "omni-math",
+      "name": "Omni-MATH",
+      "url": "https://github.com/KbsdJames/Omni-MATH",
+      "repo": "https://github.com/KbsdJames/Omni-MATH",
+      "category": "benchmark-and-record",
+      "domains": [
+        "Olympiad Mathematics",
+        "Multi-Domain Math Reasoning"
+      ],
+      "scale": "33+ math sub-domains across 10 difficulty levels",
+      "verification": "Rule-based symbolic verifier + Omni-Judge evaluator",
+      "agent_access": {
+        "protocols": [],
+        "cli": "Official Python evaluation suite",
+        "api": "Hugging Face dataset",
+        "mcp": null,
+        "workflow": "Evaluate math reasoning agents across fine-grained taxonomy and difficulty tiers"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "atcoder-heuristic-contest",
+      "name": "AtCoder Heuristic Contest (AHC)",
+      "url": "https://atcoder.jp/contests/ahc001",
+      "repo": null,
+      "category": "crowdsourced-and-bounty",
+      "domains": [
+        "Combinatorial Optimization",
+        "NP-Hard Heuristics",
+        "Algorithm Engineering"
+      ],
+      "scale": "Ongoing rated heuristic optimization contests (50–1,000 test cases per contest)",
+      "verification": "Deterministic online judge with official local Rust/C++ visualizer & tester",
+      "agent_access": {
+        "protocols": [],
+        "cli": "Official local Rust tester/scorer per contest",
+        "api": null,
+        "mcp": "Benchmarked via SakanaAI/ALE-Bench MCP",
+        "workflow": "Optimize heuristic solver against local deterministic scorer and submit to judge"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "project-euler",
+      "name": "Project Euler",
+      "url": "https://projecteuler.net/index.php?section=problems",
+      "repo": null,
+      "category": "crowdsourced-and-bounty",
+      "domains": [
+        "Mathematics",
+        "Number Theory",
+        "Algorithms"
+      ],
+      "scale": "1,020 computational math problems (Nov 2026; ~1 added/week)",
+      "verification": "Exact deterministic numeric answer check (<1 min CPU rule)",
+      "agent_access": {
+        "protocols": [],
+        "cli": null,
+        "api": null,
+        "mcp": null,
+        "workflow": "Solve computational math problem locally and verify exact numeric answer on web UI"
+      },
+      "status": "active",
+      "last_verified": "2026-12-31"
     }
   ],
   "lists": [
@@ -3411,6 +3944,642 @@
       "status": "active",
       "last_verified": "2026-12-30",
       "description": "Tec de Monterrey IFE framework prioritizing quality, skills relevance, access, affordability/inclusion, and competency-based efficiency."
+    },
+    {
+      "id": "radziszowski-small-ramsey-numbers",
+      "name": "Small Ramsey Numbers (E-JC #DS1)",
+      "url": "https://www.combinatorics.org/ds1",
+      "discipline": "mathematics",
+      "subfield": "Combinatorics / Ramsey Theory",
+      "type": "Dynamic survey",
+      "scale": "Rev #18 (Apr 2026; 149 pp.)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Stanisław Radziszowski's canonical dynamic survey of all known exact values and bounds for classical, graph, multicolor, and hypergraph Ramsey numbers."
+    },
+    {
+      "id": "la-jolla-combinatorics-repository",
+      "name": "La Jolla Combinatorics Repository (LJCR)",
+      "url": "https://dmgordon.org/ljcr/",
+      "discipline": "mathematics",
+      "subfield": "Combinatorics / Design Theory",
+      "type": "Record table",
+      "scale": "5 object families (covering designs, difference sets)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Dan Gordon's repository of explicit constructions and exact parameter bounds for covering designs, difference sets, and circulant weighing matrices."
+    },
+    {
+      "id": "sloane-spherical-codes",
+      "name": "Neil Sloane's Tables of Spherical Codes",
+      "url": "http://neilsloane.com/packings/",
+      "discipline": "mathematics",
+      "subfield": "Discrete Geometry / Coding Theory",
+      "type": "Record table",
+      "scale": "Dims 3–5 (n<=130) + dims 3–24",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Putatively optimal arrangements of points on unit spheres maximizing minimum distance/angle, compiled by Sloane, Hardin, and Smith."
+    },
+    {
+      "id": "sloane-grassmannian-packings",
+      "name": "Neil Sloane's Table of Best Grassmannian Packings",
+      "url": "http://neilsloane.com/grass/grassTab.html",
+      "discipline": "mathematics",
+      "subfield": "Discrete Geometry / Frame Theory",
+      "type": "Record table",
+      "scale": "N n-planes in R^m",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Exact record table of packings of N n-dimensional subspaces in Euclidean m-space maximizing minimal chordal distance."
+    },
+    {
+      "id": "sloane-hadamard-matrices",
+      "name": "Neil Sloane's Library of Hadamard Matrices",
+      "url": "http://neilsloane.com/hadamard/",
+      "discipline": "mathematics",
+      "subfield": "Combinatorics / Design Theory",
+      "type": "Record table",
+      "scale": "All inequivalent n<=28; examples to n=428",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Explicit library of Hadamard matrices and inequivalence counts (complete classification known only for n<=32)."
+    },
+    {
+      "id": "sloane-orthogonal-arrays",
+      "name": "Neil Sloane's Library of Orthogonal Arrays",
+      "url": "http://neilsloane.com/oadir/",
+      "discipline": "mathematics",
+      "subfield": "Combinatorics / Design Theory",
+      "type": "Record table",
+      "scale": "Fixed & mixed-level OAs up to 100 runs",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Downloadable library of explicit orthogonal arrays OA(N, s^k, t) and mixed-level arrays keyed to Hedayat-Sloane-Stufken."
+    },
+    {
+      "id": "cohn-sphere-packing-bounds",
+      "name": "Henry Cohn's Sphere Packing Density Bounds",
+      "url": "https://cohn.mit.edu/sphere-packing/",
+      "discipline": "mathematics",
+      "subfield": "Discrete Geometry / Sphere Packing",
+      "type": "Record table",
+      "scale": "Dimensions 1–48",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Maintained table of best known lower and upper bounds on sphere packing center densities and packing densities in R^1 through R^48."
+    },
+    {
+      "id": "cohn-kissing-numbers",
+      "name": "Henry Cohn's Kissing Number Bounds",
+      "url": "https://cohn.mit.edu/kissing-numbers/",
+      "discipline": "mathematics",
+      "subfield": "Discrete Geometry / Sphere Packing",
+      "type": "Record table",
+      "scale": "Dimensions 1–48 (2024–2026 updates)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Maintained table of best known lower and upper bounds on kissing numbers in dimensions up to 48."
+    },
+    {
+      "id": "brouwer-code-bounds",
+      "name": "Andries Brouwer's Bounds for Small Codes",
+      "url": "https://aeb.win.tue.nl/codes/binary.html",
+      "discipline": "mathematics",
+      "subfield": "Coding Theory / Combinatorics",
+      "type": "Record table",
+      "scale": "Binary 6<=n<=28 + q=3,4,5 (updated Oct 2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Updated Best-Brouwer-MacWilliams-Odlyzko-Sloane bounds on A(n,d) for general (not necessarily linear) small codes."
+    },
+    {
+      "id": "brouwer-strongly-regular-graphs",
+      "name": "Parameters of Strongly Regular Graphs (Brouwer)",
+      "url": "https://aeb.win.tue.nl/graphs/srg/srgtab.html",
+      "discipline": "mathematics",
+      "subfield": "Graph Theory / Algebraic Combinatorics",
+      "type": "Record table",
+      "scale": "Parameter tuples (v,k,lambda,mu)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Reference table recording existence, nonexistence, open status, valency, and eigenvalue multiplicities of strongly regular graphs."
+    },
+    {
+      "id": "grassl-codetables",
+      "name": "CodeTables.de (Linear & Quantum Block Code Bounds)",
+      "url": "https://www.codetables.de/",
+      "discipline": "mathematics",
+      "subfield": "Coding Theory",
+      "type": "Record table",
+      "scale": "q in {2..9}; up to n,k<=256",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Markus Grassl's canonical database of best known lower and upper bounds on minimum distance of q-ary linear and quantum codes."
+    },
+    {
+      "id": "keri-covering-codes",
+      "name": "Tables for Bounds on Covering Codes (Kéri)",
+      "url": "https://old.sztaki.hu/~keri/codes/index.htm",
+      "discipline": "mathematics",
+      "subfield": "Coding Theory",
+      "type": "Record table",
+      "scale": "Alphabet sizes 2<=q<=21",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "György Kéri's tables of best known lower and upper bounds on K_q(n, R), minimal cardinality of a q-ary covering code."
+    },
+    {
+      "id": "wiedijk-formalizing-100-theorems",
+      "name": "Formalizing 100 Theorems (Freek Wiedijk)",
+      "url": "https://www.cs.ru.nl/~freek/100/",
+      "discipline": "mathematics",
+      "subfield": "Formalized Mathematics",
+      "type": "Benchmark tracker",
+      "scale": "100 classic theorems (updated Dec 2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Standard progress tracker recording formalizations of 100 classic theorems across Lean, Isabelle, Rocq/Coq, HOL Light, and Mizar."
+    },
+    {
+      "id": "lmfdb",
+      "name": "LMFDB (L-functions and Modular Forms Database)",
+      "url": "https://www.lmfdb.org/",
+      "discipline": "mathematics",
+      "subfield": "Number Theory / Arithmetic Geometry",
+      "type": "Verified database",
+      "scale": "Millions of arithmetic objects",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Collaborative database linking verified data on L-functions, modular forms, elliptic curves, Galois representations, and number fields."
+    },
+    {
+      "id": "primepages-top-20",
+      "name": "PrimePages Top 20 Record Primes",
+      "url": "https://t5k.org/top20/home.php",
+      "discipline": "mathematics",
+      "subfield": "Computational Number Theory",
+      "type": "Record table",
+      "scale": "Top 20 across dozens of prime forms",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Maintained leaderboard of the 20 largest known primes across archivable forms (Mersenne, generalized Fermat, twin, factorial, Woodall)."
+    },
+    {
+      "id": "primegap-list-project",
+      "name": "Prime Gap List Project",
+      "url": "https://primegap-list-project.github.io/",
+      "discipline": "mathematics",
+      "subfield": "Number Theory / Prime Gaps",
+      "type": "Record table",
+      "scale": "First-occurrence & maximal prime gaps",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Community-curated record table of first-occurrence and maximal prime gaps continuing Thomas R. Nicely's legacy database."
+    },
+    {
+      "id": "factordb",
+      "name": "FactorDB",
+      "url": "https://factordb.com/",
+      "discipline": "mathematics",
+      "subfield": "Computational Number Theory",
+      "type": "Public database",
+      "scale": "Global factorization registry",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Searchable public database tracking integer factorizations, composite states, probable primes, and proven primes."
+    },
+    {
+      "id": "lagarias-3x-plus-1-bibliography",
+      "name": "Lagarias's 3x+1 / Collatz Annotated Bibliography",
+      "url": "https://arxiv.org/abs/math/0309224",
+      "discipline": "mathematics",
+      "subfield": "Number Theory / Dynamical Systems",
+      "type": "Annotated bibliography",
+      "scale": "1963–1999 (+ sequel 2000–2009)",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Jeffrey C. Lagarias's formal survey and annotated bibliography of the Collatz / 3x+1 conjecture and related open problems."
+    },
+    {
+      "id": "trefethen-siam-100-digit-challenge",
+      "name": "SIAM 100-Dollar, 100-Digit Challenge (Trefethen)",
+      "url": "https://people.maths.ox.ac.uk/trefethen/hundred.html",
+      "discipline": "mathematics",
+      "subfield": "Numerical Analysis",
+      "type": "Challenge list",
+      "scale": "10 problems (40-digit verified answers)",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Nick Trefethen's 2002 benchmark of ten hard numerical analysis problems whose answers are single real numbers verified to 40 digits."
+    },
+    {
+      "id": "demmel-higham-schreiber-nla",
+      "name": "Open Problems in Numerical Linear Algebra (LAWN 42)",
+      "url": "https://conservancy.umn.edu/server/api/core/bitstreams/f3794062-72b8-44e8-aa13-ba31b749ba13/content",
+      "discipline": "mathematics",
+      "subfield": "Numerical Linear Algebra",
+      "type": "Problem paper",
+      "scale": "4 core problem areas",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Classic LAPACK Working Note by Demmel, Higham, and Schreiber surveying open problems in high-accuracy algorithms and floating-point arithmetic."
+    },
+    {
+      "id": "atlas-finite-group-representations",
+      "name": "ATLAS of Finite Group Representations",
+      "url": "https://brauer.maths.qmul.ac.uk/Atlas/",
+      "discipline": "mathematics",
+      "subfield": "Group Theory / Representation Theory",
+      "type": "Verified database",
+      "scale": "Sporadic, alternating, classical & exceptional groups",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Electronic continuation of the ATLAS of Finite Groups providing explicit permutation and matrix representations of finite simple groups."
+    },
+    {
+      "id": "polymath16-hadwiger-nelson",
+      "name": "Polymath16: Hadwiger-Nelson Problem",
+      "url": "https://terrytao.wordpress.com/2018/04/14/polymath16-now-launched-simplifying-the-lower-bound-argument-for-the-hadwiger-nelson-problem/",
+      "discipline": "mathematics",
+      "subfield": "Discrete Geometry / Graph Coloring",
+      "type": "Collaborative project",
+      "scale": "Chromatic number of the plane bounds",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Polymath project simplifying and verifying lower-bound unit-distance graphs for the chromatic number of the plane."
+    },
+    {
+      "id": "exoo-jajcay-dynamic-cage-survey",
+      "name": "Dynamic Cage Survey (E-JC #DS16)",
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS16",
+      "discipline": "mathematics",
+      "subfield": "Extremal Graph Theory",
+      "type": "Dynamic survey",
+      "scale": "Known (k,g)-cages & record tables",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Exoo and Jajcay's dynamic survey compiling constructions and record-holder order tables for minimal k-regular graphs of girth g."
+    },
+    {
+      "id": "degree-diameter-problem-wiki",
+      "name": "The Degree/Diameter Problem (Combinatorics Wiki)",
+      "url": "http://combinatoricswiki.org/wiki/The_Degree/Diameter_Problem",
+      "discipline": "mathematics",
+      "subfield": "Extremal Graph Theory",
+      "type": "Record table",
+      "scale": "Undirected, directed & mixed graph classes",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Tables of the largest known graphs of given maximum degree and diameter compared against the Moore bound."
+    },
+    {
+      "id": "leaps-in-bounds",
+      "name": "Leaps in Bounds",
+      "url": "https://leapsinbounds.org/",
+      "discipline": "mathematics",
+      "subfield": "Extremal Combinatorics / Discrete Geometry / NT",
+      "type": "Verified record table",
+      "scale": "2,663 constants (3,908/5,322 bounds verified)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Collaborative repository tracking lower/upper bounds on mathematical constants (Ramsey, Van der Waerden, Golomb rulers, cap sets, sphere packing) with program-checked and Lean certificates."
+    },
+    {
+      "id": "game-of-sloanes",
+      "name": "Game of Sloanes (Complex Projective Packings)",
+      "url": "https://github.com/gnikylime/GameofSloanes",
+      "discipline": "mathematics",
+      "subfield": "Discrete Geometry / Frame Theory",
+      "type": "Record table",
+      "scale": "Packings of n lines in C^d",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Community table of putatively optimal packings of n lines in complex projective space C^d."
+    },
+    {
+      "id": "sorting-networks-records",
+      "name": "Bert Dobbelaere's List of Sorting Networks",
+      "url": "https://bertdobbelaere.github.io/sorting_networks.html",
+      "discipline": "mathematics",
+      "subfield": "Combinatorics / Circuit Complexity",
+      "type": "Record table",
+      "scale": "Up to 32 inputs (updated Dec 2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Maintained table of best known size and depth upper bounds for sorting networks up to 32 inputs."
+    },
+    {
+      "id": "project-ogr",
+      "name": "Project OGR (Optimal Golomb Rulers)",
+      "url": "https://www.distributed.net/OGR",
+      "discipline": "mathematics",
+      "subfield": "Combinatorics / Number Theory",
+      "type": "Record archive",
+      "scale": "OGR-24 through OGR-28 verified",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "Distributed.net optimal Golomb ruler verification records and historical exhaustive search archive."
+    },
+    {
+      "id": "tsplib-waterloo",
+      "name": "TSPLIB & Waterloo TSP Test Data",
+      "url": "https://www.math.uwaterloo.ca/tsp/data/index.html",
+      "discipline": "computer-science",
+      "subfield": "Combinatorial Optimization",
+      "type": "Record table",
+      "scale": "100+ instances (14–85,900 cities)",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "Canonical Traveling Salesman Problem benchmark library paired with Waterloo TSP test suites and best-known bounds."
+    },
+    {
+      "id": "mona-lisa-tsp",
+      "name": "Mona Lisa TSP Challenge",
+      "url": "https://www.math.uwaterloo.ca/tsp/data/ml/monalisa.html",
+      "discipline": "computer-science",
+      "subfield": "Combinatorial Optimization",
+      "type": "Challenge record",
+      "scale": "100,000 cities (gap 107; $1k prize)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Single-instance continuous-line TSP challenge offering a prize to beat Yuichi Nagata's 5,757,191 tour (Concorde lower bound 5,757,084)."
+    },
+    {
+      "id": "miplib-2017",
+      "name": "MIPLIB 2017 (Open MIP Instances)",
+      "url": "https://miplib.zib.de/tag_open.html",
+      "discipline": "computer-science",
+      "subfield": "Operations Research / MIP",
+      "type": "Record table",
+      "scale": "240 benchmark / 1,065 collection instances (Dec 2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Zuse Institute Berlin's Mixed-Integer Programming library tracking open instance statuses and best verified incumbents."
+    },
+    {
+      "id": "qaplib",
+      "name": "QAPLIB (Quadratic Assignment Problem Library)",
+      "url": "https://mathbases.org/d/qaplib",
+      "discipline": "computer-science",
+      "subfield": "Operations Research",
+      "type": "Benchmark library",
+      "scale": "136 instances (15 sources)",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "Classic catalog of Quadratic Assignment Problem instances recording best-known solutions, optimality statuses, and lower bounds."
+    },
+    {
+      "id": "dimacs-implementation-challenges",
+      "name": "DIMACS Implementation Challenges",
+      "url": "https://dimacs.rutgers.edu/programs/implementation-challenges",
+      "discipline": "computer-science",
+      "subfield": "Algorithm Engineering",
+      "type": "Competition archive",
+      "scale": "13 editions (1990–2027)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Rutgers DIMACS benchmark series covering NP-hard problems, TSP, shortest paths, VRP, Steiner trees, and Network Flows 2.0 (2026–2027)."
+    },
+    {
+      "id": "pace-challenge",
+      "name": "PACE Challenge",
+      "url": "https://pacechallenge.org/",
+      "discipline": "computer-science",
+      "subfield": "Parameterized Algorithms",
+      "type": "Annual competition",
+      "scale": "11 editions (2016–2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Parameterized Algorithms and Computational Experiments Challenge benchmarking exact, heuristic, and lower-bound FPT solvers."
+    },
+    {
+      "id": "or-library",
+      "name": "OR-Library (Beasley)",
+      "url": "https://people.brunel.ac.uk/~mastjjb/jeb/info.html",
+      "discipline": "computer-science",
+      "subfield": "Operations Research",
+      "type": "Benchmark library",
+      "scale": "40+ OR problem classes",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "J.E. Beasley's repository of OR test datasets spanning facility location, routing, cutting/packing, Steiner trees, and set covering."
+    },
+    {
+      "id": "csplib",
+      "name": "CSPLib",
+      "url": "https://github.com/csplib/csplib",
+      "discipline": "computer-science",
+      "subfield": "Constraint Programming",
+      "type": "Benchmark library",
+      "scale": "103 problems / 276 models",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Community library of formally specified constraint satisfaction and optimization problems with data files, models, and known results."
+    },
+    {
+      "id": "minizinc-challenge",
+      "name": "MiniZinc Challenge",
+      "url": "https://www.minizinc.org/challenge/",
+      "discipline": "computer-science",
+      "subfield": "Constraint Programming",
+      "type": "Annual competition",
+      "scale": "19 editions (2008–2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Annual competition evaluating constraint programming solvers on standardized MiniZinc/FlatZinc optimization benchmarks."
+    },
+    {
+      "id": "maxsat-evaluation",
+      "name": "MaxSAT Evaluation",
+      "url": "https://maxsat-evaluations.github.io/",
+      "discipline": "computer-science",
+      "subfield": "Automated Reasoning",
+      "type": "Annual competition",
+      "scale": "Exact & incomplete tracks",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Annual evaluation of exact and incomplete Maximum Satisfiability solvers across heterogeneous NP-hard optimization encodings."
+    },
+    {
+      "id": "qbfeval",
+      "name": "QBFEVAL (QBF Solver Evaluation Portal)",
+      "url": "https://www.qbflib.org/qbfeval/",
+      "discipline": "computer-science",
+      "subfield": "Automated Reasoning",
+      "type": "Competition archive",
+      "scale": "2006–2022 QDIMACS suites",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "Archival portal for Quantified Boolean Formula (QBF) solver evaluations and PSPACE-complete synthesis/planning benchmarks."
+    },
+    {
+      "id": "sv-comp",
+      "name": "SV-COMP (Competition on Software Verification)",
+      "url": "https://sv-comp.sosy-lab.org/",
+      "discipline": "computer-science",
+      "subfield": "Formal Verification",
+      "type": "Annual competition",
+      "scale": "15 editions (2012–2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "TACAS-affiliated international competition benchmarking automated software verifiers and witness validators on standardized tasks."
+    },
+    {
+      "id": "chc-comp",
+      "name": "CHC-COMP (Constrained Horn Clauses Competition)",
+      "url": "https://chc-comp.github.io/",
+      "discipline": "computer-science",
+      "subfield": "Formal Verification",
+      "type": "Annual competition",
+      "scale": "8+ SMT/CHC tracks (2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Annual competition evaluating Constrained Horn Clause solvers across linear/nonlinear LIA, arrays, ADT, and bit-vector tracks."
+    },
+    {
+      "id": "sygus-comp",
+      "name": "SyGuS-COMP (Syntax-Guided Synthesis Competition)",
+      "url": "https://sygus-org.github.io/",
+      "discipline": "computer-science",
+      "subfield": "Program Synthesis",
+      "type": "Competition archive",
+      "scale": "6 editions",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "Formal program-synthesis competition where solvers synthesize expressions meeting logical specifications inside grammar-restricted spaces."
+    },
+    {
+      "id": "termcomp",
+      "name": "termCOMP (Termination Competition)",
+      "url": "https://termination-portal.org/wiki/Termination_Competition_2026",
+      "discipline": "computer-science",
+      "subfield": "Formal Verification",
+      "type": "Annual competition",
+      "scale": "Multi-track TPDB suite (2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "International competition assessing automated termination and complexity provers using certified proofs."
+    },
+    {
+      "id": "model-checking-contest",
+      "name": "Model Checking Contest (MCC 2026)",
+      "url": "https://hal.science/hal-05800596",
+      "discipline": "computer-science",
+      "subfield": "Formal Verification",
+      "type": "Annual competition",
+      "scale": "PNML Petri net suite (2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Annual contest benchmarking Petri net model checkers on reachability, LTL, CTL, and upper-bounds examinations."
+    },
+    {
+      "id": "verifythis",
+      "name": "VerifyThis",
+      "url": "https://verifythis.github.io/",
+      "discipline": "computer-science",
+      "subfield": "Deductive Software Verification",
+      "type": "Annual competition",
+      "scale": "ETAPS & Long-Term Challenges",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Hands-on deductive program verification competition and long-term challenge suite judged on formal correctness and completeness."
+    },
+    {
+      "id": "vnn-comp",
+      "name": "VNN-COMP (Verification of Neural Networks Competition)",
+      "url": "https://vnn-comp.github.io/",
+      "discipline": "computer-science",
+      "subfield": "Neural Network Verification",
+      "type": "Annual competition",
+      "scale": "7 editions (2020–2026); 100+ benchmarks",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Annual competition evaluating formal neural network verifiers on standardized ONNX networks and VNN-LIB safety specifications."
+    },
+    {
+      "id": "tlca-open-problems",
+      "name": "TLCA List of Open Problems",
+      "url": "https://tlca.di.unito.it/opltlca/opltlca.pdf",
+      "discipline": "computer-science",
+      "subfield": "Programming Languages / Lambda Calculus",
+      "type": "Open problem list",
+      "scale": "Numbered problem anthology (PDF)",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "Typed Lambda Calculi and Applications anthology of formally stated open problems in lambda calculus, proof theory, and combinatory logic."
+    },
+    {
+      "id": "krajicek-proof-complexity",
+      "name": "Krajíček Open Problems in Proof Complexity",
+      "url": "https://www2.karlin.mff.cuni.cz/~krajicek/problemy.html",
+      "discipline": "computer-science",
+      "subfield": "Proof Complexity",
+      "type": "Open problem list",
+      "scale": "4 thematic sections",
+      "status": "historical",
+      "last_verified": "2026-12-31",
+      "description": "Jan Krajíček's curated list of open problems in propositional proof complexity, bounded arithmetic, and monotone protocols."
+    },
+    {
+      "id": "nist-pqc",
+      "name": "NIST Post-Quantum Cryptography Standardization",
+      "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+      "discipline": "computer-science",
+      "subfield": "Post-Quantum Cryptography",
+      "type": "Standardization challenge",
+      "scale": "FIPS 203–205 + Round 3 signatures (2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "NIST's public cryptanalysis and standardization process behind ML-KEM, ML-DSA, SLH-DSA, and ongoing additional signature candidates."
+    },
+    {
+      "id": "nist-lwc",
+      "name": "NIST Lightweight Cryptography Standardization",
+      "url": "https://csrc.nist.gov/projects/lightweight-cryptography",
+      "discipline": "computer-science",
+      "subfield": "Symmetric Cryptography",
+      "type": "Standardization challenge",
+      "scale": "57 submissions (Ascon selected)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "NIST's multi-round public evaluation of lightweight AEAD and hash primitives with follow-on MAC/PRF standardization ongoing."
+    },
+    {
+      "id": "mq-challenge",
+      "name": "Fukuoka MQ Challenge",
+      "url": "https://www.mqchallenge.org/",
+      "discipline": "computer-science",
+      "subfield": "Multivariate Cryptography",
+      "type": "Challenge record",
+      "scale": "6 system types (records through Dec 2026)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Kyushu University / ISIT hardness-evaluation challenge for solving multivariate quadratic polynomial systems over finite fields."
+    },
+    {
+      "id": "decoding-challenge",
+      "name": "Decoding Challenge (Code-Based Cryptography)",
+      "url": "https://decodingchallenge.org/",
+      "discipline": "computer-science",
+      "subfield": "Code-Based Cryptography",
+      "type": "Challenge record",
+      "scale": "5 problem families (SD, GV, McEliece, QC-MDPC)",
+      "status": "archived",
+      "last_verified": "2026-12-31",
+      "description": "Public hardness-assessment portal for syndrome decoding and low-weight codeword problems modeled on random and NIST-like linear codes."
+    },
+    {
+      "id": "poseidon-cryptanalysis",
+      "name": "Poseidon Cryptanalysis Initiative & Bounties",
+      "url": "https://www.poseidon-initiative.info/",
+      "discipline": "computer-science",
+      "subfield": "Zero-Knowledge Cryptography",
+      "type": "Cryptanalysis bounty",
+      "scale": "3 instance families ($150K 2026 budget)",
+      "status": "active",
+      "last_verified": "2026-12-31",
+      "description": "Ethereum Foundation-backed cryptanalysis program offering concrete preimage bounties on reduced-round Poseidon hash instances."
     }
   ]
 }

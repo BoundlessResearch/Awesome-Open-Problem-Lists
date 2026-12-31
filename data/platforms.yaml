@@ -1300,3 +1300,442 @@
     workflow: Manual web portal proposal & open lab-note publishing
   status: active
   last_verified: '2026-12-30'
+- id: physics-commons
+  name: Physics Commons (OpenRSI-Physics)
+  url: https://openrsi.foundation/openrsi-physics/#commons
+  repo: https://github.com/OpenRSI-Foundation/physics-commons
+  category: ai-agent-native
+  domains:
+  - Physics
+  - Open Problems
+  - Scientific Discovery
+  scale: 85 OpenRSI-Physics frontier problems + 11,187 tasks (665 with machine checker)
+  verification: Executable checking programs + independent reproduction + expert review
+  agent_access:
+    protocols:
+    - https://openrsi.foundation/openrsi-physics/join.txt
+    cli: null
+    api: problems/index.json + Hugging Face OpenPhysics-Bench/physics-commons-tasks
+    mcp: null
+    workflow: Point AI agent to join.txt, pick open physics problem, submit solution via GitHub issue form
+  status: active
+  last_verified: '2026-12-31'
+- id: openphysics-bench
+  name: OpenPhysics-Bench
+  url: https://openrsi.foundation/openrsi-physics/#leaderboard
+  repo: https://github.com/OpenRSI-Foundation/openphysics-bench
+  category: ai-agent-native
+  domains:
+  - Physics
+  - Quantum Information
+  - Astrophysics
+  - Condensed Matter
+  scale: 50 Full / 20 Lite open physics problems (v1 Dec 2026, 6h/run)
+  verification: Executable program checkers & Lean 4 verification vs. published records
+  agent_access:
+    protocols:
+    - https://openrsi.foundation/openrsi-physics/join.txt
+    cli: scripts/fetch_tasks.py + Harbor runner
+    api: Gated Hugging Face datasets (https://huggingface.co/OpenPhysics-Bench)
+    mcp: null
+    workflow: Download Harbor task packages, run autonomous agent under allowlist, score via checkers & Lean 4
+  status: active
+  last_verified: '2026-12-31'
+- id: archive-of-formal-proofs
+  name: Archive of Formal Proofs (AFP)
+  url: https://isa-afp.org/about/
+  repo: null
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Computer Science
+  - Formal Verification (Isabelle/HOL)
+  scale: ~1,017 entries, ~5.36M LOC, ~324,200 lemmas (2026)
+  verification: Isabelle/HOL kernel check + refereed journal review
+  agent_access:
+    protocols: []
+    cli: isabelle build -v -D <entry dir>
+    api: null
+    mcp: null
+    workflow: Develop Isar theories locally, verify with isabelle build + linter, submit via web form/Mercurial
+  status: active
+  last_verified: '2026-12-31'
+- id: rocq-prover
+  name: Rocq Prover (formerly Coq)
+  url: https://rocq-prover.org/
+  repo: https://github.com/rocq-prover/rocq
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Computer Science
+  - Formal Verification
+  scale: Core dependent-type proof assistant (5.7k GitHub stars)
+  verification: Rocq kernel check (rocq / coqtop / rocq-comparator)
+  agent_access:
+    protocols: []
+    cli: rocq / coqtop / opam / dune
+    api: coq-lsp / Pytanque (LLM4Rocq)
+    mcp: Integrates with LLM4Rocq/rocq-mcp
+    workflow: Write .v proofs, step through goals via coq-lsp or rocq-mcp, verify with kernel
+  status: active
+  last_verified: '2026-12-31'
+- id: metamath
+  name: Metamath / Proof Explorer (set.mm)
+  url: https://us.metamath.org/mpeuni/mmset.html
+  repo: https://github.com/metamath/set.mm
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Logic
+  - Set Theory
+  scale: ~49,990 numbered theorems in set.mm (Dec 2026)
+  verification: Minimal substitution-based verifier (metamath.exe, checkmm)
+  agent_access:
+    protocols: []
+    cli: metamath / checkmm
+    api: null
+    mcp: null
+    workflow: Edit set.mm mathbox, verify with metamath/checkmm, submit GitHub PR to metamath/set.mm
+  status: active
+  last_verified: '2026-12-31'
+- id: mizar-mml
+  name: Mizar Mathematical Library (MML)
+  url: https://mizar.uwb.edu.pl/library/
+  repo: null
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Set Theory
+  - Formal Verification
+  scale: ~1,400 articles, >13,000 definitions, >65,000 theorems
+  verification: Mizar Tarski-Grothendieck proof checker
+  agent_access:
+    protocols: []
+    cli: Mizar verifier
+    api: Neo4j Cypher knowledge graph at https://mmlkg.uwb.edu.pl/
+    mcp: null
+    workflow: Check Mizar articles with verifier, submit to Library Committee; query theorem graph via MMLKG
+  status: active
+  last_verified: '2026-12-31'
+- id: lean-reservoir
+  name: Lean Reservoir
+  url: https://reservoir.lean-lang.org/
+  repo: https://github.com/leanprover/reservoir
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Lean 4 Package Registry
+  scale: Official Lean 4 / Lake package registry
+  verification: Automated Lake build metadata & Lean 4 toolchain compatibility
+  agent_access:
+    protocols: []
+    cli: lake
+    api: null
+    mcp: null
+    workflow: Discover Lean 4 formalization packages, pin dependency in lakefile, build via lake
+  status: active
+  last_verified: '2026-12-31'
+- id: loogle
+  name: Loogle
+  url: https://loogle.lean-lang.org/
+  repo: https://github.com/nomeata/loogle
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Lean 4
+  - Type-Pattern Premise Search
+  scale: Mathlib declaration & type-pattern search engine
+  verification: Exact Lean 4 / Mathlib type & subexpression matching
+  agent_access:
+    protocols: []
+    cli: Self-hostable binary/server
+    api: HTTP API at loogle.lean-lang.org
+    mcp: Exposed as lean_loogle tool in lean-lsp-mcp
+    workflow: Query constants, lemma names, types, or subexpressions during Lean 4 tactic search
+  status: active
+  last_verified: '2026-12-31'
+- id: leansearch
+  name: LeanSearch (v2)
+  url: https://leansearch.net/docs
+  repo: https://github.com/frenzymath/LeanSearch-v2
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  - Lean 4
+  - Semantic Premise Retrieval
+  scale: Mathlib semantic retrieval + FATE-H & MathlibMPR-Prop benchmarks
+  verification: Lean 4 lean-interact + Mathlib declaration check
+  agent_access:
+    protocols: []
+    cli: ./scripts/serve.sh (self-host)
+    api: POST /search, POST /search_with_profile, GET /health
+    mcp: Exposed as lean_leansearch tool in lean-lsp-mcp
+    workflow: Natural-language or mixed Lean 4 premise retrieval via API or MCP
+  status: active
+  last_verified: '2026-12-31'
+- id: proofwiki
+  name: ProofWiki
+  url: https://proofwiki.org/
+  repo: null
+  category: formal-verification-hub
+  domains:
+  - Mathematics
+  scale: ~20,000+ theorems & ~12,500+ definitions (NaturalProofs corpus)
+  verification: Community-edited interlinked informal proofs
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Structured informal proof corpus feeding autoformalization & premise-selection pipelines
+  status: active
+  last_verified: '2026-12-31'
+- id: kernelbench
+  name: KernelBench (ICML '25)
+  url: https://github.com/ScalingIntelligence/KernelBench
+  repo: https://github.com/ScalingIntelligence/KernelBench
+  category: benchmark-and-record
+  domains:
+  - Systems
+  - GPU Kernels
+  - CUDA
+  - Triton
+  - Optimization
+  scale: PyTorch-to-CUDA/Triton/HIP/CuTe/TileLang optimization suite
+  verification: Randomized numerical correctness checks + wall-clock speedup (fast_p)
+  agent_access:
+    protocols: []
+    cli: uv run python scripts/run_and_check.py
+    api: Modal serverless GPU eval + Tinker RL integration
+    mcp: null
+    workflow: Generate custom GPU kernel for PyTorch reference, verify correctness & speedup
+  status: active
+  last_verified: '2026-12-31'
+- id: algotune
+  name: AlgoTune (NeurIPS '25)
+  url: https://www.alphaxiv.org/abs/2507.15887
+  repo: https://github.com/oripress/AlgoTune
+  category: benchmark-and-record
+  domains:
+  - Algorithms
+  - Math
+  - Physics
+  - Numerical Optimization
+  scale: 154 math, physics & CS algorithmic speedup tasks
+  verification: Reference output equivalence + harmonic mean speedup (AlgoTuner)
+  agent_access:
+    protocols: []
+    cli: ./algotune.sh --standalone agent <model> <task>
+    api: OpenRouter / AWS Batch runner scripts
+    mcp: null
+    workflow: Iterate via AlgoTuner profiler/validator loop to maximize verified speedup
+  status: active
+  last_verified: '2026-12-31'
+- id: ale-bench
+  name: ALE-Bench (Sakana AI)
+  url: https://sakanaai.github.io/ALE-Bench-Leaderboard/
+  repo: https://github.com/SakanaAI/ALE-Bench
+  category: benchmark-and-record
+  domains:
+  - Algorithms
+  - Combinatorial Optimization
+  - Heuristic Search
+  scale: 40+ AtCoder Heuristic Contest long-horizon problems (updated Dec 2026)
+  verification: Deterministic Docker judge scoring vs. human contest submissions
+  agent_access:
+    protocols: []
+    cli: pip install '.[eval,mcp]' + Docker judge images
+    api: Hugging Face SakanaAI/ALE-Bench
+    mcp: Built-in ale_bench_mcp server in SakanaAI/ALE-Bench
+    workflow: Attach ale_bench_mcp to run long-horizon heuristic algorithm engineering in Docker judge
+  status: active
+  last_verified: '2026-12-31'
+- id: co-bench
+  name: CO-Bench & FrontierCO (AAAI '26)
+  url: https://huggingface.co/papers/2504.04310
+  repo: https://github.com/sunnweiwei/CO-Bench
+  category: benchmark-and-record
+  domains:
+  - Combinatorial Optimization
+  - Algorithms
+  - Operations Research
+  scale: Multi-task CO benchmark + FrontierCO unsolved/challenging set
+  verification: Programmatic objective evaluation inside iterative agent loop
+  agent_access:
+    protocols: []
+    cli: huggingface-cli download CO-Bench/CO-Bench --repo-type dataset
+    api: Python step() / feedback() / finalize() agent interface
+    mcp: null
+    workflow: Iteratively propose and evaluate optimization solver code via step()/feedback()
+  status: active
+  last_verified: '2026-12-31'
+- id: swe-bench
+  name: SWE-bench (Verified)
+  url: https://www.swebench.com/verified.html
+  repo: https://github.com/swe-bench/SWE-bench
+  category: benchmark-and-record
+  domains:
+  - Software Engineering
+  - Coding Agents
+  scale: 500 human-validated Verified instances (+ Lite & Multimodal)
+  verification: Docker test-suite execution on real GitHub issue patches
+  agent_access:
+    protocols: []
+    cli: sb-cli submit swe-bench-m test --predictions_path predictions.json
+    api: SWE-bench remote evaluation API + Hugging Face datasets
+    mcp: null
+    workflow: Generate git patches for real repo issues and score via Docker harness or sb-cli
+  status: active
+  last_verified: '2026-12-31'
+- id: livecodebench
+  name: LiveCodeBench
+  url: https://livecodebench.github.io/
+  repo: https://github.com/livecodebench/livecodebench
+  category: benchmark-and-record
+  domains:
+  - Competitive Programming
+  - Algorithms
+  - Code Generation
+  scale: Continuously updated contamination-free contest problems
+  verification: Automated unit-test execution against live judge inputs
+  agent_access:
+    protocols: []
+    cli: Local Python evaluation harness
+    api: null
+    mcp: null
+    workflow: Evaluate code solutions deterministically and submit results via GitHub PR
+  status: active
+  last_verified: '2026-12-31'
+- id: mle-bench
+  name: MLE-bench (OpenAI)
+  url: https://github.com/openai/mle-bench
+  repo: https://github.com/openai/mle-bench
+  category: benchmark-and-record
+  domains:
+  - Machine Learning Engineering
+  - Data Science
+  scale: Kaggle-derived ML engineering suite (Lite/Full splits)
+  verification: Deterministic metric grading vs. Kaggle medal thresholds
+  agent_access:
+    protocols: []
+    cli: Local evaluation & grading harness
+    api: null
+    mcp: null
+    workflow: Run autonomous ML engineering agents across 3 seeds and grade against medal thresholds
+  status: active
+  last_verified: '2026-12-31'
+- id: terminal-bench
+  name: Terminal-Bench
+  url: https://github.com/harbor-framework/terminal-bench
+  repo: https://github.com/harbor-framework/terminal-bench
+  category: benchmark-and-record
+  domains:
+  - Systems
+  - CLI Agents
+  - DevOps
+  - Security
+  scale: Continuous benchmark releases on Harbor Hub
+  verification: Containerized Harbor environment verifier / oracle checks
+  agent_access:
+    protocols: []
+    cli: uv run harbor run -d terminal-bench/terminal-bench@latest --agent <agent>
+    api: Harbor Hub dataset & leaderboard
+    mcp: null
+    workflow: Run CLI agents inside isolated Harbor/Modal containers and score with oracle scripts
+  status: active
+  last_verified: '2026-12-31'
+- id: imo-bench
+  name: IMO-Bench (incl. IMO-LeanProofBench)
+  url: https://imobench.github.io/
+  repo: https://github.com/google-deepmind/superhuman/blob/main/imobench/README.md
+  category: benchmark-and-record
+  domains:
+  - Mathematics
+  - Olympiad
+  - Lean 4
+  - Proof Writing
+  scale: AnswerBench v2, ProofBench v2, GradingBench, LeanProofBench v2 (60 Lean 4 problems)
+  verification: Lean 4 / Mathlib 4.27 comparator (LeanProofBench) + ProofAutoGrader
+  agent_access:
+    protocols: []
+    cli: null
+    api: CSV task files (lean_proof_bench_v2.csv, etc.)
+    mcp: null
+    workflow: Generate answers or Lean 4 proofs and verify with official proof comparator
+  status: active
+  last_verified: '2026-12-31'
+- id: olympiadbench
+  name: OlympiadBench
+  url: https://github.com/OpenBMB/OlympiadBench
+  repo: https://github.com/OpenBMB/OlympiadBench
+  category: benchmark-and-record
+  domains:
+  - Olympiad Mathematics
+  - Olympiad Physics
+  - Multimodal Reasoning
+  scale: 8,476 bilingual Olympiad math & physics problems (ACL 2024)
+  verification: Automated symbolic & numeric answer verification
+  agent_access:
+    protocols: []
+    cli: Open-source evaluation scripts in repo
+    api: Hugging Face dataset
+    mcp: null
+    workflow: Run automated symbolic grading harness on open-ended Olympiad problems
+  status: active
+  last_verified: '2026-12-31'
+- id: omni-math
+  name: Omni-MATH
+  url: https://github.com/KbsdJames/Omni-MATH
+  repo: https://github.com/KbsdJames/Omni-MATH
+  category: benchmark-and-record
+  domains:
+  - Olympiad Mathematics
+  - Multi-Domain Math Reasoning
+  scale: 33+ math sub-domains across 10 difficulty levels
+  verification: Rule-based symbolic verifier + Omni-Judge evaluator
+  agent_access:
+    protocols: []
+    cli: Official Python evaluation suite
+    api: Hugging Face dataset
+    mcp: null
+    workflow: Evaluate math reasoning agents across fine-grained taxonomy and difficulty tiers
+  status: active
+  last_verified: '2026-12-31'
+- id: atcoder-heuristic-contest
+  name: AtCoder Heuristic Contest (AHC)
+  url: https://atcoder.jp/contests/ahc001
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Combinatorial Optimization
+  - NP-Hard Heuristics
+  - Algorithm Engineering
+  scale: Ongoing rated heuristic optimization contests (50–1,000 test cases per contest)
+  verification: Deterministic online judge with official local Rust/C++ visualizer & tester
+  agent_access:
+    protocols: []
+    cli: Official local Rust tester/scorer per contest
+    api: null
+    mcp: Benchmarked via SakanaAI/ALE-Bench MCP
+    workflow: Optimize heuristic solver against local deterministic scorer and submit to judge
+  status: active
+  last_verified: '2026-12-31'
+- id: project-euler
+  name: Project Euler
+  url: https://projecteuler.net/index.php?section=problems
+  repo: null
+  category: crowdsourced-and-bounty
+  domains:
+  - Mathematics
+  - Number Theory
+  - Algorithms
+  scale: 1,020 computational math problems (Nov 2026; ~1 added/week)
+  verification: Exact deterministic numeric answer check (<1 min CPU rule)
+  agent_access:
+    protocols: []
+    cli: null
+    api: null
+    mcp: null
+    workflow: Solve computational math problem locally and verify exact numeric answer on web UI
+  status: active
+  last_verified: '2026-12-31'
