@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="第二部分 · 各学科领域开放问题集与精确参数记录表">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="65%" stop-color="#1E1B4B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="sTxt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="72" rx="12" fill="url(#sBg)" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="0" y="0" width="8" height="72" rx="4" fill="url(#sTxt)"/>
+  <text x="28" y="34" font-family="Inter, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="url(#sTxt)">第二部分 · 各学科领域开放问题集与精确参数记录表</text>
+  <text x="28" y="57" font-family="Inter, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="500" fill="#94A3B8">共收录 204 个跨学科开放问题集，重点聚焦可形式化、精确边界与机器可验证题单</text>
+</svg>

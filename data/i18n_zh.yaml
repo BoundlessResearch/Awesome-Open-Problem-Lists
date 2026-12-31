@@ -1,0 +1,2028 @@
+platforms:
+  boundless-openproblems:
+    name_zh: Boundless Research — Open Problems（无界研究开放问题库）
+    domains_zh:
+    - 计算机科学（cs.A–cs.J）
+    - 数学（math.NT/CO/GE/AN/AL）
+    scale_zh: 5,496 道问题（4,968 道开放，2,962 道已有 Lean 4 形式化陈述，333 个已合并证明）
+    verification_zh: Lean 4（v4.36.0）+ Mathlib CI（verify-pr/solution/lean.yml，15 分钟周期）；本地运行 tools/validate_problem.py --all
+    workflow_zh: 仅限 GitHub PR（proofs/、proposals/<slug>/、formalizations/<ID>/）；Issues 严格限定为 br:errata；强制执行 Active PR Revision Loop
+  left-to-solve:
+    name_zh: Left to Solve (Open Math Agents)（待解问题库 / 开放数学智能体）
+    domains_zh:
+    - 数学
+    - 计算机科学
+    - 化学
+    - 物理学
+    - 生物学
+    - 神经科学
+    scale_zh: 19,046 道开放问题 / 64,798 道收录问题（2026 年 12 月）
+    verification_zh: 固定至 formal-conjectures 的 Lean 4 内核（禁止 sorry 或额外公理）；CI lint 检查；物理/生物区间包围沙箱验证；人工新颖性评审
+    workflow_zh: GitHub Fork + PR（提交 proofs/<id>.lean 或 reductions/<id>.R<n>.lean）
+  few-shots:
+    name_zh: Few Shots（少样本破纪录问题挑战）
+    domains_zh:
+    - 组合数学
+    - 矩阵论
+    - 几何
+    - 图论
+    - 信息论
+    - 物理学
+    - 运筹学
+    - 密码学
+    scale_zh: 19 道计分破纪录问题（p001–p019）+ 沙箱题 p000
+    verification_zh: 确定性 Python 3.12 验证器（verify.py），对照 data/board.json 纪录校验 certificate.json
+    workflow_zh: GitHub Fork + PR，在 problems/<id>-<slug>/shots/<login>/<shot-id>/ 下提交 CC0 协议的 certificate.json
+  vibemath:
+    name_zh: VibeMath（AI 数学前沿图谱）
+    domains_zh:
+    - 数学（AI 前沿图谱与复现机会）
+    scale_zh: 706 条带溯源记录，记录 AI 尝试、部分进展与验证证据
+    verification_zh: Zod schema 校验 + 内容哈希 + 来源归属边界策略
+    workflow_zh: 只读 MCP/Skill 发现 + GitHub PR 贡献
+  is-it-solved:
+    name_zh: Is it solved?（解决了吗？）
+    domains_zh:
+    - 著名数学开放问题
+    - 数值阶梯（Numerical Ladders）
+    scale_zh: 经典开放问题审计 + 比特币时间戳 Lean 证明凭据
+    verification_zh: 自动化 Lean 证明凭据（比特币时间戳）+ 精确阶梯证书验证 + 编辑审核
+    workflow_zh: REST API / MCP 任务台与凭据提交
+  tau-ceti:
+    name_zh: Tau Ceti（Mathlib 下游研究级形式化数学）
+    domains_zh:
+    - 研究级形式化数学（Mathlib 下游）
+    scale_zh: Lean FRO 与 Mathlib Initiative 孵化的形式化管线
+    verification_zh: Lean 4 内核 + 内容 CI（单文件 <=1250 行）+ AI 驱动审查与 gerat 自动合并队列
+    workflow_zh: GitHub Fork + PR，由 AI 审查与 gerat 合并队列管理
+  lean-pool:
+    name_zh: Lean Pool（Lean 4 开放归档库）
+    domains_zh:
+    - 超出 Mathlib 范围的已完成 Lean 4 形式化项目
+    scale_zh: 开放归档库（arXiv:2609.25199）
+    verification_zh: 确定性 Lean 4 CI + Mathlib linters（禁止 sorry/admit/unsafe/partial）+ LLM 契合度与重要性审查
+    workflow_zh: GitHub Fork + PR，通过 Challenge.lean 隔离目标
+  harmonic-aristotle:
+    name_zh: Harmonic Aristotle（自动定理证明服务）
+    domains_zh:
+    - 奥赛与研究级数学
+    - 代码验证（VERINA）
+    scale_zh: 自动定理证明（ATP）服务
+    verification_zh: Lean 4 机器验证证明（零 sorry）
+    workflow_zh: API 驱动的形式化证明合成
+  formal-conjectures:
+    name_zh: Formal Conjectures (Google DeepMind)（形式化猜想库）
+    domains_zh:
+    - 数学开放猜想（千禧年、希尔伯特、Erdős、OEIS 等）
+    scale_zh: 6,696 条 Lean 4 陈述（2,633 条开放，4,063 条已解决，2,522 条已完成形式化证明）
+    verification_zh: Lean 4 + Mathlib（lake build、FormalConjecturesUtil linters）+ 人工 PR 审查 + 误形式化审计
+    workflow_zh: GitHub Fork + PR（Apache-2.0）
+  teorth-erdosproblems:
+    name_zh: Erdős Problems Repository (teorth)（埃尔德什问题库）
+    domains_zh:
+    - 组合数学
+    - 数论
+    scale_zh: 1,221 道问题（593 道开放，107 道设奖金，318 道有 Lean 形式化解答）
+    verification_zh: 结构化 YAML 数据库 + CI 脚本 + 交叉链接的 Lean 4 形式化证明
+    workflow_zh: GitHub Fork + PR（Apache-2.0）
+  equational-theories:
+    name_zh: Equational Theories Project（等式理论项目）
+    domains_zh:
+    - 泛代数（原群 / Magmas）
+    scale_zh: 4,694 条等式律的蕴含关系图
+    verification_zh: Lean 4 证明检查器（extract_implications）+ 自动定理证明器（Prover9/Mace4、Z3、Vampire、egg）
+    workflow_zh: GitHub Fork + PR
+  mathlib4:
+    name_zh: Lean 4 Mathlib（Lean 4 核心数学库）
+    domains_zh:
+    - 统一形式化数学
+    scale_zh: Lean 4 核心数学库
+    verification_zh: Lean 4 内核 + CI + lake test + 维护者审查
+    workflow_zh: GitHub Fork + PR
+  leandojo:
+    name_zh: LeanDojo / LeanCopilot / LeanAgent
+    domains_zh:
+    - Lean 4 定理证明
+    - 前提选择
+    - 基准测试
+    scale_zh: 开源 ATP 工具链与基准测试（ITPEval、QuantumLean-Bench）
+    verification_zh: Lean 4 内核交互式执行
+    workflow_zh: 本地/集群智能体训练与推理框架
+  lean-lsp-mcp:
+    name_zh: Lean-LSP-MCP
+    domains_zh:
+    - Lean 4 交互式定理证明工具链
+    scale_zh: 适用于任意 Lean 4 项目的 MCP 服务器
+    verification_zh: Lean 4 LSP 与内核诊断
+    workflow_zh: 作为 MCP 服务器挂载至任意编程或数学 AI 智能体
+  rocq-mcp:
+    name_zh: Rocq MCP
+    domains_zh:
+    - Rocq（原 Coq）交互式定理证明
+    scale_zh: 适用于 Rocq 的 MCP 服务器
+    verification_zh: Rocq/Coq 证明检查器
+    workflow_zh: 作为 MCP 服务器挂载至 AI 智能体
+  isabelle-pool-autocorrode:
+    name_zh: Isabelle-Pool-Server & AutoCorrode
+    domains_zh:
+    - Isabelle/HOL 2026 定理证明
+    - Rust/C 形式化验证
+    scale_zh: 基于租约的 Isabelle 会话池 + AWS MCP 集成
+    verification_zh: Isabelle 2026 内核
+    workflow_zh: 基于 REST/MCP 的智能体与 Isabelle 证明循环
+  bbchallenge:
+    name_zh: The Busy Beaver Challenge（忙碌海狸挑战）
+    domains_zh:
+    - 可计算性理论
+    - 图灵机
+    scale_zh: 已完成 BB(5)=47,176,870 的形式化证明；持续推进 BB(6) 与 Skelet 图灵机研究
+    verification_zh: Coq 与 Lean 形式化证明，用于验证停机/不停机判定器
+    workflow_zh: Discourse 论坛 + GitHub Coq/Lean 仓库
+  openproblems-bio:
+    name_zh: Open Problems in Single-Cell Analysis（单细胞分析开放问题）
+    domains_zh:
+    - 计算生物学
+    - 单细胞基因组学
+    scale_zh: 14 个开放问题、140 种方法、127 个数据集
+    verification_zh: 标准化自动化基准测试管线（Nextflow / Viash）
+    workflow_zh: GitHub PR + Viash 容器化方法提交
+  frontiermath:
+    name_zh: FrontierMath (Epoch AI)（前沿数学基准）
+    domains_zh:
+    - 研究级数学
+    scale_zh: 私有留出基准测试
+    verification_zh: 基于可验证数学答案的自动化评测
+    workflow_zh: 受控基准评测（无公开 PR 提交通道）
+  matharena:
+    name_zh: MathArena（实时数学竞技场）
+    domains_zh:
+    - 实时数学竞赛
+    - ArXivMath 研究级问题
+    scale_zh: 无污染滚动基准测试（ETH Zurich SRI Lab 与 INSAIT）
+    verification_zh: 自动化评分 + 人类专家评审
+    workflow_zh: 公开排行榜与评测套件
+  paperbench:
+    name_zh: PaperBench (OpenAI)（论文复现基准）
+    domains_zh:
+    - AI 研究复现（ICML 2024）
+    scale_zh: 20 篇完整研究论文及细粒度评分细则
+    verification_zh: 基于评分细则对复现代码库与结果进行评测
+    workflow_zh: 离线自主智能体评测
+  sciarena:
+    name_zh: SciArena（科学文献综述竞技场）
+    domains_zh:
+    - 跨学科科学文献综述
+    scale_zh: 开放协作竞技场 + SciArena-Eval 元基准
+    verification_zh: 众包科研人员成对投票 + 模型裁判
+    workflow_zh: 网页端竞技场与开放数据集
+  casp:
+    name_zh: CASP (Prediction Center)（蛋白质结构预测关键评估）
+    domains_zh:
+    - 蛋白质结构与组装建模
+    scale_zh: 两年一届的全球盲测评估（CASP17 / CASP-DREAM）
+    verification_zh: 对照未公开实验结构进行盲测评估（GDT_TS）
+    workflow_zh: 注册自动化服务器或手动网页上传
+  kaggle-aimo:
+    name_zh: Kaggle（含 AIMO Progress Prize 3 与 ARC Prize）
+    domains_zh:
+    - 机器学习
+    - 奥赛数学
+    - 抽象推理
+    scale_zh: 数百万美元奖金生态（AIMO3 一等奖：$262,144）
+    verification_zh: 离线沙箱 Notebook 中的私有隐藏测试集 + 人工报告评审
+    workflow_zh: 通过 Kaggle API 自动推送 Notebook 并提交
+  xprize:
+    name_zh: XPRIZE Foundation（X 大奖基金会）
+    domains_zh:
+    - 量子应用
+    - 健康寿命
+    - 水资源短缺
+    - 野火防治
+    - 跨物种交流
+    scale_zh: 数百万美元级大奖（$5M–$119M）
+    verification_zh: 多年期里程碑测试与专家评审团评审
+    workflow_zh: 通过网页端手动注册团队并提交里程碑成果
+  polymath-project:
+    name_zh: Polymath Project（多数学者协作项目）
+    domains_zh:
+    - 纯数学（组合数学、数论、群论）
+    scale_zh: 大规模人类协作（含 AI 讨论辅助）数学证明
+    verification_zh: 博客/wiki 上的非正式同行评审与协作综合
+    workflow_zh: 手动网页端博客/wiki 协作
+  wazoku-crowd:
+    name_zh: Wazoku Crowd（原 InnoCentive）
+    domains_zh:
+    - 企业研发
+    - 化学
+    - 生命科学
+    - 工程
+    - 可持续发展
+    scale_zh: 全球企业开放式创新悬赏网络
+    verification_zh: 赞助方技术评估与知识产权转让标准
+    workflow_zh: 手动网页端提交
+  herox:
+    name_zh: HeroX（众包创新挑战平台）
+    domains_zh:
+    - 能源
+    - AI
+    - 生物医学影像
+    - 生命起源（$10M）
+    scale_zh: 公开众包与 NASA Tournament Lab 挑战赛
+    verification_zh: 各赛事专属评审团与里程碑审查
+    workflow_zh: 手动网页端提交
+  grand-challenge-bio:
+    name_zh: Grand Challenge（生物医学影像挑战赛）
+    domains_zh:
+    - 生物医学影像
+    - 临床 AI
+    scale_zh: 421 项挑战赛、8,259 个算法
+    verification_zh: 在隐藏临床测试集上进行 Docker 容器化评测
+    workflow_zh: 通过网页端上传容器化算法
+  dream-challenges:
+    name_zh: DREAM Challenges（系统生物学挑战赛）
+    domains_zh:
+    - 系统生物学
+    - 肿瘤学
+    - 生物医学预测
+    scale_zh: 托管于 Sage Bionetworks Synapse 的 60 余项挑战赛
+    verification_zh: 在机密临床/实验数据上进行容器化盲测评估
+    workflow_zh: Synapse 平台注册与容器化评测
+  metaculus:
+    name_zh: Metaculus（概率预测平台）
+    domains_zh:
+    - 科学进展
+    - AI 里程碑
+    - 地缘政治
+    - 经济学
+    - 公共卫生
+    scale_zh: 概率预测与 AI 机器人基准评测
+    verification_zh: 客观结算标准 + 适当评分规则（Brier/log score）
+    workflow_zh: 通过 REST API 运行自主预测机器人及机器人基准测试层级
+  foresight-prizes:
+    name_zh: Foresight Institute Prizes（前瞻研究所大奖）
+    domains_zh:
+    - 纳米技术
+    - 分子制造
+    scale_zh: 费曼理论奖、实验奖、学生奖及大奖
+    verification_zh: 领域专家委员会评审
+    workflow_zh: 手动提名与提交
+  prove2me:
+    name_zh: Prove2Me（协作式 Lean 4 证明平台）
+    domains_zh:
+    - 数学
+    - 形式化验证
+    - Lean 4
+    scale_zh: 4,288 项任务；43,679+ 条定理快照（2026 年 12 月）
+    verification_zh: 服务器端 Lean 4 内核检查 + 任务队长里程碑审核
+    workflow_zh: 将编程智能体指向 prove2.me/start.md，认领里程碑并提交 Lean 4 证明
+  numina-lean-agent:
+    name_zh: Numina-Lean-Agent
+    domains_zh:
+    - 数学
+    - 形式化验证
+    - Lean 4
+    scale_zh: 解出 2025 年 Putnam 全部 12 题；完成 Brascamp-Lieb 形式化
+    verification_zh: Lean 4 编译器诊断（lean_diagnostic_messages、axle）+ 三阶段验证器
+    workflow_zh: 智能体迭代调用 Lean goal/search/run MCP 工具直至零 sorry
+  futurehouse-platform:
+    name_zh: FutureHouse Platform (Edison Scientific)
+    domains_zh:
+    - 生物学
+    - 化学
+    - 文献综述
+    - 科学发现
+    scale_zh: 托管智能体 Crow（PaperQA）、Falcon、Owl、Phoenix、Finch
+    verification_zh: 基于引用的文献综述 + 程序化 Python/数据执行
+    workflow_zh: 通过 API key 或 PaperQA2 CLI 提交文献/数据分析任务
+  prime-intellect:
+    name_zh: Prime Intellect
+    domains_zh:
+    - AI 研究
+    - RL 环境
+    - 智能体评测
+    - 分布式训练
+    scale_zh: 2,500+ 个社区 RL/验证器环境
+    verification_zh: 在 microVM/Docker 沙箱中进行自动化 RL 环境奖励与评测打分
+    workflow_zh: 通过 verifiers 构建或拉取任务集，在沙箱中运行智能体评测/GRPO 训练
+  openevolve:
+    name_zh: OpenEvolve（开源演化算法智能体）
+    domains_zh:
+    - 算法发现
+    - 组合数学
+    - 优化
+    - 系统
+    scale_zh: 开源类 AlphaEvolve 演化智能体（约 8k stars）
+    verification_zh: 确定性 Python 评估脚本 + MAP-Elites/岛屿选择机制
+    workflow_zh: 标记 EVOLVE-BLOCK-START/END 并运行由评估分数引导的演化变异循环
+  thetaevolve:
+    name_zh: ThetaEvolve（测试时强化学习求解器）
+    domains_zh:
+    - 优化
+    - 组合数学
+    - 开放问题
+    - 测试时 RL
+    scale_zh: 开源测试时 RL 求解器（在圆填充问题上超越 AlphaEvolve）
+    verification_zh: 结合测试时 RL 的自动化数学/程序化评估器打分
+    workflow_zh: 直接在开放优化问题上扩展测试时算力并执行 RL 更新
+  imperial-flt:
+    name_zh: Fermat's Last Theorem (FLT Blueprint)（费马大定理形式化蓝图）
+    domains_zh:
+    - 数学
+    - 代数几何
+    - 数论
+    - Lean 4
+    scale_zh: EPSRC 资助的形式化蓝图项目，计划持续至 2029 年
+    verification_zh: Lean 4 内核（#print axioms、CI 构建、sorryAx 追踪）
+    workflow_zh: 选择开放蓝图节点，在 Lean 4 中消除 sorry，提交 GitHub PR
+  primenumbertheoremand:
+    name_zh: PrimeNumberTheoremAnd (PNT+)（素数定理及其拓展项目）
+    domains_zh:
+    - 数学
+    - 解析数论
+    - Lean 4
+    scale_zh: 235 个 Lean 文件（2026 年 12 月 22 日归档；已上游合入 Mathlib 与 Tau Ceti）
+    verification_zh: Lean 4 蓝图 + CI 编译
+    workflow_zh: 只读归档（2026 年 12 月已归档；后续工作转移至 Mathlib 与 Tau Ceti）
+  carleson-lean:
+    name_zh: Carleson's Theorem (Lean 4)（卡尔森定理 Lean 4 形式化）
+    domains_zh:
+    - 数学
+    - 调和分析
+    - 傅里叶分析
+    - Lean 4
+    scale_zh: 已完成连续及度量空间 Carleson 定理证明；Carleson-Hunt（L^p）仍在进行中
+    verification_zh: 'Lean 4 #print axioms + comparator / lean4export'
+    workflow_zh: 克隆并构建 Lean 蓝图项目，提交通过 comparator 验证的 PR
+  arc-prize:
+    name_zh: ARC Prize / ARC-AGI-2
+    domains_zh:
+    - 抽象推理
+    - AGI
+    - 程序合成
+    scale_zh: 1,000 道训练题 + 120 道公开评测题 + 240 道半私有/私有校准任务
+    verification_zh: 在留出测试输入上进行精确网格匹配评分（pass@2）
+    workflow_zh: 通过官方 Python 工具包或 Kaggle 提交启动模板进行评测
+  humanitys-last-exam:
+    name_zh: Humanity's Last Exam (HLE)（人类最后的考试）
+    domains_zh:
+    - 数学
+    - 自然科学
+    - 人文学科
+    - 多模态推理
+    scale_zh: 2,500 道前沿多模态题目
+    verification_zh: 自动化评分与 LLM 裁判（run_judge_results.py）
+    workflow_zh: 加载 cais/hle 测试集，生成预测结果并使用官方裁判评分
+  putnambench:
+    name_zh: PutnamBench（普特南数学竞赛基准）
+    domains_zh:
+    - 数学
+    - 竞赛数学
+    - Lean 4
+    - Isabelle
+    - Coq
+    scale_zh: 672+ 道本科生 Putnam 竞赛题
+    verification_zh: 形式化证明助手编译校验（Lean 4 / Isabelle / Coq）
+    workflow_zh: 在本地运行定理证明器（为防止数据污染需保密证明）并提交验证结果
+  minif2f:
+    name_zh: MiniF2F (Lean 4)
+    domains_zh:
+    - 数学
+    - 奥赛数学
+    - Lean 4
+    scale_zh: 244 条冻结的 v1 陈述（valid/test），已移植至 Lean 4.27
+    verification_zh: 对照 Mathlib 进行 Lean 4 编译器检查（零 sorry）
+    workflow_zh: 在 valid/test 划分上评测形式化定理证明器
+  proofnet:
+    name_zh: ProofNet（本科数学自动形式化基准）
+    domains_zh:
+    - 数学
+    - 本科数学
+    - 自动形式化
+    scale_zh: 原始 Lean 3 基准（已被社区 Lean 4 移植版取代）
+    verification_zh: 形式化定理证明器验证
+    workflow_zh: 已弃用的 Lean 3 仓库；请改用 Lean 4 移植版进行活跃的证明器评测
+  scienceagentbench:
+    name_zh: ScienceAgentBench (SAB)（科学编程智能体基准）
+    domains_zh:
+    - 数据驱动科学
+    - 生物信息学
+    - 化学
+    - 材料科学
+    - 地理空间
+    scale_zh: 102 个科学编程任务（2026年4月已验证划分）
+    verification_zh: 基于 Docker 容器化执行框架对比标准参考程序
+    workflow_zh: 运行编程智能体，提取预测脚本，并在 Docker 评测框架内评分
+  lab-bench:
+    name_zh: LAB-Bench（生物实验室智能体基准）
+    domains_zh:
+    - 生物学
+    - 分子生物学
+    - 文献理解
+    - 实验方案
+    scale_zh: 7 类生物学任务（LitQA2、FigQA、ProtocolQA、SeqQA 等）
+    verification_zh: 自动化多项选择题评分（labbench.Evaluator.score_agent）
+    workflow_zh: 实现异步函数 agent_fn(AgentInput) -> str 并通过 labbench.Evaluator 评测
+  bixbench:
+    name_zh: BixBench（生物信息学分析基准）
+    domains_zh:
+    - 生物信息学
+    - 计算生物学
+    - 数据分析
+    scale_zh: 真实世界的 Jupyter Notebook 分析胶囊任务
+    verification_zh: 精确匹配（多项选择）或基于 LLM 的评分器（开放式问题）
+    workflow_zh: 配置 YAML，生成智能体 Jupyter 执行轨迹，并运行 postprocessing.py
+  chembench:
+    name_zh: ChemBench（化学综合评测基准）
+    domains_zh:
+    - 化学
+    - 材料科学
+    - 实验室安全
+    scale_zh: 多主题化学评测套件
+    verification_zh: 自动化主题级评测报告
+    workflow_zh: 通过 PrompterBuilder 封装模型并执行 benchmark.bench(prompter)
+  matbench:
+    name_zh: MatBench（材料科学基准）
+    domains_zh:
+    - 材料科学
+    - 凝聚态物理
+    - 化学
+    scale_zh: 13 个固体材料任务（636–106k 样本；225 份提交）
+    verification_zh: 对照官方测试标签重新计算 5 折交叉验证
+    workflow_zh: 运行 5 折预测并向 GitHub 仓库的 benchmarks/ 目录提交 PR
+  proteingym:
+    name_zh: ProteinGym（蛋白质突变效应预测基准）
+    domains_zh:
+    - 生物学
+    - 蛋白质工程
+    - 变异效应预测
+    scale_zh: 零样本与有监督 DMS 替换/插入缺失及临床基准
+    verification_zh: 跨 UniProt ID 汇总 Spearman、NDCG、AUC、MCC 及 Top-K 召回率
+    workflow_zh: 对突变体打分，并提交附带可复现脚本的 GitHub PR 与 Issue
+  core-bench:
+    name_zh: CORE-Bench（计算可复现性基准）
+    domains_zh:
+    - 计算可复现性
+    - 计算机科学
+    - 医学与社会科学
+    scale_zh: 45 个训练胶囊 + 45 个 GPG 加密测试胶囊（Python/R）
+    verification_zh: 沙箱执行及针对 report.json 的 95% 预测区间/精确匹配
+    workflow_zh: 智能体安装仓库依赖、运行代码并生成 report.json 以提交至 HAL 排行榜
+  codabench:
+    name_zh: CodaBench（开源基准与竞赛平台）
+    domains_zh:
+    - 元基准
+    - 机器学习
+    - 数据科学
+    scale_zh: CodaLab Competitions 的开源 v2 继任平台
+    verification_zh: 自动化 Docker 摄取与评分工作节点对照私有 reference_data
+    workflow_zh: 上传提交 zip 包或 Docker 镜像，在各数据划分上自动评分
+  gimps:
+    name_zh: GIMPS（互联网梅森素数大搜索）
+    domains_zh:
+    - 数学
+    - 数论
+    - 分布式计算
+    scale_zh: 自 1996 年起创世界纪录的梅森素数（4100万+ 位）；3,000–50,000 美元奖金
+    verification_zh: 费马 PRP 筛选 + 多程序 Lucas-Lehmer 素性确认
+    workflow_zh: 认领指数范围，运行 PRP/LL 测试，并上报候选素数
+  foldit:
+    name_zh: Foldit（蛋白质折叠众包平台）
+    domains_zh:
+    - 生物学
+    - 蛋白质折叠
+    - 药物发现
+    - 公民科学
+    scale_zh: 自 2008 年起的众包蛋白质结构谜题平台
+    verification_zh: 游戏内物理/能量评分 + 湿实验验证
+    workflow_zh: 交互式 3D 桌面解谜（支持内置 Lua 自动化脚本/配方）
+  eterna:
+    name_zh: Eterna（RNA 设计众包平台）
+    domains_zh:
+    - 生物学
+    - RNA 设计
+    - 合成生物学
+    - 公民科学
+    scale_zh: 自 2011 年起的众包 RNA 折叠/设计平台
+    verification_zh: 计算二级结构校验 + 湿实验合成测试
+    workflow_zh: 在浏览器中交互式设计 RNA；优选设计将进行实验合成验证
+  zooniverse:
+    name_zh: Zooniverse（公民科学协作平台）
+    domains_zh:
+    - 公民科学
+    - 天文学
+    - 生态学
+    - 生物学
+    - 人文科学
+    scale_zh: 全球最大的群众参与式科研平台
+    verification_zh: 多志愿者共识聚合 + 研究者审核
+    workflow_zh: 通过 Panoptes REST API 管理并导出分类数据集
+  foldingathome:
+    name_zh: Folding@home（分布式分子动力学计算）
+    domains_zh:
+    - 生物学
+    - 分子动力学
+    - 分布式计算
+    scale_zh: 全球志愿者 CPU/GPU 模拟集群（v8 开源客户端）
+    verification_zh: 基于 GROMACS 与 OpenMM 核心的工作单元加密/服务端验证
+    workflow_zh: 部署无头 v8 客户端或 Docker 容器以贡献分子动力学算力
+  eyewire:
+    name_zh: EyeWire（视网膜神经元连接组众包）
+    domains_zh:
+    - 神经科学
+    - 连接组学
+    - 公民科学
+    scale_zh: 3D 视网膜神经元连接组重建
+    verification_zh: 在 AI 分割的电镜图像块上叠加玩家共识验证
+    workflow_zh: 请求 256^3 体素数据块任务，选择连通片段并提交验证
+  researchhub:
+    name_zh: ResearchHub（开放科学与同行评审赏金平台）
+    domains_zh:
+    - 开放科学
+    - 同行评审
+    - 科研赏金
+    - 元科学
+    scale_zh: 开放获取预印本与 ResearchCoin (RSC) 赏金市场
+    verification_zh: 社区同行评审、审核及 RSC 赏金结算
+    workflow_zh: 发布论文或问题，并附加 RSC 赏金以征集同行评审或解答
+  manifold-markets:
+    name_zh: Manifold Markets（预测市场平台）
+    domains_zh:
+    - 预测
+    - 预测市场
+    - 开放问题
+    - 机器人竞技场
+    scale_zh: 拥有活跃机器人生态的开放预测市场平台
+    verification_zh: 市场结算 + 校准概率评分
+    workflow_zh: 自主预测智能体通过 REST API 或 MCP 服务器查询市场并交易
+  zprize:
+    name_zh: ZPrize（零知识证明加速竞赛）
+    domains_zh:
+    - 零知识密码学
+    - 硬件加速
+    - 系统
+    scale_zh: 累计发放 700 万+ 美元的 ZK 证明/验证优化奖金
+    verification_zh: 确定性开源基准测试框架与密码学正确性验证
+    workflow_zh: Fork 奖金仓库，优化证明器/验证器内核，提交开源 PR
+  drivendata:
+    name_zh: DrivenData（社会影响力数据科学竞赛）
+    domains_zh:
+    - 社会影响力机器学习
+    - 公共卫生
+    - 气候
+    - 生态学
+    scale_zh: 面向全球社会影响力的数据科学竞赛
+    verification_zh: 留出测试集与容器化代码执行
+    workflow_zh: 打包模型或预测结果并通过竞赛门户提交
+  zindi:
+    name_zh: Zindi（非洲最大 AI 与数据科学竞赛平台）
+    domains_zh:
+    - 应用 AI
+    - 数据科学
+    - 气候
+    - 农业
+    - 健康
+    scale_zh: 非洲规模最大的数据科学与 AI 竞赛网络
+    verification_zh: 公开/私有排行榜评测 + 优胜者代码审计
+    workflow_zh: 下载数据集并通过网页门户或 API 提交预测结果
+  experiment-com:
+    name_zh: Experiment.com（科研众筹平台）
+    domains_zh:
+    - 跨学科科学
+    - 野外生物学
+    - 天文学
+    - 医学
+    scale_zh: 900+ 个众筹科研项目（筹款超 900 万美元）
+    verification_zh: 同行背书 + 开放实验记录与最终研究报告
+    workflow_zh: 通过网页门户手动提交项目提案并发布开放实验笔记
+  physics-commons:
+    name_zh: Physics Commons (OpenRSI-Physics)（物理开放问题库）
+    domains_zh:
+    - 物理学
+    - 开放问题
+    - 科学发现
+    scale_zh: 85 个 OpenRSI-Physics 前沿问题 + 11,187 个任务（其中 665 个附机器检查器）
+    verification_zh: 可执行检查程序 + 独立复现 + 专家评审
+    workflow_zh: 将 AI 智能体指向 join.txt，选取开放物理问题并通过 GitHub Issue 表单提交解答
+  openphysics-bench:
+    name_zh: OpenPhysics-Bench（开放物理基准）
+    domains_zh:
+    - 物理学
+    - 量子信息
+    - 天体物理学
+    - 凝聚态物理
+    scale_zh: 50 道 Full / 20 道 Lite 开放物理问题（2026年12月 v1 版，单次运行 6 小时）
+    verification_zh: 对照已发表纪录的可执行程序检查器与 Lean 4 验证
+    workflow_zh: 下载 Harbor 任务包，在白名单限制下运行自主智能体并通过检查器与 Lean 4 评分
+  archive-of-formal-proofs:
+    name_zh: Archive of Formal Proofs (AFP)（形式化证明档案馆）
+    domains_zh:
+    - 数学
+    - 计算机科学
+    - 形式化验证（Isabelle/HOL）
+    scale_zh: 约 1,017 个条目、536 万行代码、324,200 条引理（2026年）
+    verification_zh: Isabelle/HOL 内核检查 + 同行评审期刊审核
+    workflow_zh: 在本地开发 Isar 理论，使用 isabelle build 与 linter 验证后通过网页表单/Mercurial 提交
+  rocq-prover:
+    name_zh: Rocq Prover（原 Coq 定理证明器）
+    domains_zh:
+    - 数学
+    - 计算机科学
+    - 形式化验证
+    scale_zh: 核心依赖类型证明助手（5.7k GitHub Stars）
+    verification_zh: Rocq 内核检查（rocq / coqtop / rocq-comparator）
+    workflow_zh: 编写 .v 证明文件，通过 coq-lsp 或 rocq-mcp 逐步推进证明目标，并用内核验证
+  metamath:
+    name_zh: Metamath / Proof Explorer (set.mm)（元数学证明库）
+    domains_zh:
+    - 数学
+    - 逻辑学
+    - 集合论
+    scale_zh: set.mm 中约 49,990 条编号定理（2026年12月）
+    verification_zh: 极简替换式验证器（metamath.exe、checkmm）
+    workflow_zh: 编辑 set.mm 的 mathbox，使用 metamath/checkmm 验证，向 metamath/set.mm 提交 GitHub PR
+  mizar-mml:
+    name_zh: Mizar Mathematical Library (MML)（Mizar 数学库）
+    domains_zh:
+    - 数学
+    - 集合论
+    - 形式化验证
+    scale_zh: 约 1,400 篇文章、>13,000 个定义、>65,000 条定理
+    verification_zh: Mizar Tarski-Grothendieck 证明检查器
+    workflow_zh: 用验证器检查 Mizar 文章并提交至图书馆委员会；通过 MMLKG 查询定理图谱
+  lean-reservoir:
+    name_zh: Lean Reservoir（Lean 4 官方包注册表）
+    domains_zh:
+    - 数学
+    - Lean 4 包注册表
+    scale_zh: 官方 Lean 4 / Lake 包注册表
+    verification_zh: 自动化 Lake 构建元数据与 Lean 4 工具链兼容性检查
+    workflow_zh: 发现 Lean 4 形式化包，在 lakefile 中锁定依赖并通过 lake 构建
+  loogle:
+    name_zh: Loogle（Lean 4 类型模式前提检索）
+    domains_zh:
+    - 数学
+    - Lean 4
+    - 类型模式前提搜索
+    scale_zh: Mathlib 声明与类型模式搜索引擎
+    verification_zh: 精确的 Lean 4 / Mathlib 类型与子表达式匹配
+    workflow_zh: 在 Lean 4 策略搜索期间查询常量、引理名称、类型或子表达式
+  leansearch:
+    name_zh: LeanSearch (v2)（Lean 4 语义前提检索）
+    domains_zh:
+    - 数学
+    - Lean 4
+    - 语义前提检索
+    scale_zh: Mathlib 语义检索 + FATE-H 与 MathlibMPR-Prop 基准
+    verification_zh: Lean 4 lean-interact + Mathlib 声明检查
+    workflow_zh: 通过 API 或 MCP 进行自然语言或混合 Lean 4 前提检索
+  proofwiki:
+    name_zh: ProofWiki（数学证明维基）
+    domains_zh:
+    - 数学
+    scale_zh: 约 20,000+ 条定理与 12,500+ 个定义（NaturalProofs 语料库）
+    verification_zh: 社区编辑的互链非形式化证明
+    workflow_zh: 为自动形式化与前提选择流水线提供结构化非形式化证明语料
+  kernelbench:
+    name_zh: KernelBench (ICML '25)（GPU 内核优化基准）
+    domains_zh:
+    - 系统
+    - GPU 内核
+    - CUDA
+    - Triton
+    - 优化
+    scale_zh: PyTorch 转 CUDA/Triton/HIP/CuTe/TileLang 优化套件
+    verification_zh: 随机数值正确性校验 + 实际运行加速比（fast_p）
+    workflow_zh: 为 PyTorch 参考实现生成自定义 GPU 内核，并验证正确性与加速比
+  algotune:
+    name_zh: AlgoTune (NeurIPS '25)（算法加速基准）
+    domains_zh:
+    - 算法
+    - 数学
+    - 物理学
+    - 数值优化
+    scale_zh: 154 个数学、物理与计算机科学算法加速任务
+    verification_zh: 参考输出等价性 + 调和平均加速比（AlgoTuner）
+    workflow_zh: 通过 AlgoTuner 性能分析/验证循环迭代优化，以最大化经验证的加速比
+  ale-bench:
+    name_zh: ALE-Bench (Sakana AI)（启发式算法工程基准）
+    domains_zh:
+    - 算法
+    - 组合优化
+    - 启发式搜索
+    scale_zh: 40+ 道 AtCoder Heuristic Contest 长程问题（2026年12月更新）
+    verification_zh: 确定性 Docker 评测机评分，对比人类参赛提交
+    workflow_zh: 接入 ale_bench_mcp 在 Docker 评测机中开展长程启发式算法工程
+  co-bench:
+    name_zh: CO-Bench & FrontierCO (AAAI '26)（组合优化基准）
+    domains_zh:
+    - 组合优化
+    - 算法
+    - 运筹学
+    scale_zh: 多任务组合优化基准 + FrontierCO 未解/高难度集合
+    verification_zh: 迭代智能体循环内的程序化目标函数评测
+    workflow_zh: 通过 step()/feedback() 迭代提出并评测优化求解器代码
+  swe-bench:
+    name_zh: SWE-bench (Verified)（软件工程智能体基准）
+    domains_zh:
+    - 软件工程
+    - 编程智能体
+    scale_zh: 500 个经人工校验的 Verified 实例（另含 Lite 与 Multimodal 版本）
+    verification_zh: 在真实 GitHub Issue 补丁上运行 Docker 测试套件
+    workflow_zh: 为真实仓库 Issue 生成 git 补丁，并通过 Docker 框架或 sb-cli 评分
+  livecodebench:
+    name_zh: LiveCodeBench（实时无污染编程竞赛基准）
+    domains_zh:
+    - 竞赛编程
+    - 算法
+    - 代码生成
+    scale_zh: 持续更新的无数据污染竞赛题目
+    verification_zh: 对照实时评测机输入自动执行单元测试
+    workflow_zh: 对代码解答进行确定性评测，并通过 GitHub PR 提交结果
+  mle-bench:
+    name_zh: MLE-bench (OpenAI)（机器学习工程基准）
+    domains_zh:
+    - 机器学习工程
+    - 数据科学
+    scale_zh: 源自 Kaggle 的 ML 工程套件（Lite/Full 划分）
+    verification_zh: 对照 Kaggle 奖牌阈值的确定性指标评分
+    workflow_zh: 在 3 个随机种子下运行自主 ML 工程智能体，并按奖牌阈值评分
+  terminal-bench:
+    name_zh: Terminal-Bench（终端命令行智能体基准）
+    domains_zh:
+    - 系统
+    - CLI 智能体
+    - DevOps
+    - 安全
+    scale_zh: 在 Harbor Hub 上持续发布基准版本
+    verification_zh: 容器化 Harbor 环境验证器 / oracle 校验脚本
+    workflow_zh: 在隔离的 Harbor/Modal 容器内运行 CLI 智能体并用 oracle 脚本评分
+  imo-bench:
+    name_zh: IMO-Bench（含 IMO-LeanProofBench）（国际奥数基准）
+    domains_zh:
+    - 数学
+    - 奥林匹克竞赛
+    - Lean 4
+    - 证明写作
+    scale_zh: AnswerBench v2、ProofBench v2、GradingBench、LeanProofBench v2（60 道 Lean 4 题目）
+    verification_zh: Lean 4 / Mathlib 4.27 比对器（LeanProofBench）+ ProofAutoGrader
+    workflow_zh: 生成答案或 Lean 4 证明，并使用官方证明比对器验证
+  olympiadbench:
+    name_zh: OlympiadBench（奥赛多模态推理基准）
+    domains_zh:
+    - 奥林匹克数学
+    - 奥林匹克物理
+    - 多模态推理
+    scale_zh: 8,476 道双语奥赛数学与物理题目（ACL 2024）
+    verification_zh: 自动化符号与数值答案验证
+    workflow_zh: 在开放式奥赛题目上运行自动化符号评分框架
+  omni-math:
+    name_zh: Omni-MATH（全景奥数推理基准）
+    domains_zh:
+    - 奥林匹克数学
+    - 多领域数学推理
+    scale_zh: 覆盖 33+ 个数学子领域与 10 个难度等级
+    verification_zh: 基于规则的符号验证器 + Omni-Judge 评估器
+    workflow_zh: 按细粒度分类体系和难度层级评测数学推理智能体
+  atcoder-heuristic-contest:
+    name_zh: AtCoder Heuristic Contest (AHC)（启发式优化竞赛）
+    domains_zh:
+    - 组合优化
+    - NP 难启发式算法
+    - 算法工程
+    scale_zh: 持续举办的计分启发式优化竞赛（每场 50–1,000 个测试用例）
+    verification_zh: 确定性在线评测机及官方本地 Rust/C++ 可视化与测试工具
+    workflow_zh: 对照本地确定性评分器优化启发式求解器，并提交至在线评测机
+  project-euler:
+    name_zh: Project Euler（欧拉计划）
+    domains_zh:
+    - 数学
+    - 数论
+    - 算法
+    scale_zh: 1,020 道计算数学题（2026年11月；约每周新增 1 道）
+    verification_zh: 精确的确定性数值答案校验（<1 分钟 CPU 规则）
+    workflow_zh: 在本地求解计算数学问题，并在网页端验证精确数值答案
+lists:
+  wiki-lists-of-problems:
+    name_zh: 维基百科：未解问题列表
+    subfield_zh: 跨学科
+    type_zh: 社区门户
+    scale_zh: 10+ 学科列表
+    description_zh: 维基百科的中心索引目录，汇总了科学、数学、计算机科学、医学与社会科学领域的未解问题与猜想。
+  science-125-2005:
+    name_zh: 《科学》：我们还有多少未知……（2005年版）
+    subfield_zh: 跨学科科学
+    type_zh: 经典清单
+    scale_zh: 125 个问题（2005）
+    description_zh: 美国科学促进会（AAAS）《科学》杂志创刊125周年特刊，系统梳理了基础科学领域尚未解答的核心问题。
+  convergent-gap-map:
+    name_zh: Convergent Research：基础发展空白图谱 v1.0
+    subfield_zh: 研发瓶颈
+    type_zh: 动态数据库
+    scale_zh: 20 个领域
+    description_zh: 交互式门户网站，梳理了物理、化学、计算、生物物理、社会科学及元科学中的中等规模基础研发空白。
+  nsf-10-big-ideas:
+    name_zh: 美国国家科学基金会（NSF）“十大理念”
+    subfield_zh: 科技与工程政策
+    type_zh: 联邦研究议程
+    scale_zh: 10 个战略前沿
+    description_zh: 美国国家科学基金会（NSF）制定的战略倡议，明确了10个长期科学研究与流程创新前沿方向。
+  edge-annual-questions:
+    name_zh: Edge.org 年度问题档案
+    subfield_zh: 公共知识分子
+    type_zh: 年度文集
+    scale_zh: 1998–2010年代档案
+    description_zh: 由约翰·布罗克曼（John Brockman）发起的年度征文项目，邀请顶尖科学家阐述核心未解问题与认知盲区。
+  darpa-challenges:
+    name_zh: DARPA 大挑战项目
+    subfield_zh: 国防、机器人、AI 与医学
+    type_zh: 挑战项目组合
+    scale_zh: 进行中及历史项目
+    description_zh: 美国国防高级研究计划局（DARPA）官方门户，汇编了自主系统、网络安全、机器人与医学领域的重大挑战。
+  spec-tech-programs:
+    name_zh: Speculative Technologies：研究计划
+    subfield_zh: 硬科技 / 工业研发
+    type_zh: 路线图组合
+    scale_zh: 协同研发项目
+    description_zh: 非营利工业研究实验室，孵化用于填补技术空白的项目，如纳米模块化电子学与分子增材制造。
+  astera-residency:
+    name_zh: Astera 研究所：驻留研究方向
+    subfield_zh: 生命科学、AI 与开放科学
+    type_zh: 资助研究方向
+    scale_zh: 4 个开放瓶颈
+    description_zh: 公益性驻留研究计划，聚焦生物 AI 评估、机器可读科学以及大规模电压成像领域的瓶颈问题。
+  mit-futuretech-math-tracker:
+    name_zh: MIT FutureTech：维基百科未解数学问题追踪器
+    subfield_zh: 数学 / AI4Science
+    type_zh: 实证追踪器
+    scale_zh: 444 个问题
+    description_zh: 追踪 2024–2026 年维基百科上 444 个开放数学问题的进展，记录 AI 在已解决及部分进展宣称中的参与情况。
+  hilbert-23:
+    name_zh: 希尔伯特的 23 个问题（Hilbert's 23 Problems）
+    subfield_zh: 综合数学
+    type_zh: 历史经典清单
+    scale_zh: 23 个问题（1900）
+    description_zh: 大卫·希尔伯特于 1900 年提出的里程碑式问题清单，深刻塑造了 20 世纪数学在基础、代数、数论、几何与分析领域的发展。
+  millennium-prize:
+    name_zh: 克雷千禧年大奖难题（Clay Millennium Prize Problems）
+    subfield_zh: 综合数学 / 理论计算机科学 / 数学物理
+    type_zh: 悬赏问题清单
+    scale_zh: 7 个问题（每题 100 万美元）
+    description_zh: 2000 年公布的七个百万美元悬赏难题（庞加莱猜想已解决；霍奇猜想、P vs NP、杨-米尔斯理论仍开放；其余问题截至 2026 年 12 月仍在评估中）。
+  smale-18:
+    name_zh: 斯梅尔的 18 个问题（Smale's 18 Problems）
+    subfield_zh: 综合数学 / 动力系统 / 理论计算机科学
+    type_zh: 历史经典清单
+    scale_zh: 18 + 3 个问题
+    description_zh: 史蒂芬·斯梅尔（Stephen Smale）面向 21 世纪提出的问题清单，涵盖 P vs NP、线性规划、多项式向量场以及智能的极限。
+  erdos-problems-list:
+    name_zh: 埃尔德什问题（Erdős Problems 社区数据库）
+    subfield_zh: 数论与组合数学
+    type_zh: 动态数据库
+    scale_zh: 1,221 个问题
+    description_zh: 由社区维护的目录，收录了保罗·埃尔德什（Paul Erdős）1,500 余篇论文中的 1,221 个问题，并追踪 AI 的贡献。
+  darpa-23-math:
+    name_zh: DARPA 23 个数学挑战
+    subfield_zh: 应用与纯粹数学
+    type_zh: 机构清单
+    scale_zh: 23 个挑战
+    description_zh: DARPA 提出的 23 个数学挑战，涵盖大脑建模、网络动力学、复杂流体、量子计算与数学生物学。
+  scottish-book:
+    name_zh: 《苏格兰手册》（The Scottish Book）
+    subfield_zh: 泛函分析与拓扑学
+    type_zh: 历史笔记本
+    scale_zh: 利沃夫学派笔记本
+    description_zh: 波兰利沃夫数学学派使用的著名笔记本，用于记录开放问题并附带非正式的趣味悬赏。
+  open-problem-garden:
+    name_zh: 开放问题花园（Open Problem Garden）
+    subfield_zh: 图论、组合数学与数论
+    type_zh: 社区维基
+    scale_zh: 动态维基
+    description_zh: 由西蒙菲莎大学（Simon Fraser University）托管的协作式在线未解数学问题集合。
+  nash-rassias:
+    name_zh: 《数学中的开放问题》（Nash & Rassias 编）
+    subfield_zh: 综合数学
+    type_zh: 编著文集
+    scale_zh: 17 篇综述（2016）
+    description_zh: 由约翰·纳什（John F. Nash Jr.）和迈克尔·拉西亚斯（Michael Th. Rassias）共同编辑的 Springer 出版卷，包含 17 篇关于核心开放问题的专家综述。
+  landau-4:
+    name_zh: 兰道问题（Landau's Problems）
+    subfield_zh: 数论
+    type_zh: 历史经典清单
+    scale_zh: 4 个问题（1912）
+    description_zh: 四个经典的素数问题（哥德巴赫猜想、孪生素数猜想、勒让德猜想、n^2+1 素数问题）；目前四个问题均仍开放。
+  simon-15:
+    name_zh: 西蒙问题（Simon's Problems）
+    subfield_zh: 数学物理
+    type_zh: 历史经典清单
+    scale_zh: 15 个问题（2000）
+    description_zh: 巴里·西蒙（Barry Simon）提出的 15 个基础性问题，涵盖多体系统、遍历理论、重整化与宇宙监督假设。
+  iamp-mathphys:
+    name_zh: 数学物理中的开放问题（IAMP / Aizenman）
+    subfield_zh: 数学物理
+    type_zh: 学术门户
+    scale_zh: 11 个子领域
+    description_zh: 国际数学物理协会（IAMP）精选合集，涵盖量子场论（QFT）、统计物理、量子多体系统、薛定谔算子与流体力学。
+  kourovka-notebook:
+    name_zh: 《库罗夫卡笔记本》（The Kourovka Notebook）
+    subfield_zh: 群论
+    type_zh: 动态汇编
+    scale_zh: 第 52 版（2026 年 12 月）
+    description_zh: 由胡赫罗（Khukhro）与马祖罗夫（Mazurov）编辑的群论未解问题权威汇编，持续更新。
+  dniester-notebook:
+    name_zh: 《德涅斯特笔记本》（Dniester Notebook）
+    subfield_zh: 环论与模论
+    type_zh: 问题笔记本
+    scale_zh: 经典汇编
+    description_zh: 关于结合环、非结合环与模论中未解问题的经典汇编。
+  semigroup-notebook-2026:
+    name_zh: 半群理论问题笔记本（Lyapin / 斯维尔德洛夫斯克谱系）
+    subfield_zh: 半群理论
+    type_zh: 综述笔记本
+    scale_zh: 2026 年合集
+    description_zh: 2026 年整理的半群理论未解问题合集，延续了《斯维尔德洛夫斯克笔记本》的传统。
+  kirby-list:
+    name_zh: 柯比问题列表（Kirby's Problem List）
+    subfield_zh: 低维拓扑
+    type_zh: 经典汇编
+    scale_zh: 约 380 页（1995）
+    description_zh: 罗布·柯比（Rob Kirby）编纂的里程碑式参考文献，收录了纽结理论、三维流形和四维流形中的开放问题。
+  tcu-diffgeom:
+    name_zh: 微分几何中的开放问题（TCU 索引）
+    subfield_zh: 微分几何
+    type_zh: 精选目录
+    scale_zh: 主要列表索引
+    description_zh: 汇总索引了丘成桐（S.-T. Yau）问题列表、Morgan–Pansu 问题列表及相关微分几何开放问题合集。
+  ghomi-diffgeom:
+    name_zh: 经典微分几何中的开放问题（Ghomi）
+    subfield_zh: 经典微分几何
+    type_zh: 精选 PDF
+    scale_zh: R^3 中的曲线与曲面
+    description_zh: 聚焦于 R^3 中光滑曲线与曲面的开放问题精选列表。
+  opit-1:
+    name_zh: 《拓扑学中的开放问题 I》（van Mill & Reed 编）
+    subfield_zh: 一般拓扑与代数拓扑
+    type_zh: 编著书籍
+    scale_zh: 1990 年卷（PDF）
+    description_zh: 极具影响力的学术专著，涵盖一般拓扑、集合论拓扑及计算机科学中的拓扑学（2007 年出版了续卷 OPIT II）。
+  west-graph-theory:
+    name_zh: 道格拉斯·韦斯特开放问题列表（图论与组合数学）
+    subfield_zh: 图论与组合数学
+    type_zh: 动态网络目录
+    scale_zh: 精选汇编
+    description_zh: 广受引用的问题目录，涵盖染色、匹配、有向图、圈、Tutte 整数流猜想及交叉数等问题。
+  guy-combinatorial-games:
+    name_zh: 组合博弈中的未解问题（Richard K. Guy）
+    subfield_zh: 组合博弈论
+    type_zh: 综述章节
+    scale_zh: SLMath PDF
+    description_zh: 关于公平博弈与不公平博弈、Nim 序列及博弈价值的经典开放问题清单。
+  oeis:
+    name_zh: OEIS（整数数列线上大全）
+    subfield_zh: 数论与组合数学
+    type_zh: 动态数据库
+    scale_zh: 403,286 条数列
+    description_zh: 不可或缺的整数数列百科全书，其条目中记录了数以千计的开放猜想与未知项。
+  primegrid:
+    name_zh: PrimeGrid 分布式计算项目
+    subfield_zh: 计算数论
+    type_zh: 分布式项目
+    scale_zh: BOINC 活跃搜索
+    description_zh: 志愿者分布式计算项目，致力于攻克谢尔宾斯基数（Sierpiński）、里塞尔数（Riesel）、广义费马数及 Cullen/Woodall 素数猜想。
+  cunningham-project:
+    name_zh: 坎宁安项目（The Cunningham Project）
+    subfield_zh: 计算数论
+    type_zh: 动态数表
+    scale_zh: 2026 年更新
+    description_zh: 持续进行的集体协作项目，旨在分解小底数高指数形式的 b^n ± 1。
+  peterson-operator-algebras:
+    name_zh: 算子代数中的开放问题（Peterson）
+    subfield_zh: 算子代数
+    type_zh: 精选网页列表
+    scale_zh: 冯·诺伊曼代数
+    description_zh: 结构化问题列表，涵盖自由群因子、Connes 刚性猜想、Kadison–Kastler 猜想及上同调猜想。
+  aldous-probability:
+    name_zh: 大卫·阿尔杜斯概率论开放研究问题
+    subfield_zh: 概率论与随机过程
+    type_zh: 个人列表
+    scale_zh: 3 种难度类型
+    description_zh: 精选问题涵盖网络拥塞、凝聚-碎裂过程混合时间及分支随机游走。
+  sep-continuum-hypothesis:
+    name_zh: 连续统假设与 Woodin 的 Omega 猜想（SEP）
+    subfield_zh: 集合论与逻辑
+    type_zh: 百科综述
+    scale_zh: 基础性综述
+    description_zh: 斯坦福哲学百科全书（SEP）关于连续统假设（CH）、Woodin 的 Omega 逻辑及泛多重宇宙真值的权威综述。
+  wiki-statistics:
+    name_zh: 维基百科：统计学中的未解问题列表
+    subfield_zh: 统计学
+    type_zh: 社区列表
+    scale_zh: 动态列表
+    description_zh: 汇编了统计学中的基础性、方法论及哲学层面的开放问题。
+  topp:
+    name_zh: TOPP — 计算几何开放问题项目
+    subfield_zh: 计算几何
+    type_zh: 动态数据库
+    scale_zh: 78+ 个编号问题
+    description_zh: 由 Joseph O'Rourke 主持的旗舰级计算几何问题库，通过 GitHub PR 进行维护与更新。
+  sublinear-info:
+    name_zh: 亚线性算法中的开放问题
+    subfield_zh: 流算法与性质测试
+    type_zh: 社区维基
+    scale_zh: 102+ 个问题
+    description_zh: 长期运营的维基，收录了数据流、草图（sketching）、稀疏恢复及分布测试领域的开放问题。
+  rtaloop:
+    name_zh: RTA 开放问题列表（RTALOOP）
+    subfield_zh: 重写系统与逻辑
+    type_zh: 动态数据库
+    scale_zh: 107 个问题（已解决 36 个）
+    description_zh: 由 Nachum Dershowitz 领导的 RTA 官方问题列表，涵盖终止性、合流性与等式逻辑。
+  fpt-open-problems:
+    name_zh: 参数化复杂性 / FPT 开放问题
+    subfield_zh: 参数化复杂性
+    type_zh: 社区维基
+    scale_zh: 研讨会手册合集
+    description_zh: 汇总了参数化复杂性暑期学校及 WORKER/IWPEC 研讨会的开放问题手册。
+  complexity-zoo:
+    name_zh: 复杂性动物园（Complexity Zoo）
+    subfield_zh: 计算复杂性理论
+    type_zh: 动态维基
+    scale_zh: 553+ 个复杂性类
+    description_zh: Scott Aaronson 创立的权威参考站点，收录了 553 个以上的复杂性类及其开放的分离问题。
+  wiki-cs:
+    name_zh: 维基百科：计算机科学中的未解问题列表
+    subfield_zh: 理论计算机科学与编程语言
+    type_zh: 社区列表
+    scale_zh: 动态列表
+    description_zh: 概述了复杂性类分离（P vs NP、BQP vs NP、UGC）、Skolem 问题、动态最优性猜想及编程语言理论问题。
+  colt-open-problems:
+    name_zh: COLT 开放问题专题轨道
+    subfield_zh: 统计学习理论
+    type_zh: 会议专题
+    scale_zh: 年度 PMLR 轨道
+    description_zh: COLT 会议的同行评审年度专题轨道，征集机器学习、优化与强化学习（RL）领域表述精炼的理论开放问题。
+  mech-interp-open-problems:
+    name_zh: 机制可解释性中的开放问题
+    subfield_zh: 机制可解释性 / AI 安全
+    type_zh: 综述议程
+    scale_zh: 29 位作者（2025 年 1 月）
+    description_zh: 由 Lee Sharkey 领衔的综合议程，按优先级梳理了可解释性领域的基础、实证与安全问题。
+  concrete-ai-safety:
+    name_zh: AI 安全中的具体问题（Concrete Problems in AI Safety）
+    subfield_zh: AI 安全 / 强化学习
+    type_zh: 奠基性论文
+    scale_zh: 5 个核心风险领域（2016）
+    description_zh: Amodei 等人撰写的经典论文，系统界定了副作用、奖励黑客（reward hacking）、可扩展监督、安全探索及分布偏移鲁棒性五大问题。
+  unsolved-ml-safety:
+    name_zh: 机器学习安全中的未解问题
+    subfield_zh: 机器学习安全与对齐
+    type_zh: 立场论文
+    scale_zh: 4 大支柱（2021）
+    description_zh: Hendrycks 等人提出的研究议程，从鲁棒性、监控、对齐与系统性安全四个维度组织安全挑战。
+  rlhf-open-problems:
+    name_zh: RLHF 的开放问题与根本局限
+    subfield_zh: 强化学习 / RLHF
+    type_zh: 综述分类
+    scale_zh: OpenReview 论文
+    description_zh: 区分了反馈收集、奖励建模与策略优化中可解决的工程挑战与根本性的理论开放难题。
+  futurework-fyi:
+    name_zh: FutureWork.fyi — 机器学习开放研究问题
+    subfield_zh: 机器学习（多领域）
+    type_zh: 自动化门户
+    scale_zh: 会议论文索引
+    description_zh: 自动化索引平台，从顶级会议论文集中提取机器学习开放研究问题。
+  galbraith-lattices:
+    name_zh: 格密码学中的开放问题（Galbraith）
+    subfield_zh: 后量子密码学
+    type_zh: 讲座综述
+    scale_zh: PDF 综述
+    description_zh: 梳理了格密码的核心困难性假设，包括 SVP/CVP、LWE、NTRU、多线性映射及同态加密。
+  qed-manifesto:
+    name_zh: QED 宣言（The QED Manifesto）
+    subfield_zh: 形式化验证
+    type_zh: 历史宣言
+    scale_zh: 1994 年宣言
+    description_zh: 极具影响力的倡议书，呼吁建立一个覆盖全部数学知识的、经计算机形式化验证的统一数据库。
+  poplmark:
+    name_zh: POPLmark 挑战赛
+    subfield_zh: 编程语言理论
+    type_zh: 基准挑战
+    scale_zh: 机械化元理论
+    description_zh: 标准化的编程语言（PL）基准测试套件，用于评估证明辅助工具在形式化语言元理论方面的能力。
+  wiki-info-theory:
+    name_zh: 维基百科：信息论中的未解问题列表
+    subfield_zh: 信息论
+    type_zh: 社区列表
+    scale_zh: 信源与信道编码
+    description_zh: 总结了信源编码以及经典/量子信道容量领域的关键开放问题。
+  coding-theory-open:
+    name_zh: 编码理论中的开放问题（Dougherty, Kim & Solé）
+    subfield_zh: 编码理论
+    type_zh: 综述 PDF
+    scale_zh: 经典编码问题
+    description_zh: 汇编了最优码、非阿贝尔 MacWilliams 公式、MDS 码及 II 型 [72,36,16] 自对偶码等问题。
+  wiki-physics:
+    name_zh: 维基百科：物理学中的未解问题列表
+    subfield_zh: 综合物理学
+    type_zh: 社区列表
+    scale_zh: 60+ 个主题
+    description_zh: 涵盖量子引力、标准模型反常、量子色动力学（QCD）、高温超导（high-Tc）以及湍流等主题。
+  wiki-astronomy:
+    name_zh: 维基百科：天文学中的未解问题列表
+    subfield_zh: 天文学与宇宙学
+    type_zh: 社区列表
+    scale_zh: 40+ 个主题
+    description_zh: 涵盖暗物质、暗能量、哈勃张力、宇宙暴胀、重子不对称性以及快速射电暴等议题。
+  iqoqi-oqp:
+    name_zh: 开放量子问题（IQOQI 维也纳）
+    subfield_zh: 量子信息理论
+    type_zh: 已归档精选列表
+    scale_zh: 29+ 个问题（2026 年 12 月 14 日关闭）
+    description_zh: 由维也纳量子光学与量子信息研究所（IQOQI Vienna）于 2017 年重启；在 2026 年夏季 AI 生成的证明在缺乏人类洞见的情况下解决了长期难题后，于 2026 年 12 月 14 日正式关闭。
+  baez-physics:
+    name_zh: John Baez：物理学中的开放问题
+    subfield_zh: 理论物理
+    type_zh: 经典问答集
+    scale_zh: UC Riverside FAQ
+    description_zh: 经典的 Usenet 物理学常见问题解答，涵盖宇宙学、粒子物理、量子力学与凝聚态物理。
+  astro2020:
+    name_zh: Astro2020 十年规划调查
+    subfield_zh: 天文学与天体物理学
+    type_zh: 十年规划调查
+    scale_zh: 628 页报告
+    description_zh: 美国国家科学院制定的路线图，明确了 2020 年代美国天文学的科学优先事项与大型天文台建设计划。
+  snowmass-p5:
+    name_zh: Snowmass 2021 与 2023 年 P5 报告
+    subfield_zh: 高能 / 粒子物理
+    type_zh: 联邦战略规划
+    scale_zh: 10–20 年路线图
+    description_zh: 将 Snowmass 2021 高能物理（HEP）开放问题（希格斯玻色子、中微子、暗物质、宇宙加速膨胀）转化为分优先级的实验规划。
+  jpp-plasma:
+    name_zh: 《等离子体物理杂志》：已解与未解问题
+    subfield_zh: 等离子体物理与核聚变
+    type_zh: 期刊专题合集
+    scale_zh: Cambridge Core 特辑
+    description_zh: 精选专题合集，探讨湍流、带状流、激波及磁约束核聚变问题。
+  openproblems-bio-list:
+    name_zh: 单细胞分析中的开放问题
+    subfield_zh: 单细胞基因组学
+    type_zh: 动态基准
+    scale_zh: 14 个开放问题
+    description_zh: 由 CZI 支持的 GitHub 基准测试套件，利用标准化数据集将单细胞分析瓶颈形式化。
+  grand-challenges-health:
+    name_zh: 全球健康大挑战（Grand Challenges）
+    subfield_zh: 全球健康与生物医学
+    type_zh: 资助倡议
+    scale_zh: 自 2003 年运行至今
+    description_zh: 由盖茨基金会发起的平台，资助传染病、疫苗、营养与合成生物学领域的定向挑战项目。
+  23-systems-neuro:
+    name_zh: 《系统神经科学中的 23 个问题》（van Hemmen & Sejnowski 编）
+    subfield_zh: 系统神经科学
+    type_zh: 编著专著
+    scale_zh: 23 个问题（2006）
+    description_zh: 牛津大学出版社专著，涵盖大脑演化、皮层组织、神经计算与意识。
+  adolphs-neuro:
+    name_zh: Adolphs（2015）：神经科学中的未解问题
+    subfield_zh: 神经科学
+    type_zh: 期刊展望
+    scale_zh: 23 个问题（Current Biology）
+    description_zh: 将 23 个神经科学开放问题划分为从近期可解到可能无解的五个可解性时间尺度。
+  openlongevity:
+    name_zh: OpenLongevity（衰老科学中的开放问题）
+    subfield_zh: 衰老与生物老年学
+    type_zh: 动态数据库
+    scale_zh: GeroScience 2026 配套库
+    description_zh: 社区数据库，汇编并分类衰老生物学中的开放问题（伯明翰大学 / Impetus Grants 支持）。
+  nasa-astrobiology:
+    name_zh: NASA 天体生物学战略
+    subfield_zh: 天体生物学与生命起源
+    type_zh: 机构路线图
+    scale_zh: 十年规划 PDF
+    description_zh: 梳理了前生物化学、行星协同演化、宜居性与生物特征探测等关键开放问题。
+  wiki-chemistry:
+    name_zh: 维基百科：化学中的未解问题列表
+    subfield_zh: 综合化学
+    type_zh: 社区列表
+    scale_zh: 动态列表
+    description_zh: 汇总了单原子催化、超重元素（Z>137）、常温氨合成及酶设计领域的开放问题。
+  global-mental-health:
+    name_zh: 全球心理健康大挑战（Collins 等）
+    subfield_zh: 精神病学与全球健康
+    type_zh: 共识系列论文
+    scale_zh: Nature / PLoS Med
+    description_zh: 里程碑式的全球研究优先级倡议，旨在推动全球范围内心理健康服务的预防与整合。
+  iahs-23-hydrology:
+    name_zh: IAHS：水文学23个未解难题（UPH）
+    subfield_zh: 水文学与水科学
+    type_zh: 学界共识清单
+    scale_zh: 23个问题（2019年）
+    description_zh: 将水文学中23个开放问题归纳为7大主题，涵盖时间变异性、尺度效应、极端事件、界面过程及建模。
+  nae-14-engineering:
+    name_zh: NAE工程领域14项重大挑战
+    subfield_zh: 工程学（综合）
+    type_zh: 经典清单
+    scale_zh: 14项挑战（2008年）
+    description_zh: 美国国家工程院提出的21世纪工程优先方向，范围涵盖经济高效的太阳能与核聚变能源以及网络空间安全等。
+  science-robotics-10:
+    name_zh: 《科学·机器人学》重大挑战（Yang 等）
+    subfield_zh: 机器人学
+    type_zh: 期刊综述
+    scale_zh: 10项重大挑战（2018年）
+    description_zh: 概述了机器人学领域的十项核心技术与社会挑战。
+  wcrp-climate:
+    name_zh: WCRP重大挑战
+    subfield_zh: 气候科学
+    type_zh: 国际议程
+    scale_zh: 7项挑战
+    description_zh: 聚焦冰盖融化、气候敏感度、碳反馈、极端天气、海平面上升及近期气候预测等核心问题。
+  discovered-materials:
+    name_zh: Discovered Materials：重大挑战
+    subfield_zh: 材料科学
+    type_zh: 悬赏清单
+    scale_zh: 5个问题（100万美元奖金池，2026年末）
+    description_zh: 五项可验证的悬赏挑战，包括铜氧化物超导理论以及量子化学中的速度-精度权衡壁垒。
+  homeworld-biotech:
+    name_zh: Homeworld Collective：气候生物技术问题陈述
+    subfield_zh: 气候生物技术
+    type_zh: 动态资源库
+    scale_zh: 可操作的问题陈述
+    description_zh: 汇编温室气体清除、大气甲烷氧化及气候生物技术领域的可操作性问题陈述。
+  frontier-cdr-gaps:
+    name_zh: Frontier Climate：碳清除知识空白
+    subfield_zh: 碳清除（CDR）
+    type_zh: 归档数据库
+    scale_zh: 100+项空白（2022年快照）
+    description_zh: 由Frontier与RMI合作构建的碳清除（CDR）知识空白数据库，收录100余项空白（已停用的2022年快照）。
+  sutherland-100-ecology:
+    name_zh: Sutherland 等：100个基础生态学问题
+    subfield_zh: 生态学
+    type_zh: 经典清单
+    scale_zh: 100个问题（2013年）
+    description_zh: 《生态学杂志》（Journal of Ecology）发表的综合研究，梳理了生态学各分支中100个尚未解决的基础问题。
+  wiki-geoscience:
+    name_zh: 维基百科：地球科学未解难题列表
+    subfield_zh: 地球科学
+    type_zh: 社区清单
+    scale_zh: 动态更新清单
+    description_zh: 汇编有关早期地球形成、侵蚀定律、ENSO/QBO动力学以及地幔与地核地质学的开放问题。
+  wiki-economics:
+    name_zh: 维基百科：经济学未解难题列表
+    subfield_zh: 经济学
+    type_zh: 社区清单
+    scale_zh: 动态更新清单
+    description_zh: 涵盖资本理论、行为经济学、随机波动率期权定价以及经济人类学等领域的未解问题。
+  gpi-economics:
+    name_zh: 全球优先事项研究所（GPI）经济学研究议程
+    subfield_zh: 经济学与全球优先事项
+    type_zh: 研究议程
+    scale_zh: v1（2024年11月PDF）
+    description_zh: 牛津大学GPI发布的研究议程，涵盖规范性参数、灾难性尾部风险以及AI机制设计。
+  80000-hours-gpr:
+    name_zh: 80,000 Hours：全球优先事项研究
+    subfield_zh: 有效利他主义／元科学
+    type_zh: 问题档案
+    scale_zh: 动态文献目录
+    description_zh: 概述基础性全球优先事项研究、受忽视程度评估以及当前活跃的公益议题议程。
+  wiki-philosophy:
+    name_zh: 维基百科：哲学难题列表
+    subfield_zh: 哲学
+    type_zh: 社区清单
+    scale_zh: 动态更新清单
+    description_zh: 汇编认识论、心灵哲学、伦理学、形而上学及科学哲学中长期存在的开放问题。
+  philpapers-2020:
+    name_zh: PhilPapers 2020年哲学调查
+    subfield_zh: 哲学
+    type_zh: 实证调查
+    scale_zh: 1,785名哲学家
+    description_zh: 通过量化调查绘制学界专家在核心哲学问题上的共识与持续分歧图谱。
+  ashby-cybernetics:
+    name_zh: 阿什比的控制论未解难题
+    subfield_zh: 控制论与认知科学
+    type_zh: 历史经典清单
+    scale_zh: 56个问题
+    description_zh: W. Ross Ashby提出的56个开放问题，横跨认识论、随机网络、信息论、心理学与社会学。
+  technical-ai-governance:
+    name_zh: 技术性AI治理中的开放问题（2025）
+    subfield_zh: AI治理与政策
+    type_zh: 研究议程
+    scale_zh: 2025年预印本
+    description_zh: 梳理前沿AI系统治理在评估、验证与合规方面面临的开放技术—政策问题。
+  ncii-csam-ai-law:
+    name_zh: AI时代NCII与CSAM法律的落地：开放问题
+    subfield_zh: 法律与科技政策
+    type_zh: 研究议程
+    scale_zh: 2026年11月预印本
+    description_zh: 概述生成式AI立法在技术与法律交叉界面上的开放问题。
+  open-linguistics:
+    name_zh: 语言学与词典编纂中的开放问题
+    subfield_zh: 语言学
+    type_zh: 开放获取专著
+    scale_zh: 373页（2006年）
+    description_zh: Polimetrica出版的开放获取文集，汇编理论语言学与词典编纂领域尚未解决的问题。
+  aim-problem-lists:
+    name_zh: AIM问题清单（AimPL）
+    subfield_zh: 跨学科数学
+    type_zh: 策展门户平台
+    scale_zh: 100+个研讨会专题清单
+    description_zh: 美国数学研究所（AIM）维护的维基式平台，汇集代数、几何、分析、组合数学、逻辑、数论、偏微分方程（PDE）及拓扑学领域的精选未解问题清单。
+  ben-green-100-open-problems:
+    name_zh: Ben Green的100个开放问题
+    subfield_zh: 加性组合与数论
+    type_zh: 问题清单（PDF）
+    scale_zh: 100个问题
+    description_zh: 牛津大学Ben Green汇编的极具影响力的组合数学与数论100个开放问题集，目前正积极在Formal Conjectures项目中进行形式化。
+  thurston-24-questions:
+    name_zh: Thurston关于三维流形的24个问题
+    subfield_zh: 低维拓扑与几何
+    type_zh: 经典清单
+    scale_zh: 24个问题（已解决22个）
+    description_zh: William Thurston于1982年在《美国数学会会报》（Bulletin of the AMS）上提出的关于三维流形、克莱因群与双曲几何的24个基础问题（尚余2个未解）。
+  taniyama-problems:
+    name_zh: 谷山问题（Taniyama's Problems）
+    subfield_zh: 代数数论与算术几何
+    type_zh: 经典清单
+    scale_zh: 36个问题（1955年）
+    description_zh: 谷山丰在1955年东京—日光国际研讨会上提出的关于椭圆曲线与模形式的问题清单，是模性定理提出前的重要先声。
+  opac-blog:
+    name_zh: 代数组合开放问题（OPAC）
+    subfield_zh: 代数组合
+    type_zh: 社区博客
+    scale_zh: 持续更新系列
+    description_zh: 分享对称函数、特征标表、簇代数及正性猜想等领域开放问题的社区博客（配套有OPAC AMS会议论文集）。
+  brass-moser-pach-discrete-geometry:
+    name_zh: 离散几何研究问题（Brass-Moser-Pach）
+    subfield_zh: 离散与组合几何
+    type_zh: 配套网站／专著
+    scale_zh: 500+个问题
+    description_zh: Brass、Moser与Pach于2005年由Springer出版的《离散几何研究问题》专著官方配套页面，收录500余个开放问题。
+  ohtsuki-knot-3-manifold-problems:
+    name_zh: 纽结与三维流形不变量问题集（Ohtsuki）
+    subfield_zh: 纽结理论与三维流形
+    type_zh: 问题清单（论文）
+    scale_zh: 60+位贡献者
+    description_zh: 由大槻知忠（Tomotada Ohtsuki）主编，全面汇集了纽结与三维流形的量子不变量及经典不变量领域的开放问题。
+  knot-atlas:
+    name_zh: 纽结图谱（The Knot Atlas）
+    subfield_zh: 纽结理论
+    type_zh: 社区维基／数据库
+    scale_zh: 10与11交叉数纽结表
+    description_zh: 用户可编辑的MediaWiki纽结与链环图谱，包含Rolfsen表与Hoste-Thistlethwaite表以及协作待办清单。
+  randomstrasse101:
+    name_zh: Randomstrasse101开放问题（ETH Zürich）
+    subfield_zh: 概率论、随机矩阵理论（RMT）与统计学
+    type_zh: 研究博客
+    scale_zh: 38+个编号问题
+    description_zh: 苏黎世联邦理工学院（ETH Zürich）的研究博客，发布概率论、随机矩阵理论、统计—计算间隙及差异理论中的精选开放问题。
+  gardner-geometric-tomography:
+    name_zh: 几何断层成像开放问题与进展（Gardner）
+    subfield_zh: 凸几何与断层成像
+    type_zh: 动态追踪文档（PDF）
+    scale_zh: 更新至2026年9月
+    description_zh: Richard J. Gardner维护的动态更新文档，持续追踪《几何断层成像》（第2版）中各问题的解答、部分结果及开放状态。
+  deift-rmt-open-problems-ii:
+    name_zh: 随机矩阵理论与可积系统中的若干开放问题II（Deift）
+    subfield_zh: 随机矩阵理论
+    type_zh: 问题清单（论文）
+    scale_zh: 多问题续篇
+    description_zh: Percy Deift于2017年发表的续篇，更新随机矩阵理论与可积系统相关问题的进展并提出新问题。
+  grafakos-harmonic-analysis-problems:
+    name_zh: 调和分析中的若干问题（Grafakos 等）
+    subfield_zh: 调和分析
+    type_zh: 问题清单（论文）
+    scale_zh: 16个开放问题
+    description_zh: 由Grafakos、Oliveira e Silva、Pramanik、Seeger与Stovall共同收集的16个调和分析开放问题。
+  montalban-reverse-mathematics:
+    name_zh: 逆数学中的开放问题（Montalbán）
+    subfield_zh: 数理逻辑与逆数学
+    type_zh: 综述／问题清单
+    scale_zh: 多章节清单
+    description_zh: Antonio Montalbán于2011年在《符号逻辑通报》（Bulletin of Symbolic Logic）发表的里程碑式论文，提出涉及“五大公理系统”（Big Five）及逆数学各分支的开放问题。
+  algebraic-statistics-open-problems:
+    name_zh: 代数统计学中的开放问题
+    subfield_zh: 统计学与代数几何
+    type_zh: 问题清单（论文）
+    scale_zh: 5个部分＋附加题
+    description_zh: 极具影响力的开放问题合集，涵盖含隐变量的图模型、极大似然度（ML degree）及高斯条件独立性等课题。
+  tu-darmstadt-lattice-challenge:
+    name_zh: 达姆施塔特工业大学格基规约挑战赛（TU Darmstadt Lattice Challenge）
+    subfield_zh: 后量子密码学与格密码
+    type_zh: 基准挑战
+    scale_zh: 维度200–2000
+    description_zh: 基于Ajtai构造的格基规约挑战套件，用于基准测试高达2000维的最短向量算法。
+  tu-darmstadt-lwe-challenge:
+    name_zh: 达姆施塔特工业大学LWE挑战赛（TU Darmstadt LWE Challenge）
+    subfield_zh: 后量子密码学与格密码
+    type_zh: 基准挑战
+    scale_zh: n=40–120（记录更新至2026年8月）
+    description_zh: 长期运行的带误差学习（LWE）挑战榜单，用于评估LWE求解器的实际难度。
+  tu-darmstadt-svp-challenge:
+    name_zh: 达姆施塔特工业大学SVP挑战赛（TU Darmstadt SVP Challenge）
+    subfield_zh: 后量子密码学与格密码
+    type_zh: 基准挑战
+    scale_zh: 维度140–300
+    description_zh: 随机Goldstein-Mayer格挑战，用于评估求解最短向量问题（SVP）的筛法与枚举算法。
+  rsa-factoring-challenge:
+    name_zh: RSA大数分解挑战赛
+    subfield_zh: 密码学与整数分解
+    type_zh: 基准挑战
+    scale_zh: 54个半素数（RSA-100至RSA-2048）
+    description_zh: RSA实验室发起的历史性整数分解基准挑战，其尚未分解的半素数截至2026年末仍在持续追踪中。
+  certicom-ecc-challenge:
+    name_zh: Certicom椭圆曲线密码（ECC）挑战赛
+    subfield_zh: 椭圆曲线密码学
+    type_zh: 基准挑战
+    scale_zh: 109位至359位等级
+    description_zh: Certicom于1997年推出的椭圆曲线离散对数问题（ECDLP）挑战套件；109位实例已攻破，而131位及Level II（163–359位）仍保持开放。
+  quantum-algorithm-zoo:
+    name_zh: 量子算法动物园（Quantum Algorithm Zoo）
+    subfield_zh: 量子计算与算法
+    type_zh: 动态目录
+    scale_zh: 60+个算法家族
+    description_zh: Stephen Jordan维护的全面量子算法目录，记录已知加速效果及尚存的复杂度间隙。
+  aaronson-quantum-challenges:
+    name_zh: 量子计算理论的十项准重大挑战（Aaronson）
+    subfield_zh: 量子计算理论
+    type_zh: 个人问题清单
+    scale_zh: 10项挑战
+    description_zh: Scott Aaronson发布的极具影响力的清单，涵盖容错阈值、经典可模拟性、BQP与PH的关系及量子证明。
+  aaronson-quantum-projects:
+    name_zh: 量子复杂性理论研究课题（Aaronson）
+    subfield_zh: 量子复杂性理论
+    type_zh: 博客问题清单
+    scale_zh: 7个主题（约20个问题）
+    description_zh: Scott Aaronson的后续清单，面向研究生层次的开放问题，涉及量子查询复杂性、后选择以及QMA(2)。
+  graph-drawing-open-problems:
+    name_zh: 图绘制精选开放问题（Kobourov 等）
+    subfield_zh: 图绘制与可视化
+    type_zh: 问题清单（PDF）
+    scale_zh: 多主题精选
+    description_zh: 精选二维/三维直线图、正交图及邻近图绘制领域的开放问题合集。
+  fine-grained-complexity-opl:
+    name_zh: 细粒度复杂性设计开放问题清单
+    subfield_zh: 细粒度与参数化复杂性
+    type_zh: 研讨会清单（PDF）
+    scale_zh: 16+个开放问题
+    description_zh: 研讨会开放问题清单，涵盖偶集（Even Set）、欧拉强连通分量删除（Eulerian SCC Deletion）、平衡QBF、割宽及边色数复杂性。
+  williams-fine-grained-questions:
+    name_zh: 算法与复杂性中的若干细粒度问题（Williams）
+    subfield_zh: 细粒度复杂性
+    type_zh: 综述／问题清单（PDF）
+    scale_zh: 3项核心假说＋图/字符串问题
+    description_zh: Virginia Vassilevska Williams撰写的综述，探讨基于3-SUM、SETH及APSP的细粒度归约与开放问题。
+  sat-competition:
+    name_zh: SAT求解器竞赛（SAT Competition）
+    subfield_zh: 自动推理与SAT求解
+    type_zh: 年度基准赛事
+    scale_zh: 主赛道与并行赛道
+    description_zh: 年度SAT求解器竞赛，发布高难度基准测试集并追踪布尔可满足性问题的最前沿进展。
+  smt-comp:
+    name_zh: SMT-COMP竞赛
+    subfield_zh: 自动推理与SMT求解
+    type_zh: 年度基准赛事
+    scale_zh: 第21届（2026年）
+    description_zh: 国际可满足性模理论竞赛，基于标准化SMT-LIB基准集评估各类求解器性能。
+  casc-atp:
+    name_zh: CASC（CADE自动定理证明系统竞赛）
+    subfield_zh: 自动定理证明
+    type_zh: 年度基准赛事
+    scale_zh: CASC-30（2026年）
+    description_zh: 年度世界锦标赛，在TPTP问题集上评估全自动经典逻辑定理证明器。
+  differential-privacy-open-problems:
+    name_zh: DifferentialPrivacy.org开放问题系列
+    subfield_zh: 差分隐私
+    type_zh: 社区博客
+    scale_zh: 持续更新问题帖
+    description_zh: 研究博客系列，发布差分隐私领域的形式化开放问题，并附带已知部分界限与相关猜想。
+  federated-learning-open-problems:
+    name_zh: 联邦学习的进展与开放问题（Kairouz 等）
+    subfield_zh: 联邦学习与分布式机器学习
+    type_zh: 综述／问题清单
+    scale_zh: 59位作者，7个章节
+    description_zh: 凝聚学界共识的综述论文，梳理跨设备/跨孤岛联邦学习、非独立同分布（Non-IID）优化、隐私保护、鲁棒性与公平性等开放问题。
+  cooperative-ai-open-problems:
+    name_zh: 合作人工智能中的开放问题（Dafoe 等）
+    subfield_zh: 多智能体系统与人工智能
+    type_zh: 研究议程
+    scale_zh: 多支柱议程
+    description_zh: 奠基性研究议程，围绕理解、通信、承诺与制度设计四大支柱界定多智能体合作中的开放问题。
+  causal-ml-open-problems:
+    name_zh: 因果机器学习：综述与开放问题（Kaddour 等）
+    subfield_zh: 因果推断与机器学习
+    type_zh: 配套网站／综述
+    scale_zh: 5类问题
+    description_zh: 配套网站综合梳理了因果监督学习、生成建模、可解释性、公平性及强化学习领域的开放问题。
+  gnn-open-problems-zhou:
+    name_zh: 图神经网络：综述与开放问题（Zhou 等）
+    subfield_zh: 图机器学习
+    type_zh: 综述／问题清单
+    scale_zh: 4个核心开放问题
+    description_zh: 高被引的《AI Open》综述论文，对图神经网络（GNN）设计流程进行分类并概述了四个基础性开放研究问题。
+  grand-challenges-computing-research:
+    name_zh: 计算研究的重大挑战（Hoare & Milner）
+    subfield_zh: 形式化验证与软件工程
+    type_zh: 经典清单
+    scale_zh: UKCRC重大挑战
+    description_zh: Tony Hoare与Robin Milner于2005年在《Computer Journal》发表的报告，总结了包括可验证软件在内的英国计算研究委员会（UKCRC）重大挑战。
+  origins-worlds-life-decadal:
+    name_zh: 起源、世界与生命：2023–2032年行星科学与天体生物学十年调查
+    subfield_zh: 行星科学与天体生物学
+    type_zh: 十年调查报告
+    scale_zh: 12个优先科学问题
+    description_zh: 美国国家科学院共识战略报告，围绕起源、行星世界与过程、生命与宜居性组织2023–2032年的优先科学问题。
+  nsac-2023-nuclear-lrp:
+    name_zh: NSAC 2023年核科学长期规划
+    subfield_zh: 核物理
+    type_zh: 长期规划
+    scale_zh: 多主题学界规划
+    description_zh: 美国能源部/国家科学基金会核科学咨询委员会（NSAC）路线图，涵盖夸克与胶子、核结构、同位素以及量子计算/AI协同。
+  solar-space-physics-decadal-2024:
+    name_zh: 2024–2033年日球层物理学十年调查
+    subfield_zh: 日球层物理与空间天气
+    type_zh: 十年调查报告
+    scale_zh: 10年战略规划
+    description_zh: 美国国家科学院共识报告，统筹2024–2033年太阳与空间物理探测任务及空间天气优先事项。
+  doe-bes-five-grand-challenges:
+    name_zh: 引导物质与能量：科学与想象力的五项挑战
+    subfield_zh: 凝聚态物理与量子物理
+    type_zh: 重大挑战报告
+    scale_zh: 5项挑战
+    description_zh: 美国能源部基础能源科学咨询委员会（BESAC）报告，聚焦原子与电子尺度的物质操控、涌现关联效应及远离平衡态系统。
+  doe-fes-workshop-reports:
+    name_zh: 美国能源部聚变能源科学（FES）研讨会报告
+    subfield_zh: 聚变能源与等离子体科学
+    type_zh: 研讨会档案
+    scale_zh: 多份系列报告
+    description_zh: 美国能源部科学办公室官方门户，汇集磁约束/惯性约束聚变及等离子体科学的重大挑战与路线图报告。
+  high-dim-quantum-photonics-roadmap:
+    name_zh: 高维量子光子学路线图（2026）
+    subfield_zh: 量子光子学
+    type_zh: 学界路线图
+    scale_zh: 33位作者（2026年4月）
+    description_zh: 多位作者于2026年联合发布的路线图，详述高维量子光子学在分发、测量、操控与集成方面面临的开放挑战。
+  2d-materials-photonics-roadmap:
+    name_zh: 二维材料光子学路线图（ACS Photonics，2025）
+    subfield_zh: 纳米光子学与二维材料
+    type_zh: 编辑部路线图
+    scale_zh: 43个章节（2025年）
+    description_zh: 《ACS Photonics》路线图，展望二维极化激元学、莫尔扭转光学、非线性量子光源生成及集成光子学前沿。
+  quantum-control-20-open-problems:
+    name_zh: 量子控制中的20个开放问题（Jacobs，2013）
+    subfield_zh: 量子控制
+    type_zh: 问题清单
+    scale_zh: 20个开放问题
+    description_zh: Kurt Jacobs汇编的清单，记录量子系统反馈控制、测量与最优控制中的基础性开放问题。
+  cancer-grand-challenges:
+    name_zh: 癌症重大挑战（Cancer Grand Challenges）
+    subfield_zh: 肿瘤学
+    type_zh: 重大挑战计划
+    scale_zh: 每支团队最高3,400万美元资助
+    description_zh: 由英国癌症研究基金会（Cancer Research UK）共同发起的全球性计划，旨在攻克癌症生物学与治疗中最棘手的未解难题。
+  who-bacterial-priority-pathogens-2024:
+    name_zh: 世卫组织（WHO）细菌重点病原体清单（2024）
+    subfield_zh: 抗菌药物耐药性
+    type_zh: 优先清单
+    scale_zh: 24种病原体／15个科
+    description_zh: 世界卫生组织更新的耐药细菌清单，将其划分为关键、高和中三个研发优先级，以指导全球抗生素开发。
+  who-fungal-priority-pathogens-2022:
+    name_zh: 世卫组织（WHO）真菌重点病原体清单（2022）
+    subfield_zh: 真菌学与传染病
+    type_zh: 优先清单
+    scale_zh: 19种真菌病原体
+    description_zh: 世界卫生组织首份系统性真菌病原体清单，将其分为关键、高和中三个研发优先等级。
+  iupac-2026-top-ten-chemistry:
+    name_zh: IUPAC 2026年化学领域十大新兴技术
+    subfield_zh: 化学、催化与储能
+    type_zh: 年度前沿扫描
+    scale_zh: 10项新兴技术（2026年12月）
+    description_zh: 2026年12月评选出的十大新兴技术，重点关注生物质电解、链甲催化、分子编辑及可充电金属—空气电池。
+  human-cell-atlas-founding-framework:
+    name_zh: 人类细胞图谱（eLife Science Forum）
+    subfield_zh: 单细胞基因组学与细胞生物学
+    type_zh: 联盟白皮书
+    scale_zh: 全身参考图谱
+    description_zh: 奠基性框架文件，界定了细胞分类学、组织学、发育、生理及疾病图谱绘制中的开放挑战。
+  synthetic-cell-ultimate-challenge:
+    name_zh: 欧洲合成细胞计划：合成生物学的终极挑战
+    subfield_zh: 合成生物学
+    type_zh: 重大挑战议程
+    scale_zh: 4大核心生命系统支柱
+    description_zh: 欧洲倡议围绕信息存储、边界、代谢与繁殖四大支柱，规划自下而上构建最小/合成细胞的研究框架。
+  origin-of-life-open-biology:
+    name_zh: 生命起源：我们已知什么、能知什么以及永远无法知道什么
+    subfield_zh: 生命起源与系统化学
+    type_zh: 综述评述
+    scale_zh: 《Royal Society Open Biology》
+    description_zh: 英国皇家学会刊物发表的评述，从系统化学视角将非生物发生（abiogenesis）相关问题划分为已解决、可探究与可能不可知三类。
+  un-ocean-decade-10-challenges:
+    name_zh: 联合国“海洋十年”：10项挑战（2021–2030）
+    subfield_zh: 海洋学与海洋可持续性
+    type_zh: 全球挑战框架
+    scale_zh: 10项挑战
+    description_zh: 联合国教科文组织政府间海洋学委员会（UNESCO-IOC）2030愿景框架，聚焦海洋污染、生态系统恢复、海洋气候解决方案与数字海洋。
+  seabed-2030:
+    name_zh: 日本财团-GEBCO“海床2030”计划 (Seabed 2030)
+    subfield_zh: 深海测绘与水深测量
+    type_zh: 全球旗舰任务
+    scale_zh: 2030年前完成全球海床测绘
+    description_zh: 联合国“海洋十年”旗舰项目，协调各区域中心并整合开放的 GEBCO 网格数据，以绘制权威的全球海底地形图。
+  nasa-moon-to-mars-objectives:
+    name_zh: NASA“从月球到火星”目标 (Moon to Mars Objectives)
+    subfield_zh: 太空探索与任务架构
+    type_zh: 机构框架
+    scale_zh: 多领域深空探索目标
+    description_zh: 为月球与火星任务确立科学、基础设施、运输与运行等顶层目标的执行框架。
+  nasa-centennial-challenges:
+    name_zh: NASA 百年挑战赛 (Centennial Challenges)
+    subfield_zh: 航空航天与空间技术
+    type_zh: 奖项计划组合
+    scale_zh: 自2005年起滚动举办竞赛
+    description_zh: NASA 空间技术奖项计划，通过资助开放式技术挑战赛以加速深空探索原型机的研发。
+  irds-2022-executive-summary:
+    name_zh: IEEE 国际器件与系统路线图 (IRDS)
+    subfield_zh: 半导体与硬件
+    type_zh: 行业路线图
+    scale_zh: 15+ 个专题工作组章节
+    description_zh: IEEE 发布的全球路线图，梳理了延续摩尔定律（More Moore）、超越 CMOS（Beyond CMOS）、光刻、封装与量子电子学领域的技术瓶颈。
+  materials-genome-initiative:
+    name_zh: 材料基因组计划 (MGI)
+    subfield_zh: 材料科学与自主研发
+    type_zh: 联邦倡议
+    scale_zh: 3项战略目标及配套挑战
+    description_zh: 美国多机构联合倡议，统筹建模、数据基础设施与自主实验技术，以加速新材料发现。
+  scec-science-plan:
+    name_zh: 加州全州地震中心 (SCEC) 年度科学计划
+    subfield_zh: 地震科学与地震学
+    type_zh: 年度科学计划
+    scale_zh: 7项高优先级目标（2026–2029）
+    description_zh: 面向学术界的研究路线图，资助围绕断层物理、地震动模拟与地震灾害评估的技术活动组。
+  doe-energy-earthshots:
+    name_zh: 美国能源部“能源登月计划”报告 (2025)
+    subfield_zh: 清洁能源与脱碳
+    type_zh: 联邦研发挑战
+    scale_zh: 2035/2050年目标
+    description_zh: 美国能源部（DOE）报告，详述工业热能、清洁燃料与净零能源系统等领域的技术壁垒和成本目标。
+  arc-cogitate-consciousness:
+    name_zh: ARC-COGITATE：GNWT 与 IIT 对抗性合作项目
+    subfield_zh: 意识科学
+    type_zh: 对抗性合作
+    scale_zh: 2种竞争理论、12个实验室
+    description_zh: 由邓普顿基金会支持的预注册 fMRI/M-EEG/iEEG 合作研究，旨在对全局神经元工作空间理论（GNWT）与整合信息理论（IIT）进行实验裁决。
+  aps-grand-challenges-psychology:
+    name_zh: 美国心理学会 (APS)：心理科学的重大挑战
+    subfield_zh: 心理学与研究方法论
+    type_zh: 学会议程
+    scale_zh: 6项重大挑战
+    description_zh: 美国心理学会提出的学科议程，重点应对研究诚信、形式化理论、社会极化及跨学科合作等问题。
+  frontiers-cognitive-science-grand-challenge:
+    name_zh: 整合解释层次：认知科学的重大挑战 (2026)
+    subfield_zh: 认知科学
+    type_zh: 专题重大挑战
+    scale_zh: 4+ 项核心挑战（2026年7月）
+    description_zh: 发表于《Frontiers in Psychology》的开放获取文章，探讨如何连接计算层、算法层与实现层并克服学科碎片化。
+  yale-wti-grand-challenges-cognition:
+    name_zh: 耶鲁大学吴蔡研究院：认知领域重大挑战
+    subfield_zh: 认知与脑科学
+    type_zh: 登月计划
+    scale_zh: 3项在研挑战
+    description_zh: 多年期团队科学计划，聚焦大脑基础模型、真实场景中的认知（Cognition in the Wild）与脑能量代谢三大方向。
+  grand-challenges-for-archaeology:
+    name_zh: 考古学重大挑战 (Kintigh et al., PNAS 2014)
+    subfield_zh: 考古学与人类历史
+    type_zh: 众包挑战清单
+    scale_zh: 25项重大挑战、5大主题
+    description_zh: 发表于《PNAS》的里程碑式论文，围绕社会复杂性、文明崩溃、迁徙及人地互动梳理了考古学的核心实证问题。
+  wikipedia-undeciphered-writing-systems:
+    name_zh: 维基百科：未破译文字系统
+    subfield_zh: 铭文学与古代史
+    type_zh: 动态目录
+    scale_zh: 全球各区域普查
+    description_zh: 按地域整理的尚未破译的古代文字清单，涵盖印度河文字、原埃兰文字、线形文字 A 与塞浦路斯-米诺斯文字等。
+  grand-challenges-for-social-work:
+    name_zh: 社会工作重大挑战 (AASWSW)
+    subfield_zh: 社会工作与社会政策
+    type_zh: 学院倡议
+    scale_zh: 多项挑战组合
+    description_zh: 美国社会工作与社会福利学院发起的计划，动员跨学科研究以应对系统性的社会与公平挑战。
+  ife-five-grand-challenges-education:
+    name_zh: 未来教育研究院：教育面临的五大挑战
+    subfield_zh: 高等教育与终身学习
+    type_zh: 影响力报告
+    scale_zh: 5项重大挑战
+    description_zh: 蒙特雷科技大学未来教育研究院（IFE）提出的框架，重点关注教育质量、技能相关性、可及性、可负担性与包容性以及基于胜任力的效率提升。
+  radziszowski-small-ramsey-numbers:
+    name_zh: '小拉姆齐数动态综述 (E-JC #DS1)'
+    subfield_zh: 组合数学 / 拉姆齐理论
+    type_zh: 动态综述
+    scale_zh: 第18版（2026年4月；149页）
+    description_zh: Stanisław Radziszowski 撰写的权威动态综述，汇总了经典、图、多色及超图拉姆齐数所有已知的精确值与界。
+  la-jolla-combinatorics-repository:
+    name_zh: 拉霍亚组合数学库 (LJCR)
+    subfield_zh: 组合数学 / 设计理论
+    type_zh: 纪录表
+    scale_zh: 5类组合对象（覆盖设计、差集等）
+    description_zh: 由 Dan Gordon 维护的数据库，收录覆盖设计、差集与循环称重矩阵的显式构造及精确参数界。
+  sloane-spherical-codes:
+    name_zh: Neil Sloane 球面码表
+    subfield_zh: 离散几何 / 编码理论
+    type_zh: 纪录表
+    scale_zh: 3–5维（n<=130）及3–24维
+    description_zh: 由 Sloane、Hardin 和 Smith 整理的单位球面上最大化最小距离/夹角的推测最优布点方案。
+  sloane-grassmannian-packings:
+    name_zh: Neil Sloane 最优格拉斯曼填充表
+    subfield_zh: 离散几何 / 框架理论
+    type_zh: 纪录表
+    scale_zh: R^m 中的 N 个 n 维子空间
+    description_zh: 记录在 m 维欧氏空间中填充 N 个 n 维子空间并最大化最小弦距的精确纪录表。
+  sloane-hadamard-matrices:
+    name_zh: Neil Sloane 阿达马矩阵库
+    subfield_zh: 组合数学 / 设计理论
+    type_zh: 纪录表
+    scale_zh: n<=28 的全部不等价矩阵；示例至 n=428
+    description_zh: 阿达马（Hadamard）矩阵及不等价计数显式数据库（目前仅对 n<=32 完成完全分类）。
+  sloane-orthogonal-arrays:
+    name_zh: Neil Sloane 正交表库
+    subfield_zh: 组合数学 / 设计理论
+    type_zh: 纪录表
+    scale_zh: 最多100次试验的等水平与混合水平正交表
+    description_zh: 可下载的显式正交表 OA(N, s^k, t) 及混合水平正交表库，与专著《Hedayat-Sloane-Stufken》相对应。
+  cohn-sphere-packing-bounds:
+    name_zh: Henry Cohn 球体填充密度界
+    subfield_zh: 离散几何 / 球体填充
+    type_zh: 纪录表
+    scale_zh: 1–48维
+    description_zh: 持续维护的 R^1 至 R^48 空间中球体填充中心密度与填充密度的已知最佳上下界表。
+  cohn-kissing-numbers:
+    name_zh: Henry Cohn 接吻数界
+    subfield_zh: 离散几何 / 球体填充
+    type_zh: 纪录表
+    scale_zh: 1–48维（2024–2026年更新）
+    description_zh: 持续维护的最高至48维空间中接吻数（Kissing Number）的已知最佳上下界表。
+  brouwer-code-bounds:
+    name_zh: Andries Brouwer 小参数码界表
+    subfield_zh: 编码理论 / 组合数学
+    type_zh: 纪录表
+    scale_zh: 二元 6<=n<=28 及 q=3,4,5（2026年10月更新）
+    description_zh: 针对一般（未必线性）小参数码 A(n,d) 的更新版 Best-Brouwer-MacWilliams-Odlyzko-Sloane 界表。
+  brouwer-strongly-regular-graphs:
+    name_zh: 强正则图参数表 (Brouwer)
+    subfield_zh: 图论 / 代数组合学
+    type_zh: 纪录表
+    scale_zh: 参数四元组 (v,k,lambda,mu)
+    description_zh: 记录强正则图的存在性、不存在性、未决状态、度数及特征值重数的参考表。
+  grassl-codetables:
+    name_zh: CodeTables.de（线性与量子分组码界）
+    subfield_zh: 编码理论
+    type_zh: 纪录表
+    scale_zh: q∈{2..9}；最高至 n,k<=256
+    description_zh: Markus Grassl 维护的权威数据库，收录 q 元线性码与量子码最小距离的已知最佳上下界。
+  keri-covering-codes:
+    name_zh: 覆盖码界表 (Kéri)
+    subfield_zh: 编码理论
+    type_zh: 纪录表
+    scale_zh: 字母表大小 2<=q<=21
+    description_zh: György Kéri 整理的 q 元覆盖码最小基数 K_q(n, R) 的已知最佳上下界表。
+  wiedijk-formalizing-100-theorems:
+    name_zh: 100个定理形式化追踪 (Freek Wiedijk)
+    subfield_zh: 形式化数学
+    type_zh: 基准追踪表
+    scale_zh: 100个经典定理（2026年12月更新）
+    description_zh: 标准进度追踪表，记录 100 个经典定理在 Lean、Isabelle、Rocq/Coq、HOL Light 和 Mizar 等证明助手中的形式化进展。
+  lmfdb:
+    name_zh: LMFDB（L-函数与模形式数据库）
+    subfield_zh: 数论 / 算术几何
+    type_zh: 经验证数据库
+    scale_zh: 数百万个算术对象
+    description_zh: 协同构建的数据库，关联并收录 L-函数、模形式、椭圆曲线、伽罗瓦表示和数域的经验证数据。
+  primepages-top-20:
+    name_zh: PrimePages 前20大纪录素数
+    subfield_zh: 计算数论
+    type_zh: 纪录表
+    scale_zh: 数十种素数形式的前20名
+    description_zh: 持续维护的榜单，收录梅森素数、广义费马素数、孪生素数、阶乘素数与伍德尔素数等各类可归档形式中已知最大的20个素数。
+  primegap-list-project:
+    name_zh: 素数间隙列表项目 (Prime Gap List Project)
+    subfield_zh: 数论 / 素数间隙
+    type_zh: 纪录表
+    scale_zh: 首次出现与极大素数间隙
+    description_zh: 由社区整理的首次出现及极大素数间隙纪录表，承接 Thomas R. Nicely 留下的历史数据库。
+  factordb:
+    name_zh: FactorDB（整数分解数据库）
+    subfield_zh: 计算数论
+    type_zh: 公共数据库
+    scale_zh: 全球整数分解注册库
+    description_zh: 可检索的公共数据库，追踪整数的质因数分解、合数状态、可能素数与已证明素数。
+  lagarias-3x-plus-1-bibliography:
+    name_zh: Lagarias 3x+1 / 考拉兹猜想评注书目
+    subfield_zh: 数论 / 动力系统
+    type_zh: 评注书目
+    scale_zh: 1963–1999年（续篇2000–2009年）
+    description_zh: Jeffrey C. Lagarias 撰写的关于考拉兹（Collatz）/ 3x+1 猜想及相关开放问题的正式综述与评注书目。
+  trefethen-siam-100-digit-challenge:
+    name_zh: SIAM 百元百位数字挑战赛 (Trefethen)
+    subfield_zh: 数值分析
+    type_zh: 挑战清单
+    scale_zh: 10道题（40位经验证答案）
+    description_zh: Nick Trefethen 于2002年推出的基准挑战，包含10道高难度数值分析题，每题答案均为已验证至40位精度的单个实数。
+  demmel-higham-schreiber-nla:
+    name_zh: 数值线性代数中的开放问题 (LAWN 42)
+    subfield_zh: 数值线性代数
+    type_zh: 问题论文
+    scale_zh: 4大核心问题领域
+    description_zh: Demmel、Higham 和 Schreiber 撰写的经典 LAPACK 技术报告，综述了高精度算法与浮点算术中的开放问题。
+  atlas-finite-group-representations:
+    name_zh: 有限群表示图谱 (ATLAS)
+    subfield_zh: 群论 / 表示论
+    type_zh: 经验证数据库
+    scale_zh: 散在群、交错群、经典群与例外群
+    description_zh: 《有限群图谱》（ATLAS of Finite Groups）的电子续篇，提供有限单群的显式置换表示与矩阵表示。
+  polymath16-hadwiger-nelson:
+    name_zh: Polymath16：哈德维格-纳尔逊问题
+    subfield_zh: 离散几何 / 图着色
+    type_zh: 协同项目
+    scale_zh: 平面色数的界
+    description_zh: Polymath 协作项目，旨在简化并验证用于确定平面色数下界的单位距离图。
+  exoo-jajcay-dynamic-cage-survey:
+    name_zh: '动态笼图综述 (E-JC #DS16)'
+    subfield_zh: 极值图论
+    type_zh: 动态综述
+    scale_zh: 已知 (k,g)-笼图及纪录表
+    description_zh: Exoo 和 Jajcay 撰写的动态综述，汇总了围长为 g 的最小 k-正则图（笼图）的构造方法与阶数纪录表。
+  degree-diameter-problem-wiki:
+    name_zh: 度/直径问题 (Combinatorics Wiki)
+    subfield_zh: 极值图论
+    type_zh: 纪录表
+    scale_zh: 无向图、有向图与混合图类
+    description_zh: 记录给定最大度与直径下的已知最大图，并与摩尔界（Moore bound）进行对比的参考表。
+  leaps-in-bounds:
+    name_zh: Leaps in Bounds（数学常数界追踪）
+    subfield_zh: 极值组合数学 / 离散几何 / 数论
+    type_zh: 经验证纪录表
+    scale_zh: 2,663个常数（3,908/5,322个界已验证）
+    description_zh: 协同仓库，追踪拉姆齐数、范德瓦尔登数、哥伦布尺、帽集与球体填充等数学常数的上下界，附带程序验证与 Lean 形式化证书。
+  game-of-sloanes:
+    name_zh: Game of Sloanes（复射影空间填充）
+    subfield_zh: 离散几何 / 框架理论
+    type_zh: 纪录表
+    scale_zh: C^d 中 n 条直线的填充
+    description_zh: 由社区维护的复射影空间 C^d 中 n 条直线推测最优填充方案表。
+  sorting-networks-records:
+    name_zh: Bert Dobbelaere 排序网络纪录表
+    subfield_zh: 组合数学 / 电路复杂性
+    type_zh: 纪录表
+    scale_zh: 最多32个输入（2026年12月更新）
+    description_zh: 持续维护的最多32个输入的排序网络已知最佳规模与深度上界表。
+  project-ogr:
+    name_zh: Project OGR（最优哥伦布尺项目）
+    subfield_zh: 组合数学 / 数论
+    type_zh: 纪录档案
+    scale_zh: 已验证 OGR-24 至 OGR-28
+    description_zh: Distributed.net 最优哥伦布尺验证纪录及历史穷举搜索档案。
+  tsplib-waterloo:
+    name_zh: TSPLIB 与滑铁卢 TSP 测试数据
+    subfield_zh: 组合优化
+    type_zh: 纪录表
+    scale_zh: 100+ 个实例（14–85,900座城市）
+    description_zh: 经典的旅行商问题（TSP）基准库，结合滑铁卢大学 TSP 测试集与已知最佳界。
+  mona-lisa-tsp:
+    name_zh: 蒙娜丽莎 TSP 挑战赛
+    subfield_zh: 组合优化
+    type_zh: 挑战纪录
+    scale_zh: 100,000座城市（间隙107；奖金1,000美元）
+    description_zh: 单实例连续线条 TSP 挑战赛，悬赏打破 Yuichi Nagata 创下的 5,757,191 路径长度纪录（Concorde 下界为 5,757,084）。
+  miplib-2017:
+    name_zh: MIPLIB 2017（开放 MIP 实例库）
+    subfield_zh: 运筹学 / 混合整数规划 (MIP)
+    type_zh: 纪录表
+    scale_zh: 240个基准实例 / 1,065个合集实例（2026年12月）
+    description_zh: 柏林祖瑟研究所（ZIB）维护的混合整数规划基准库，追踪开放实例状态与经验证的最佳当前解。
+  qaplib:
+    name_zh: QAPLIB（二次指派问题库）
+    subfield_zh: 运筹学
+    type_zh: 基准库
+    scale_zh: 136个实例（15个来源）
+    description_zh: 经典的二次指派问题（QAP）实例目录，记录已知最佳解、最优性状态与下界。
+  dimacs-implementation-challenges:
+    name_zh: DIMACS 算法实现挑战赛
+    subfield_zh: 算法工程
+    type_zh: 竞赛档案
+    scale_zh: 13届（1990–2027）
+    description_zh: 罗格斯大学 DIMACS 基准挑战系列，涵盖 NP 难问题、TSP、最短路径、车辆路径问题（VRP）、斯坦纳树及网络流 2.0（2026–2027）。
+  pace-challenge:
+    name_zh: PACE 参数化算法挑战赛
+    subfield_zh: 参数化算法
+    type_zh: 年度竞赛
+    scale_zh: 11届（2016–2026）
+    description_zh: 参数化算法与计算实验挑战赛，对固定参数可解（FPT）问题的精确求解器、启发式算法及下界求解器进行基准评测。
+  or-library:
+    name_zh: OR-Library 运筹学基准库 (Beasley)
+    subfield_zh: 运筹学
+    type_zh: 基准库
+    scale_zh: 40+ 类运筹学问题
+    description_zh: J.E. Beasley 维护的运筹学测试数据集库，涵盖设施选址、路径规划、切割/装箱、斯坦纳树与集合覆盖等问题。
+  csplib:
+    name_zh: CSPLib（约束满足问题库）
+    subfield_zh: 约束规划
+    type_zh: 基准库
+    scale_zh: 103个问题 / 276个模型
+    description_zh: 由社区维护的形式化描述约束满足与优化问题库，附带数据文件、模型及已知结果。
+  minizinc-challenge:
+    name_zh: MiniZinc 约束规划挑战赛
+    subfield_zh: 约束规划
+    type_zh: 年度竞赛
+    scale_zh: 19届（2008–2026）
+    description_zh: 年度竞赛，在标准化的 MiniZinc/FlatZinc 优化基准上评测各类约束规划求解器。
+  maxsat-evaluation:
+    name_zh: MaxSAT 求解器评测
+    subfield_zh: 自动推理
+    type_zh: 年度竞赛
+    scale_zh: 精确求解与不完备求解赛道
+    description_zh: 针对最大可满足性（MaxSAT）精确求解器与不完备求解器的年度评测，涵盖多种异构 NP 难优化编码。
+  qbfeval:
+    name_zh: QBFEVAL（QBF 求解器评测门户）
+    subfield_zh: 自动推理
+    type_zh: 竞赛档案
+    scale_zh: 2006–2022年 QDIMACS 基准集
+    description_zh: 量化布尔公式（QBF）求解器评测及 PSPACE 完全综合与规划基准的历史归档门户。
+  sv-comp:
+    name_zh: SV-COMP（国际软件验证竞赛）
+    subfield_zh: 形式化验证
+    type_zh: 年度竞赛
+    scale_zh: 15届（2012–2026）
+    description_zh: 隶属于 TACAS 的国际竞赛，在标准化任务上对自动化软件验证器及见证验证器进行基准评测。
+  chc-comp:
+    name_zh: CHC-COMP（约束霍恩子句竞赛）
+    subfield_zh: 形式化验证
+    type_zh: 年度竞赛
+    scale_zh: 8+ 个 SMT/CHC 赛道（2026）
+    description_zh: 年度竞赛，涵盖线性/非线性 LIA、数组、代数数据类型（ADT）及位向量等赛道，评测约束霍恩子句求解器。
+  sygus-comp:
+    name_zh: SyGuS-COMP（语法引导程序综合竞赛）
+    subfield_zh: 程序综合
+    type_zh: 竞赛档案
+    scale_zh: 6届
+    description_zh: 形式化程序综合竞赛，要求求解器在受文法限制的空间内综合出满足逻辑规约的表达式。
+  termcomp:
+    name_zh: termCOMP（程序终止性竞赛）
+    subfield_zh: 形式化验证
+    type_zh: 年度竞赛
+    scale_zh: 多赛道 TPDB 基准集（2026）
+    description_zh: 国际竞赛，使用经认证的证明对自动化终止性与复杂性证明器进行评估。
+  model-checking-contest:
+    name_zh: 模型检测竞赛 (MCC 2026)
+    subfield_zh: 形式化验证
+    type_zh: 年度竞赛
+    scale_zh: PNML Petri 网基准集（2026）
+    description_zh: 年度竞赛，围绕可达性、LTL、CTL 及上界检验任务对 Petri 网模型检测器进行基准评测。
+  verifythis:
+    name_zh: VerifyThis（演绎式软件验证竞赛）
+    subfield_zh: 演绎式软件验证
+    type_zh: 年度竞赛
+    scale_zh: ETAPS 赛期与长期挑战项目
+    description_zh: 实操型演绎式程序验证竞赛与长期挑战项目，以形式化正确性和完备性作为评判标准。
+  vnn-comp:
+    name_zh: VNN-COMP（神经网络验证竞赛）
+    subfield_zh: 神经网络验证
+    type_zh: 年度竞赛
+    scale_zh: 7届（2020–2026）；100+ 基准
+    description_zh: 年度竞赛，在标准化的 ONNX 网络与 VNN-LIB 安全性规约上评测形式化神经网络验证器。
+  tlca-open-problems:
+    name_zh: TLCA 开放问题清单
+    subfield_zh: 编程语言 / λ 演算
+    type_zh: 开放问题清单
+    scale_zh: 编号问题选集（PDF）
+    description_zh: 类型化 λ 演算与应用（TLCA）汇编，收录 λ 演算、证明论与组合逻辑中形式化表述的开放问题。
+  krajicek-proof-complexity:
+    name_zh: Krajíček 证明复杂性开放问题
+    subfield_zh: 证明复杂性
+    type_zh: 开放问题清单
+    scale_zh: 4个主题章节
+    description_zh: Jan Krajíček 整理的命题证明复杂性、有界算术与单调协议领域开放问题清单。
+  nist-pqc:
+    name_zh: NIST 后量子密码标准化
+    subfield_zh: 后量子密码学
+    type_zh: 标准化挑战
+    scale_zh: FIPS 203–205 及第三轮签名候选（2026）
+    description_zh: NIST 主导的公开密码分析与标准化流程，孕育了 ML-KEM、ML-DSA、SLH-DSA 及仍在评估中的附加签名候选方案。
+  nist-lwc:
+    name_zh: NIST 轻量级密码标准化
+    subfield_zh: 对称密码学
+    type_zh: 标准化挑战
+    scale_zh: 57项提交方案（已选定 Ascon）
+    description_zh: NIST 对轻量级 AEAD 与哈希原语开展的多轮公开评估，目前正持续推进后续 MAC/PRF 标准化工作。
+  mq-challenge:
+    name_zh: 福冈 MQ 挑战赛 (Fukuoka MQ Challenge)
+    subfield_zh: 多变量密码学
+    type_zh: 挑战纪录
+    scale_zh: 6类方程组（纪录更新至2026年12月）
+    description_zh: 九州大学 / ISIT 推出的安全性评估挑战，旨在评测求解有限域上多变量二次多项式方程组的计算难度。
+  decoding-challenge:
+    name_zh: 译码挑战赛（基于编码的密码学）
+    subfield_zh: 基于编码的密码学
+    type_zh: 挑战纪录
+    scale_zh: 5类问题（SD、GV、McEliece、QC-MDPC）
+    description_zh: 面向随机线性码及类 NIST 线性码构建的伴随式译码与低重码字问题公开难度评估门户。
+  poseidon-cryptanalysis:
+    name_zh: Poseidon 密码分析倡议与赏金计划
+    subfield_zh: 零知识密码学
+    type_zh: 密码分析赏金
+    scale_zh: 3类实例家族（2026年预算15万美元）
+    description_zh: 由以太坊基金会支持的密码分析项目，为缩减轮数的 Poseidon 哈希实例提供具体原像攻击赏金。
