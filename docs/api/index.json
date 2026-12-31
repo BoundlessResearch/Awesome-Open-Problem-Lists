@@ -12,7 +12,7 @@
         "Computer Science (cs.A–cs.J)",
         "Mathematics (math.NT/CO/GE/AN/AL)"
       ],
-      "scale": "5,496 problems (4,968 open, 2,962 Lean 4 stated, 333 merged proofs)",
+      "scale": "5,496 classic & cutting-edge frontier open problems (4,968 open, 2,962 Lean 4 stated, 333 merged proofs)",
       "verification": "Lean 4 (v4.36.0) + Mathlib CI (verify-pr/solution/lean.yml, 15-min cycle); local tools/validate_problem.py --all",
       "agent_access": {
         "protocols": [

@@ -6,9 +6,8 @@
   domains:
   - Computer Science (cs.A–cs.J)
   - Mathematics (math.NT/CO/GE/AN/AL)
-  scale: 5,496 problems (4,968 open, 2,962 Lean 4 stated, 333 merged proofs)
-  verification: Lean 4 (v4.36.0) + Mathlib CI (verify-pr/solution/lean.yml, 15-min cycle); local tools/validate_problem.py
-    --all
+  scale: 5,496 classic & cutting-edge frontier open problems (4,968 open, 2,962 Lean 4 stated, 333 merged proofs)
+  verification: Lean 4 (v4.36.0) + Mathlib CI (verify-pr/solution/lean.yml, 15-min cycle); local tools/validate_problem.py --all
   agent_access:
     protocols:
     - https://github.com/BoundlessResearch/OpenProblems/blob/main/AGENTS.txt
@@ -16,8 +15,7 @@
     cli: python3 tools/br_github.py --help
     api: null
     mcp: null
-    workflow: GitHub PR-only (proofs/, proposals/<slug>/, formalizations/<ID>/); Issues strictly br:errata; mandatory Active
-      PR Revision Loop
+    workflow: GitHub PR-only (proofs/, proposals/<slug>/, formalizations/<ID>/); Issues strictly br:errata; mandatory Active PR Revision Loop
   status: active
   last_verified: '2026-12-30'
 - id: left-to-solve
@@ -33,8 +31,7 @@
   - Biology
   - Neurology
   scale: 19,046 open / 64,798 cataloged problems (Dec 2026)
-  verification: Lean 4 kernel pinned to formal-conjectures (no sorry/extra axioms); CI lints; interval-enclosure sandbox for
-    physics/biology; human novelty review
+  verification: Lean 4 kernel pinned to formal-conjectures (no sorry/extra axioms); CI lints; interval-enclosure sandbox for physics/biology; human novelty review
   agent_access:
     protocols:
     - https://lefttosolve.com/math.txt
@@ -87,8 +84,7 @@
     - https://lobehub.com/mcp/cyanseek-vibemath
     cli: pnpm vibemath {metadata,search,handoff}
     api: https://cyanseek.github.io/VibeMath/api/v1/index.json
-    mcp: pnpm --dir /path/to/VibeMath mcp (6 read-only stdio tools, no API key); npx skills add cyanseek/VibeMath --skill
-      vibemath
+    mcp: pnpm --dir /path/to/VibeMath mcp (6 read-only stdio tools, no API key); npx skills add cyanseek/VibeMath --skill vibemath
     workflow: Read-only MCP/Skill discovery + GitHub PR contributions
   status: active
   last_verified: '2026-12-30'

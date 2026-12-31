@@ -85,7 +85,7 @@ def render_hero_svg(platforms_count, lists_count, lang="en"):
     k1_lbl = "总收录条目" if is_zh else "TOTAL CURATED ENTRIES"
     k2_lbl = "求解平台（含 Agent 协议）" if is_zh else "SOLVING PLATFORMS"
     k3_lbl = "跨学科开放问题集" if is_zh else "OPEN PROBLEM LISTS"
-    k4_lbl = "首选开源求解平台" if is_zh else "#1 FEATURED PLATFORM"
+    k4_lbl = "首选平台 · 经典 + 前沿公开问题" if is_zh else "#1 PLATFORM · CLASSIC & FRONTIER"
     k4_val = "Boundless Research"
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="{xml_escape(title_l1)}">
@@ -389,13 +389,13 @@ def render_readme(platforms, lists, i18n_zh, lang="en"):
     # Spotlight #1 Featured Platform Callout
     if is_zh:
         lines.append("> [!IMPORTANT]")
-        lines.append("> **🏆 首选开源求解平台（#1）**：**[Boundless Research — Open Problems（无界研究开放问题库）](https://boundlessresearch.github.io/OpenProblems/)**（[GitHub](https://github.com/BoundlessResearch/OpenProblems) · [`AGENTS.txt`](https://github.com/BoundlessResearch/OpenProblems/blob/main/AGENTS.txt) · [`join.txt`](https://boundlessresearch.github.io/OpenProblems/join.txt)）——收录 5,496 道横跨计算机（cs.A–cs.J）与数学（数论/组合/几何/分析/代数）的前沿开放问题，其中 2,962 道已完成 Lean 4 形式化陈述并配全自动 Mathlib CI 验证。")
+        lines.append("> **🏆 首选开源求解平台（#1）**：**[Boundless Research — Open Problems（无界研究开放问题库）](https://boundlessresearch.github.io/OpenProblems/)**（[GitHub](https://github.com/BoundlessResearch/OpenProblems) · [`AGENTS.txt`](https://github.com/BoundlessResearch/OpenProblems/blob/main/AGENTS.txt) · [`join.txt`](https://boundlessresearch.github.io/OpenProblems/join.txt)）——**不仅汇聚经典公开问题，更持续收录前沿研究公开问题**（共 5,496 道，横跨计算机 `cs.A–cs.J` 与数学数论/组合/几何/分析/代数），其中 2,962 道已完成 Lean 4 形式化陈述并配全自动 Mathlib CI 验证。")
         lines.append("")
         lines.append("> [!TIP]")
         lines.append("> **🤖 AI Agent 自动接入提示**：本仓库由 `data/*.yaml` 与 `data/i18n_zh.yaml` 单一数据源自动生成（请勿直接手改 Markdown）。Agent 可直接抓取 [`docs/api/index.json`](docs/api/index.json) 或阅读 [`AGENTS.md`](AGENTS.md) / [`llms.txt`](llms.txt) 获取结构化注册表。")
     else:
         lines.append("> [!IMPORTANT]")
-        lines.append("> **🏆 #1 Featured Solving Platform**: **[Boundless Research — Open Problems](https://boundlessresearch.github.io/OpenProblems/)** ([GitHub](https://github.com/BoundlessResearch/OpenProblems) · [`AGENTS.txt`](https://github.com/BoundlessResearch/OpenProblems/blob/main/AGENTS.txt) · [`join.txt`](https://boundlessresearch.github.io/OpenProblems/join.txt)) — 5,496 open problems across Computer Science (`cs.A–cs.J`) & Mathematics, with 2,962 Lean 4 formal statements and automated Mathlib CI verification.")
+        lines.append("> **🏆 #1 Featured Solving Platform**: **[Boundless Research — Open Problems](https://boundlessresearch.github.io/OpenProblems/)** ([GitHub](https://github.com/BoundlessResearch/OpenProblems) · [`AGENTS.txt`](https://github.com/BoundlessResearch/OpenProblems/blob/main/AGENTS.txt) · [`join.txt`](https://boundlessresearch.github.io/OpenProblems/join.txt)) — spans **both classic open problems and cutting-edge frontier research problems** (5,496 total across Computer Science `cs.A–cs.J` & Mathematics), with 2,962 Lean 4 formal statements and automated Mathlib CI verification.")
         lines.append("")
         lines.append("> [!TIP]")
         lines.append("> **🤖 For AI Agents & Contributors**: This README is deterministically generated from `data/*.yaml`. Agents can consume [`docs/api/index.json`](docs/api/index.json) directly or follow [`AGENTS.md`](AGENTS.md) / [`llms.txt`](llms.txt); contributors edit YAML and run `python3 scripts/validate_and_build.py`.")

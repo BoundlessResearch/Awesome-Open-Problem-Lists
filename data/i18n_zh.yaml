@@ -4,7 +4,7 @@ platforms:
     domains_zh:
     - 计算机科学（cs.A–cs.J）
     - 数学（math.NT/CO/GE/AN/AL）
-    scale_zh: 5,496 道问题（4,968 道开放，2,962 道已有 Lean 4 形式化陈述，333 个已合并证明）
+    scale_zh: 5,496 道兼顾经典难题与前沿研究课题的开放问题（4,968 道开放，2,962 道已有 Lean 4 形式化陈述，333 个已合并证明）
     verification_zh: Lean 4（v4.36.0）+ Mathlib CI（verify-pr/solution/lean.yml，15 分钟周期）；本地运行 tools/validate_problem.py --all
     workflow_zh: 仅限 GitHub PR（proofs/、proposals/<slug>/、formalizations/<ID>/）；Issues 严格限定为 br:errata；强制执行 Active PR Revision Loop
   left-to-solve:
